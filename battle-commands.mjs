@@ -3,10 +3,11 @@ export function commandMetrics(width=1000,height=700,textScale=1,slots=54){
  const landscape=width>height,count=Math.max(1,slots),scale=Math.min(1.35,Math.max(1,textScale));
  // Fit at most two rows. The budget includes dialogue, targeting and borders,
  // so hidden actions cannot leave a dock taller than a third of the screen.
- const columns=Math.max(Math.ceil(count/2),Math.min(count,Math.floor((width-16)/(104*scale))||1)),rows=Math.ceil(count/columns);
- const budget=Math.floor(height/3),chromeHeight=52,gap=3,cellHeight=Math.max(1,Math.min(Math.round(52*scale),Math.floor((budget-chromeHeight-(rows-1)*gap)/rows)));
- const cellWidth=Math.max(1,(width-16-(columns-1)*gap)/columns);
- return {columns,rows,capacity:columns*rows,cellHeight,cellWidth,budget,chromeHeight,gap,landscape};
+ const controlWidth=Math.max(1,(width-10)*.75-2),messageWidth=Math.max(1,(width-10)*.25);
+ const columns=Math.max(Math.ceil(count/2),Math.min(count,Math.floor((controlWidth-6)/(104*scale))||1)),rows=Math.ceil(count/columns);
+ const budget=Math.floor(height/3),chromeHeight=32,gap=3,cellHeight=Math.max(1,Math.min(Math.round(52*scale),Math.floor((budget-chromeHeight-(rows-1)*gap)/rows)));
+ const cellWidth=Math.max(1,(controlWidth-6-(columns-1)*gap)/columns);
+ return {columns,rows,capacity:columns*rows,cellHeight,cellWidth,budget,chromeHeight,gap,landscape,controlWidth,messageWidth};
 }
 export function reserveCommandCells(previous=[],keys=[]){return [...new Set([...previous,...keys])];}
 export function actorCommandSlots(previous=[],ids=[]){

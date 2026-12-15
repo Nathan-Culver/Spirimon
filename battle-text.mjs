@@ -142,9 +142,11 @@ export function keyMomentSpeech(battle,context){
 export function combatMessages(lines){
  const messages=[];
  for(const raw of lines){
-  const text=String(raw).replace(/^(.+) uses (.+): (\d+) damage(?: — critical hit!)?(.*)\.$/,'$3 damage$4.');if(!text)continue;
+  let text=String(raw).replace(/^(.+) uses (.+): (\d+) damage(?: — critical hit!)?(.*)\.$/,'$3 damage$4.');if(!text)continue;
+  const miss=text.match(/^(.+) uses (.+) but misses[.!]?$/);
+  if(miss)text=messages.at(-1)?.endsWith(miss[1]+' used '+miss[2]+'!')?'It missed!':miss[1]+'’s '+miss[2]+' missed!';
   // Keep related attack details in one readable message during simultaneous actions.
-  const last=messages.at(-1),detail=/damage|critical hit|super effective|not very effective|misses|blocks the attack|affected by/i.test(text);
+  const last=messages.at(-1),detail=/damage|critical hit|super effective|not very effective|miss(?:es|ed)|blocks the attack|affected by/i.test(text);
   if(last&&detail&&!/used .+!/.test(text)&&last.length+text.length<260)messages[messages.length-1]+=' '+text;
   else messages.push(text);
  }
