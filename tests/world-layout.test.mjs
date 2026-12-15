@@ -28,7 +28,7 @@ test('water areas of every size contain only water, including former roads and e
  for(const area of areas.values())for(let cy=area.ay;cy<area.ay+area.height;cy++)for(let cx=area.ax;cx<area.ax+area.width;cx++){
   const reg=E.region(seed,cx,cy);assert.equal(reg.waterArea,true);assert.equal(reg.areaSize,area.size);assert.equal(reg.town,false);
   for(let y=0;y<36;y++)for(let x=0;x<48;x++)assert.equal(E.tile(seed,cx*48+x,cy*36+y),'water');
-  assert.equal(E.caveEntrance(seed,cx,cy),null);assert.deepEqual(E.npcs(seed,cx,cy),[]);assert.deepEqual(SW.shrinesForRegion(seed,cx,cy),[]);assert.deepEqual(waitingEnemies(E.newGame(seed),cx,cy),[]);
+  assert.equal(E.caveEntrance(seed,cx,cy),null);assert.deepEqual(E.npcs(seed,cx,cy),[]);assert.deepEqual(SW.shrinesForRegion(seed,cx,cy),[]);const swimmers=waitingEnemies(E.newGame(seed),cx,cy);assert.ok(swimmers.length<=2);for(const n of swimmers){assert.equal(n.swimming,true);assert.equal(E.tile(seed,n.x,n.y),'water');}
  }
  for(const area of areas.values()){const site=regionalLegendSite(seed,area.ax,area.ay);assert.equal(E.tile(seed,site.x,site.y),'water');}
  assert.equal(E.walkable('water'),false);assert.equal(E.walkable('water',true),true);

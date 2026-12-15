@@ -17,12 +17,12 @@ export function drawFieldAnimation(ctx,kind,x,y,elapsed,duration=620){
  else {ctx.beginPath();ctx.ellipse(x+16,y+26,8+24*t,4+7*t,0,0,Math.PI*2);ctx.stroke();}
  ctx.restore();
 }
-export function drawSwimming(ctx,drawPerson,x,y,face,moving,time,appearance){
+export function drawSwimming(ctx,drawPerson,x,y,face,moving,time,appearance,role='player'){
  const bob=moving?Math.sin(time/115)*2:0;
  // The waterline cuts across the swimmer's waist: only the upper half
- // of the existing player sprite is rendered, with no legs visible underwater.
+ // of the existing character sprite is rendered, with no legs visible underwater.
  ctx.save();ctx.beginPath();ctx.rect(x-7,y-14,48,23);ctx.clip();
- drawPerson(ctx,x,y+bob,'player',time,face,moving,appearance);
+ drawPerson(ctx,x,y+bob,role,time,face,moving,appearance);
  ctx.restore();
  ctx.save();ctx.strokeStyle='#b8eeff';ctx.lineWidth=2;
  for(let n=0;n<2;n++){const offset=(time/240+n*12)%22;ctx.beginPath();ctx.ellipse(x+16,y+10,9+offset,3+offset*.27,0,0,Math.PI);ctx.stroke();}

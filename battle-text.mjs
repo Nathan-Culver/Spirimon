@@ -4,6 +4,10 @@ const pick=(items,key)=>items[hash(key)%items.length];
 const NAMES=['Akari','Sumi','Ren','Haru','Nori','Kaede','Toma','Yui','Kenta','Mio','Rei','Chiyo','Sora','Isao','Rin','Nao','Shun','Aki','Kiri','Ena','Hana','Jun','Toshi','Aya'];
 // Each voice has its own challenge, loss reaction and later conversation.
 const VOICES={
+ 'Swimmer':[
+  ['A long swim keeps my companions strong. Let’s see how yours have trained!','The water is calm, but my team is ready to make waves. Battle with us!','We’ve been racing the ripples. Time to test our battle timing!'],
+  ['You found the current straight through our defenses!','Whew! I’ll be floating here thinking about that finish.','Your companions kept their balance better than mine. Well fought!'],
+  ['We’re taking a quiet lap before our next practice. Safe swimming!','My companions keep trying the rhythm your team showed us.','The water is a fine place to cool off after a close match.']],
  'Trail Scout':[
   ['I know every bend in this trail. Let’s see if I can read your next move!','Halt there! You look more interesting than another mile of footprints.','My companions found you before I did. They want a closer look!'],
   ['I read the trail perfectly. Your team was another story!','You slipped right past the opening I was watching. Well fought.','Well, that is one surprise my scouting missed.'],
@@ -91,7 +95,7 @@ export function trainerProfile(identity={},battle={}){
  const id=identity.id||battle.sealerKey||'opposing-sealer',kind=battle.adventure?.kind||identity.kind||'';
  const special=identity.special||(/rowan|rival/i.test(id+' '+(identity.name||''))?'rival':/champion seraphine|league champion/i.test(identity.name||'')?'champion':kind==='clan'||identity.role==='temple-master'?'master':kind==='faction'||identity.role==='faction-leader'?'leader':null);
  const faction=identity.faction||(['ashen-hand','hollow-choir','veil-conclave'].find(v=>id.includes(v)));
- const className=identity.trainerClass||(special==='rival'?'Rival':special==='champion'?'League Champion':special==='master'?'Temple Master':special==='leader'?'Faction Leader':faction==='ashen-hand'?'Ashen Lookout':faction==='hollow-choir'?'Choir Cantor':faction==='veil-conclave'?'Veil Observer':pick(Object.keys(VOICES).slice(0,16),id));
+ const className=identity.trainerClass||(special==='rival'?'Rival':special==='champion'?'League Champion':special==='master'?'Temple Master':special==='leader'?'Faction Leader':faction==='ashen-hand'?'Ashen Lookout':faction==='hollow-choir'?'Choir Cantor':faction==='veil-conclave'?'Veil Observer':pick(Object.keys(VOICES).filter(c=>c!=='Swimmer').slice(0,16),id));
  let name=identity.name;if(!name||/^(Opposing Sealer|.*lookout|.*cantor|.*observer|.*agent)$/i.test(name))name=special==='rival'?'Rowan':pick(NAMES,id+'|name');
  name=name.replace(/^(?:Champion|League Champion|Rival|Temple Master|Faction Leader)\s+/i,'');
  return {...identity,id,name,trainerClass:className,title:className+' '+name,special,specialty:identity.specialty||'your chosen'};

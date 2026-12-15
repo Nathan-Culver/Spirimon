@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import * as E from '../engine.mjs';
 import {lineOfSight} from '../npc-dialogue.mjs';
+import {trainerCanTraverse} from '../npc-world.mjs';
 
 const app=readFileSync(new URL('../app.mjs',import.meta.url),'utf8');
 function extract(name){const start=app.indexOf('function '+name+'('),end=app.indexOf('\nfunction ',start+1);return app.slice(start,end).replace(/\nlet challengerApproach=null;$/,'');}
@@ -15,10 +16,10 @@ function harness(npc={id:'watcher',name:'Lookout',role:'villain',x:10,y:10,face:
   SE:{concealmentProfile:()=>({strength:.5})},W:{buildings:()=>[]},BT:{encounterIdentity:({encounterNPC})=>({...encounterNPC,title:encounterNPC.name}),trainerSpeech:()=>['Stand and face my Spirimon!']},
   party:()=>ally.hp>0?[ally]:[],lead:()=>ally.hp>0?ally:null,currentRegion:()=>reg,challengerTeam:()=>team,firstRivalMatch:()=>false,
   townNPCs:(cx,cy)=>people.filter(n=>{const c=E.coord(n.x,n.y);return c.cx===cx&&c.cy===cy;}),
-  buildingSpriteBlocked:(x,y)=>props.has(x+','+y),document:{hidden:false,querySelector:()=>({width:480,height:320})},performance:{now:()=>0},lineOfSight,
+  buildingSpriteBlocked:(x,y)=>props.has(x+','+y),document:{hidden:false,querySelector:()=>({width:480,height:320})},performance:{now:()=>0},lineOfSight,trainerCanTraverse,
   battle:null,modal:null,view:'explore',challengerApproach:null,queuedStep:[1,0],keys:new Set(['down']),npcWander:new Map(),
   spOf:()=>({}),save(){},render(){},toast:line=>calls.toasts.push(line),showModal:(...args)=>calls.modals.push(args),
-  startBattle:(enemy,roamer,trainer,options)=>{calls.battles.push({enemy,trainer,options});h.battle={log:[]};},configureEnemyRoster(){},
+  startBattle:(enemy,roamer,trainer,options)=>{calls.battles.push({enemy,trainer,options});h.battle={log:[],trainer,sealerKey:options.sealerId};},configureEnemyRoster(){},
   walkAnim:null,lastStep:0,companionTrail:[],running:false,abilityReady:()=>false,caveEntranceHere:()=>null,swimmingAt:()=>false,
   discoverRegion(){},nearbyRoamer:()=>{calls.wild++;throw Error('Sight must preempt wild encounters');},
  });
@@ -87,4 +88,37 @@ test('dungeon guards walk up and start battle automatically after their spotted 
  assert.equal(h.checkDungeonEnemySight(),true);assert.match(calls.toasts[0],/You shall go no farther/);assert.equal(h.keys.size,0);
  for(let time=350;time<=1500;time+=230)h.advanceDungeonEnemy(time);
  assert.equal(calls.battles,1);assert.equal(h.s.dungeonGuards['camp|1'].guard.y,8);assert.equal(h.dungeonApproach,null);
+});
+
+test('swimming trainers detect swimmers in every direction and swim up to start battle',()=>{
+ for(const [face,x,y]of [['up',10,5],['down',10,15],['left',5,10],['right',15,10]]){
+  const {h,s,calls}=harness({id:'swimmer',name:'Aoi',role:'trainer',swimming:true,x:10,y:10,face});s.player={x,y};h.E.tile=()=> 'water';
+  assert.equal(h.checkEnemySight(),true);assert.equal(h.challengerApproach.swimming,true);
+  h.challengerApproach=null;h.resumePendingChallenger(0);assert.equal(h.challengerApproach.swimming,true);
+  for(let time=350;time<=2000;time+=230)h.advanceChallenger(time);
+  assert.equal(calls.battles.length,1);assert.equal(h.battle.encounterNPC.swimming,true);assert.equal(h.battle.challenger,'trainer');
+ }
+});
+
+test('water and land trainers stay on their own terrain and cannot challenge across a shore',()=>{
+ const water=harness({id:'swimmer',name:'Aoi',role:'trainer',swimming:true,x:10,y:10,face:'down'});
+ water.h.E.tile=(_,x,y)=>y===12?'path':'water';assert.equal(water.h.checkEnemySight(),undefined);
+ water.h.E.tile=(_,x,y)=>y===15?'path':'water';assert.equal(water.h.checkEnemySight(),undefined);
+ water.h.E.tile=(_,x,y)=>x===10&&y!==12?'water':'path';assert.equal(water.h.challengerPath(water.npc,water.s.player).length,0);
+ const land=harness();land.h.E.tile=(_,x,y)=>y===15?'water':'path';assert.equal(land.h.checkEnemySight(),undefined);
+});
+
+test('swimmers wander within water outside towns and stop at the shore',()=>{
+ const {h,npc}=harness({id:'swimmer',name:'Aoi',role:'trainer',swimming:true,patrolKind:'water',x:10,y:10,face:'down'}),math=Object.create(Math);math.random=()=>.5;h.Math=math;h.E.region=()=>({town:false});h.E.tile=()=> 'water';
+ h.npcWander.set(npc.id,{x:10,y:10,homeX:10,homeY:10,next:0});h.wanderNPCs(10000);assert.equal(h.npcWander.get(npc.id).x,9);
+ h.npcWander.set(npc.id,{x:10,y:10,homeX:10,homeY:10,next:0});h.E.tile=(_,x)=>x===9?'path':'water';h.wanderNPCs(20000);assert.equal(h.npcWander.get(npc.id).x,10);
+});
+
+
+test('ordinary route trainer battles have their own identity and cannot count as faction-agent victories',()=>{
+ const {h,s,calls}=harness({id:'trail-trainer-1',name:'Aoi',role:'trainer',x:10,y:10,face:'down'});
+ assert.equal(h.checkEnemySight(),true);for(let time=350;time<=2000;time+=230)h.advanceChallenger(time);
+ assert.equal(h.battle.challenger,'trainer');assert.equal(calls.battles[0].options.sealerId,'trainer:trail-trainer-1');
+ assert.equal(s.challengers.trainerMatches,1);assert.equal(s.challengers.villainMatches,0);
+ vm.runInContext(extract('recordBattleQuestProgress'),h);h.recordBattleQuestProgress(h.battle);assert.equal(s.challengers.villainWins,0);assert.equal(s.challengers.rivalWins,undefined);
 });
