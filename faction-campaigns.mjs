@@ -15,11 +15,13 @@ export function campaign(save,id){
 export function floorState(save,id,floor){const state=campaign(save,id);return state.floors[floor]??={clues:[],supplies:[],sigilStep:0,alarm:0,rescues:[],tripped:[]};}
 export function site(save,id){
  const state=campaign(save,id);if(state.site)return state.site;
- const p=E.coord(save.player.x,save.player.y),index=A.FACTIONS.findIndex(f=>f.id===id),reg=E.region(save.seed,p.cx,p.cy),buildings=reg.town?W.buildings(p.cx,p.cy):[],sx=12+index*11,sy=24-index*5;
+ let p=E.coord(save.player.x,save.player.y);
+ if(E.region(save.seed,p.cx,p.cy).forestArea||E.region(save.seed,p.cx,p.cy).waterArea){let found;for(let radius=1;radius<=12&&!found;radius++)for(let dy=-radius;dy<=radius&&!found;dy++)for(let dx=-radius;dx<=radius;dx++){if(Math.max(Math.abs(dx),Math.abs(dy))!==radius)continue;const reg=E.region(save.seed,p.cx+dx,p.cy+dy);if(!reg.forestArea&&!reg.waterArea&&!reg.town){found={cx:p.cx+dx,cy:p.cy+dy,lx:24,ly:18};break;}}if(found)p=found;}
+ const index=A.FACTIONS.findIndex(f=>f.id===id),reg=E.region(save.seed,p.cx,p.cy),buildings=reg.town?W.buildings(p.cx,p.cy,save.seed):[],sx=12+index*11,sy=24-index*5;
  const reserved=[...Object.values(save.waitingEnemies||{}).flat(),...shrinesForRegion(save.seed,p.cx,p.cy),regionalLegendSite(save.seed,p.cx,p.cy),...[E.caveEntrance(save.seed,p.cx,p.cy)].filter(Boolean)];
- const terrainOpen=(x,y)=>x>=0&&x<48&&y>=0&&y<36&&E.walkable(E.tile(save.seed,p.cx*48+x,p.cy*36+y))&&!buildings.some(b=>W.buildingFootprintBlocked(b,p.cx*48+x,p.cy*36+y))&&(!reg.town||!W.featureFootprintBlocked(x,y,p.cx,p.cy));
+ const terrainOpen=(x,y)=>x>=0&&x<48&&y>=0&&y<36&&E.walkable(E.tile(save.seed,p.cx*48+x,p.cy*36+y))&&!buildings.some(b=>W.buildingFootprintBlocked(b,p.cx*48+x,p.cy*36+y))&&(!reg.town||!W.featureFootprintBlocked(x,y,p.cx,p.cy,save.seed));
  const reachable=new Set(),queue=[[p.lx,p.ly],[24,18]];for(let i=0;i<queue.length;i++){const [x,y]=queue[i],key=x+','+y;if(reachable.has(key)||!terrainOpen(x,y))continue;reachable.add(key);for(const [dx,dy]of [[1,0],[-1,0],[0,1],[0,-1]])queue.push([x+dx,y+dy]);}
- const open=(x,y)=>{const wx=p.cx*48+x,wy=p.cy*36+y;return reachable.has(x+','+y)&&!reserved.some(t=>Math.abs(t.x-wx)+Math.abs(t.y-wy)<5)&&x>2&&x<45&&y>2&&y<33&&E.walkable(E.tile(save.seed,wx,wy))&&!buildings.some(b=>W.buildingFootprintBlocked(b,wx,wy))&&(!reg.town||!W.featureFootprintBlocked(x,y,p.cx,p.cy));};
+ const open=(x,y)=>{const wx=p.cx*48+x,wy=p.cy*36+y;return reachable.has(x+','+y)&&!reserved.some(t=>Math.abs(t.x-wx)+Math.abs(t.y-wy)<5)&&x>2&&x<45&&y>2&&y<33&&E.walkable(E.tile(save.seed,wx,wy))&&!buildings.some(b=>W.buildingFootprintBlocked(b,wx,wy))&&(!reg.town||!W.featureFootprintBlocked(x,y,p.cx,p.cy,save.seed));};
  for(let r=0;r<48;r++)for(let dy=-r;dy<=r;dy++)for(let dx=-r;dx<=r;dx++){
   if(Math.max(Math.abs(dx),Math.abs(dy))!==r)continue;const x=sx+dx,y=sy+dy;
   if(![-1,0,1].every(d=>open(x+d,y)&&open(x+d,y+1)))continue;

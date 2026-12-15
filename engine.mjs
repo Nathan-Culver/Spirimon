@@ -1,3 +1,5 @@
+import {WORLD_LAYOUT_REVISION,areaAt,forestPath} from './world-plan.mjs';
+export {WORLD_LAYOUT_REVISION};
 import {applyTechniqueBalance,balancedTechnique,levelDamageBase,TECHNIQUE_HEALING,SECONDARY_EFFECT_CHANCE,accumulateTechniqueFraction} from './technique-balance.mjs';
 import {applyGeneratedGameplay,validateGenerationPlan} from './generation-policy.mjs';
 import {STAT_KEYS,STAT_LABELS,STAT_SHORT,STAT_REVISION,geneticProfile,normalizeGenetics,speciesBaseStats,formulaStats,addEffort,effortYield} from './stat-system.mjs';
@@ -480,33 +482,21 @@ export function gainXP(ind,sp,amount){const previousLevel=ind.level,previousForm
 return{levels,evolved,learned};}
 export const SETTLEMENT_SPACING=2;
 let rememberedWorld=null;
+const regionMemo=new Map();
 export function useRegionHistory(seed,regions){rememberedWorld=regions&&typeof regions==='object'?{seed,regions}:null;}
 export function region(seed,cx,cy){
- // Keep generated places stable in existing journeys. Newly reached chunks use
- // the current spacing; terrain, NPCs and the atlas share these same records.
  const remembered=rememberedWorld?.seed===seed?rememberedWorld.regions[cx+','+cy]:null;
- if(remembered&&remembered.cx===cx&&remembered.cy===cy&&remembered.biome&&typeof remembered.town==='boolean')return remembered;
- const r=rng(hash(seed,cx,cy)),biome=cx===0&&cy===0?BIOMES[0]:pick(BIOMES,r);
- // A seeded 5% of settlement anchors become multi-chunk cities (2-4 by 2-4).
- // Check neighboring anchors so every chunk in a city shares one identity.
- let city=null;
- for(let ax=cx-3;ax<=cx;ax++)for(let ay=cy-3;ay<=cy;ay++){
-  if(ax%SETTLEMENT_SPACING!==0||ay%SETTLEMENT_SPACING!==0)continue;
-  const sourceX=ax/SETTLEMENT_SPACING,sourceY=ay/SETTLEMENT_SPACING;
-  if(ax===0&&ay===0)continue;
-  if(hash(seed,'city-anchor',sourceX,sourceY)%20!==0)continue;
-  const width=2+hash(seed,'city-width',sourceX,sourceY)%3,height=2+hash(seed,'city-height',sourceX,sourceY)%3;
-  if(cx>=ax&&cx<ax+width&&cy>=ay&&cy<ay+height&&(!city||hash(seed,'city-rank',sourceX,sourceY)<city.rank))city={ax,ay,width,height,sourceX,sourceY,rank:hash(seed,'city-rank',sourceX,sourceY)};
- }
- const cityKey=city?city.ax+','+city.ay:null;
- // Stretch settlement coordinates, rather than just reducing town probability:
- // the same seeded candidates now sit twice as far apart along both axes.
- const sourceX=Math.floor(cx/SETTLEMENT_SPACING),sourceY=Math.floor(cy/SETTLEMENT_SPACING);
- const corridor=2+hash(seed,'wilderness-span',Math.floor(sourceX/5),Math.floor(sourceY/5))%5;
- const anchor=cx%SETTLEMENT_SPACING===0&&cy%SETTLEMENT_SPACING===0;
- const town=cx===0&&cy===0||!!city||anchor&&hash(seed,'settlement',sourceX,sourceY)%100<Math.floor(30/corridor);
- const name=cx===0&&cy===0?'Mossveil Crossing':city?'City of '+pick(['Elder','Willow','Amber','Silver','Astral'],rng(hash(seed,'city-name',city.sourceX,city.sourceY))):pick(['Elder','Willow','Hollow','Amber','Thistle','Silver','Quiet'],r)+pick(['watch','mere','grove','rest','reach','fall'],r);
- return{cx,cy,biome,town,city:!!city,cityKey,cityWidth:city?.width||1,cityHeight:city?.height||1,name,danger:Math.max(Math.abs(cx),Math.abs(cy))===0?1:6,key:cx+','+cy};
+ if(remembered?.worldLayoutRevision===WORLD_LAYOUT_REVISION)return remembered;
+ const key=seed+'|'+cx+','+cy;if(regionMemo.has(key))return regionMemo.get(key);
+ const area=areaAt(seed,cx,cy),town=area?.kind==='settlement',forest=area?.kind==='forest',water=area?.kind==='water',r=rng(hash(seed,cx,cy));
+ const biome=forest?BIOMES[0]:water?{name:area.size>=16?'Lantern Sea':'Reedwater Lake',kind:'water',types:['Beast','Elemental','Ooze'],color:'#3e7893',desc:'The road ends at the water. Swim or ride a swimming companion.'}:cx===0&&cy===0?BIOMES[0]:pick(BIOMES,r);
+ const label=town?({hamlet:'Hamlet',village:'Village',town:'Town',city:'City'}[area.settlementKind]):null;
+ const place=rng(hash(seed,'area-name',area?.key||key)),base=pick(['Elder','Willow','Hollow','Amber','Thistle','Silver','Quiet'],place)+pick(['watch','mere','grove','rest','reach','fall'],place);
+ const name=cx===0&&cy===0?'Mossveil Crossing':town?label+' of '+base:forest?base+' Forest':water?base+(area.size>=16?' Sea':' Lake'):base;
+ const row={cx,cy,key:cx+','+cy,name,biome,town:!!town,city:area?.settlementKind==='city',cityKey:area?.settlementKind==='city'?area.ax+','+area.ay:null,cityWidth:area?.width||1,cityHeight:area?.height||1,
+  worldLayoutRevision:WORLD_LAYOUT_REVISION,areaKind:area?.kind||'wilderness',areaKey:area?.key||null,areaSize:area?.size||0,areaWidth:area?.width||0,areaHeight:area?.height||0,areaAnchor:area?{cx:area.ax,cy:area.ay}:null,
+  settlementKind:area?.settlementKind||null,settlementLabel:label,settlementKey:town?area.ax+','+area.ay:null,settlementSize:town?area.size:0,waterArea:!!water,forestArea:!!forest,danger:cx===0&&cy===0?1:6};
+ if(regionMemo.size>10000)regionMemo.clear();regionMemo.set(key,row);return row;
 }
 export const CHUNK_W=48,CHUNK_H=36;
 export function coord(x,y){return{cx:Math.floor(x/48),cy:Math.floor(y/36),lx:((x%48)+48)%48,ly:((y%36)+36)%36};}
@@ -519,25 +509,34 @@ function terrainNoise(seed,x,y,scale,salt){
  return a*(1-v)+b*v;
 }
 export function geography(seed,x,y){
- // Broad seas with bays and peninsulas, plus offshore islands and inland lakes.
- const continental=terrainNoise(seed,x,y,260,'continent')*.72+terrainNoise(seed,x,y,92,'coast')*.28;
- const coastDetail=(terrainNoise(seed,x,y,29,'shore')-.5)*.12;
- const offshore=terrainNoise(seed,x,y,53,'archipelago')*.68+terrainNoise(seed,x,y,18,'islets')*.32;
- const ocean=continental+coastDetail<.405;
- const island=ocean&&continental>.26&&offshore>.69;
- const lakeField=terrainNoise(seed,x,y,58,'lake')*.7+terrainNoise(seed,x,y,19,'lake-edge')*.3;
- const lake=!ocean&&lakeField>.735&&continental<.72;
- // Keep the starter village and its immediate approaches reliably accessible.
- const start=Math.max(Math.abs(x-24)/45,Math.abs(y-19)/35);
- const protectedStart=start<1;
- const water=!protectedStart&&((ocean&&!island)||lake);
- const forestField=terrainNoise(seed,x,y,47,'forest')*.7+terrainNoise(seed,x,y,13,'grove')*.3;
- return {water,ocean:water&&ocean,lake:water&&lake,island:island&&!water,forest:forestField>.51,forestDensity:forestField};
+ const {cx,cy}=coord(x,y),reg=region(seed,cx,cy),forestField=terrainNoise(seed,x,y,47,'forest')*.7+terrainNoise(seed,x,y,13,'grove')*.3;
+ return {water:reg.waterArea,ocean:reg.waterArea&&reg.areaSize>=16,lake:reg.waterArea&&reg.areaSize<=4,island:false,forest:reg.forestArea,forestDensity:forestField,grove:!reg.town&&!reg.waterArea&&!reg.forestArea&&forestField>.57};
 }
-function rawTile(seed,x,y){const{cx,cy,lx,ly}=coord(x,y),reg=region(seed,cx,cy),h=hash(seed,x,y)%100,inTown=reg.town&&Math.abs(lx-24)<10&&Math.abs(ly-18)<8,path=ly===18||ly===19||lx===24||lx===25;if(reg.town){for(const b of townLayout(cx,cy))if(lx>=b.x&&lx<b.x+b.w&&ly>=b.y&&ly<b.y+b.h)return ly<sceneryBaseRow(b)?'path':b.kind==='hall'?'guild':'house';if(townFeatures(cx,cy).some(f=>lx>=f.x&&lx<f.x+f.w&&ly>=f.y&&ly<f.y+f.h))return'feature';if(lx===27&&ly===18)return'well';if(townPath(lx,ly,cx,cy))return'path';}if(path)return'path';if(!reg.town){const geo=geography(seed,x,y);if(geo.water)return'water';const nearWater=[[1,0],[-1,0],[0,1],[0,-1],[1,1],[-1,-1],[1,-1],[-1,1]].some(([dx,dy])=>geography(seed,x+dx,y+dy).water);if(nearWater)return geo.forestDensity>.66&&hash(seed,'coastal-rock',x,y)%5===0?'coast-cliff':'beach';}if(path)return'path';if(reg.town&&townGround(lx,ly,cx,cy))return h<9?'flower':'lawn';if(inTown)return h<12?'flower':'lawn';const rx=5+(hash(seed,cx,cy,'terrace')%2)*27,ry=4;if(lx>=rx&&lx<=rx+10&&ly>=ry&&ly<=ry+8){if(ly===ry+8&&lx===rx+5)return'stairs';if(lx===rx||lx===rx+10||ly===ry+8)return'cliff';if(h<22)return'grass';return'lawn';}const landscape=geography(seed,x,y);if(landscape.water)return'water';if(landscape.forest){const density=landscape.forestDensity;return hash(seed,'tree',x,y)%100<(density>.65?53:32)?'tree':'forest';}if(h<5)return'rock';if(hash(seed,Math.floor(x/3),Math.floor(y/3),'grass')%100<33)return'grass';if(h<50)return'flower';return'lawn';}
+function rawTile(seed,x,y){
+ const {cx,cy,lx,ly}=coord(x,y),reg=region(seed,cx,cy),h=hash(seed,x,y)%100,path=ly===18||ly===19||lx===24||lx===25;
+ // Water must precede every street, terrace, decoration and border shortcut.
+ if(reg.waterArea)return 'water';
+ if(reg.forestArea)return forestPath(seed,cx,cy,lx,ly)?'grass':'tree';
+ if(reg.town){
+  for(const b of townLayout(cx,cy,seed))if(lx>=b.x&&lx<b.x+b.w&&ly>=b.y&&ly<b.y+b.h)return ly<sceneryBaseRow(b)?'path':b.kind==='hall'?'guild':'house';
+  if(townFeatures(cx,cy,seed).some(f=>lx>=f.x&&lx<f.x+f.w&&ly>=f.y&&ly<f.y+f.h))return 'feature';
+  if(lx===27&&ly===18)return 'well';if(path||townPath(lx,ly,cx,cy,seed))return 'path';
+  if(townGround(lx,ly,cx,cy,seed)||Math.abs(lx-24)<10&&Math.abs(ly-18)<8)return h<9?'flower':'lawn';
+ }else{
+  const shore=lx<2&&region(seed,cx-1,cy).waterArea||lx>45&&region(seed,cx+1,cy).waterArea||ly<2&&region(seed,cx,cy-1).waterArea||ly>33&&region(seed,cx,cy+1).waterArea;
+  if(shore)return 'beach';if(path)return 'path';
+ }
+ const rx=5+(hash(seed,cx,cy,'terrace')%2)*27,ry=4;
+ if(lx>=rx&&lx<=rx+10&&ly>=ry&&ly<=ry+8){if(ly===ry+8&&lx===rx+5)return 'stairs';if(lx===rx||lx===rx+10||ly===ry+8)return 'cliff';return h<22?'grass':'lawn';}
+ const landscape=geography(seed,x,y);
+ // Small groves remain outside the designated forest areas, leaving roads clear.
+ if(landscape.grove)return hash(seed,'tree',x,y)%100<27?'tree':'forest';
+ if(h<5)return 'rock';if(hash(seed,Math.floor(x/3),Math.floor(y/3),'grass')%100<33)return 'grass';return h<50?'flower':'lawn';
+}
 export function walkable(t,canSwim=false,canClimb=false){return!['guild','house','well','tree','cliff'].includes(t)&&(t!=='water'||canSwim)&&(t!=='rock'||canClimb);}
 export function npcs(seed,cx,cy){if(!region(seed,cx,cy).town)return[];return[{id:'keeper-'+cx+','+cy,name:'Keeper Iona',role:'keeper',x:cx*48+22,y:cy*36+16},{id:'merchant-'+cx+','+cy,name:'Tavi',role:'merchant',x:cx*48+29,y:cy*36+17},{id:'rival-'+cx+','+cy,name:'Rowan',role:'rival',x:cx*48+19,y:cy*36+20},{id:'scholar-'+cx+','+cy,name:'Scholar Elin',role:'scholar',x:cx*48+26,y:cy*36+23}];}
-export function newGame(seed='SP-'+Math.floor(Math.random()*999999)){return{version:VERSION,seed,player:{name:'Sealer',x:24,y:19,face:'down'},safe:{x:24,y:19},spirits:[],party:[],species:{},regions:{},roamers:{},seen:[],history:{},inventory:{seals:8,offerings:5,tonics:5,ethers:3,coins:120,quality:1},rank:1,rankXP:0,steps:0,wins:0,captured:0,friendships:{},quests:{discovery:false,rival:false,explorer:false},drops:[],lastSave:Date.now(),playTime:0,settings:{timing:'normal',difficulty:'normal'},tutorial:{battleStarted:false,battleComplete:false},starter:false,notes:['Arrived at Mossveil Crossing. Keeper Iona is waiting beside the guild.']};}
+export function newGame(seed='SP-'+Math.floor(Math.random()*999999)){return{version:VERSION,worldLayoutRevision:WORLD_LAYOUT_REVISION,seed,player:{name:'Sealer',x:24,y:19,face:'down'},safe:{x:24,y:19},spirits:[],party:[],species:{},regions:{},roamers:{},seen:[],history:{},inventory:{seals:8,offerings:5,tonics:5,ethers:3,coins:120,quality:1},rank:1,rankXP:0,steps:0,wins:0,captured:0,friendships:{},quests:{discovery:false,rival:false,explorer:false},drops:[],lastSave:Date.now(),playTime:0,settings:{timing:'normal',difficulty:'normal'},tutorial:{battleStarted:false,battleComplete:false},starter:false,notes:['Arrived at Mossveil Crossing. Keeper Iona is waiting beside the guild.']};}
+export function resetForWorldLayout(save){return save?.worldLayoutRevision===WORLD_LAYOUT_REVISION?save:newGame(save?.seed);}
 export function validateSpecies(raw,original){
  if(!raw||typeof raw!=='object')throw Error('Model returned no Spirimon design.');
  const clean=(v,n)=>typeof v==='string'?v.replace(/[<>\x00-\x1f]/g,'').trim().slice(0,n):'';
@@ -698,7 +697,7 @@ export function questProgress(s,q){return questMetric(s,q.goal);}
 export function challengerTeamSize(matches,level){return Math.min(6,1+Math.floor(matches/2)+(level>=20?1:0)+(level>=40?1:0));}
 
 export function caveEntrance(seed,cx,cy){
- if(cx===0&&cy===0)return null;
+ if(cx===0&&cy===0||region(seed,cx,cy).waterArea||region(seed,cx,cy).forestArea)return null;
  if(hash(seed,'cave',cx,cy)%3!==0)return null;
  const x=cx*48+12,y=cy*36+19;
  return {x,y,cx,cy,id:cx+','+cy,depth:2+hash(seed,'cave-depth',cx,cy)%4};

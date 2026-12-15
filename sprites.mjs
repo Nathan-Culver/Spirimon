@@ -214,5 +214,11 @@ export function drawTownBuilding(ctx,b,x,y){
  }
  drawBuilding(ctx,x,y,b.kind==='hall',b.kind);
 }
-export function drawTownFeatures(ctx,cx,cy,px,py,only=null){for(const f of (only?[only]:townFeatures(cx,cy))){const x=px(cx*48+f.x),y=py(cy*36+f.y);if(f.asset!=null){drawAtlasAsset(ctx,TOWN_ATLAS,f.asset,x-4,y-12,f.w*32+8,f.h*32+12);continue;}const width=f.cell===8?112:f.w===2?72:64,height=f.cell===8?104:f.cell===5?88:64;drawAtlasAsset(ctx,TOWN_ATLAS,({3:9,4:10,5:7,6:11,7:12,8:14}[f.cell]??7),x+(f.w*32-width)/2,y+f.h*32-height,width,height);}}
+export function drawTownFeatures(ctx,cx,cy,px,py,only=null){for(const f of (only?[only]:townFeatures(cx,cy))){const x=px(cx*48+f.x),y=py(cy*36+f.y);if(f.kind==='crop'){drawCropBed(ctx,x,y,f.variant||0);continue;}if(f.asset!=null){drawAtlasAsset(ctx,TOWN_ATLAS,f.asset,x-4,y-12,f.w*32+8,f.h*32+12);continue;}const width=f.cell===8?112:f.w===2?72:64,height=f.cell===8?104:f.cell===5?88:64;drawAtlasAsset(ctx,TOWN_ATLAS,({3:9,4:10,5:7,6:11,7:12,8:14}[f.cell]??7),x+(f.w*32-width)/2,y+f.h*32-height,width,height);}}
 
+
+function drawCropBed(c,x,y,variant){
+ c.save();c.fillStyle='#493b29';c.fillRect(x,y+8,32,24);c.fillStyle='#806a42';
+ for(let row=0;row<3;row++){c.fillRect(x+2,y+11+row*7,28,2);for(let col=0;col<3;col++){const xx=x+6+col*9,yy=y+11+row*7;c.fillStyle=variant===1?'#9aaf57':'#4f864b';c.beginPath();c.ellipse(xx-2,yy-2,4,2,-.5,0,Math.PI*2);c.ellipse(xx+2,yy-3,4,2,.5,0,Math.PI*2);c.fill();if(variant===2){c.fillStyle='#d4aa52';c.fillRect(xx,yy-6,2,5);}c.fillStyle='#806a42';}}
+ c.restore();
+}

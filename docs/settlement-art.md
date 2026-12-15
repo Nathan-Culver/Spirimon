@@ -12,9 +12,9 @@ These are original generated assets, rather than extracted commercial game artwo
 
 ## Procedural generation
 
-`towns.mjs` supplies stable coordinate-based façades and two to four additional residences, yielding eight to ten buildings. All six established services retain their previous doors, names, and NPC identities. New street furnishings have explicit ground anchors, matching collision geometry. Added residential doorsteps connect to the main streets. The original wilderness and outdoor terrain art remain in use.
+`towns.mjs` uses the seeded settlement category and district to select façades, homes, taverns, farmhouses, marketplaces and storehouses. Existing service-door coordinates remain consistent. Farm districts add crop beds, bamboo fencing and harvest carts. Market districts add stalls and deliveries. Ground anchors remain shared by movement and rendering.
 
-`world.mjs` defines distinct furnishing plans for halls, archives, inns, homes, forges, and herbalists. Ground footprints drive movement; upper sprite portions can overlap characters standing behind the furniture. Save restoration relocates an occupant only when its previous position is no longer reachable. Existing collections, Held Items, progression, and outside return positions remain intact.
+`world.mjs` provides ten furnishing plans: halls, archives, inns, homes, forges, herbalists, taverns, farmhouses, barns and markets. New rooms have distinct arrangements, residents and usable exits. Farmers, tavernkeepers and stallholders have dialogue about their settlement. The world-layout reset begins a fresh journey, while later room restoration still repairs obstructed positions.
 
 `interior-assets.mjs` renders continuous four-by-four material phases, room-specific palettes, bounded rugs/tatami, windows, cornices, lantern light, thresholds and correctly sorted furniture/actors. The interior camera fits the room where possible and clamps to its edges on smaller displays. Furniture uses complete sprites rather than repeating one bed or desk in each occupied tile.
 

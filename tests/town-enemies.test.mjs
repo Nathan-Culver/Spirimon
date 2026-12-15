@@ -4,13 +4,13 @@ import * as E from '../engine.mjs';
 import * as W from '../world.mjs';
 import {DAY_MS,CYCLE_MS} from '../spiritual-core.mjs';
 import {waitingEnemies} from '../npc-world.mjs';
-function towns(seed){const result=[];for(let x=-12;x<=12;x++)for(let y=-12;y<=12;y++)if((x||y)&&E.region(seed,x,y).town)result.push([x,y]);return result;}
+function towns(seed){const result=[];for(let x=-36;x<=36;x++)for(let y=-36;y<=36;y++)if((x||y)&&E.region(seed,x,y).town)result.push([x,y]);return result;}
 test('all nonstarting towns generate 1–3 legal, distinct hostile Sealers',()=>{
  const counts=new Set();for(const seed of ['town-patrols','second-world']){const s=E.newGame(seed),places=towns(seed);assert.ok(places.length>10);
   for(const [cx,cy]of places.slice(0,45)){
    const group=waitingEnemies(s,cx,cy);assert.ok(group.length>=1&&group.length<=3);counts.add(group.length);
-   const buildings=W.buildings(cx,cy);assert.equal(new Set(group.map(n=>n.id)).size,group.length);
-   for(const n of group){assert.equal(n.role,'villain');assert.ok(E.walkable(E.tile(seed,n.x,n.y)));assert.ok(!buildings.some(b=>W.buildingFootprintBlocked(b,n.x,n.y)));assert.ok(!W.featureFootprintBlocked(n.x-cx*48,n.y-cy*36,cx,cy));}
+   const buildings=W.buildings(cx,cy,seed);assert.equal(new Set(group.map(n=>n.id)).size,group.length);
+   for(const n of group){assert.equal(n.role,'villain');assert.ok(E.walkable(E.tile(seed,n.x,n.y)));assert.ok(!buildings.some(b=>W.buildingFootprintBlocked(b,n.x,n.y)));assert.ok(!W.featureFootprintBlocked(n.x-cx*48,n.y-cy*36,cx,cy,seed));}
   }
  }assert.deepEqual([...counts].sort(),[1,2,3]);
 });
