@@ -13,7 +13,7 @@ function harness({reduced=false,art=false,noCanvas=false,preload=null}={}){
   const handlers={},button={disabled:false,textContent:'Skip animation',focus(){document.activeElement=this;},click(){if(!this.disabled)this.onclick();}},message={},canvas={getContext:()=>noCanvas?null:context,setAttribute(){}};
   return {dataset:{},setAttribute(){},querySelector:q=>q==='button'?button:q==='p'?message:canvas,addEventListener:(name,fn)=>handlers[name]=fn,handlers,button,message,remove(){document.body.children=document.body.children.filter(n=>n!==this);}};
  }};
- const audio={scene:'map',ctx:null,setScene(scene){this.scene=scene;scenes.push(scene);}};
+ const audio={progressionCue:()=>({stop(){}}),scene:'map',ctx:null,setScene(scene){this.scene=scene;scenes.push(scene);}};
  const h=vm.createContext({document,matchMedia:()=>({matches:reduced}),audio,setTimeout,clearTimeout,preloadImages:preload||(()=>Promise.resolve()),creatureArtworkSource:(sp,form)=>art?'form-'+form:null,drawSpirit:(_c,sp,form)=>captures.push([sp,form]),requestAnimationFrame:fn=>{frames.set(++serial,fn);return serial;},cancelAnimationFrame:id=>frames.delete(id)});
  vm.runInContext(source,h);
  return {h,document,previous,alreadyInert,overlays,captures,calls,scenes,run:(sp,from,to)=>h.transformSpirit(sp,from,to),active:()=>h.transformationActive(),async flush(){for(let n=0;n<8;n++)await Promise.resolve();},frame(now){const f=[...frames.values()];frames.clear();for(const fn of f)fn(now);}};
@@ -48,4 +48,10 @@ test('runtime form art is warmed and a skip during loading still ends at the fin
 test('unchanged appearances are ignored and unavailable canvas still provides a usable result',async()=>{
  const t=harness({noCanvas:true});await t.run(species,1,1);assert.equal(t.overlays.length,0);
  const done=t.run(species,0,1);await t.flush();assert.equal(t.overlays[0].dataset.phase,'complete');t.overlays[0].button.click();await done;assert.equal(t.active(),false);
+});
+
+test('evolution buildup and reveal cues are distinct, play once and stop on exit',async()=>{
+ const t=harness(),sounds=[],stops=[];t.h.audio.progressionCue=kind=>{sounds.push(kind);return {stop:()=>stops.push(kind)};};
+ const done=t.run(species,0,1);await t.flush();assert.deepEqual(sounds,['evolution']);t.frame(0);t.frame(5600);assert.deepEqual(sounds,['evolution','reveal']);t.frame(7200);assert.deepEqual(sounds,['evolution','reveal']);
+ t.overlays[0].button.click();await done;assert.ok(stops.includes('evolution'));assert.ok(stops.includes('reveal'));
 });

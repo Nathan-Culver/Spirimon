@@ -681,3 +681,11 @@ body .modal:has(.npc-battle-dialogue){display:flex;flex-direction:column;overflo
 .transformation-overlay button{min-height:44px;margin-top:10px;padding:10px 26px;border:2px solid #dcca8e;border-radius:6px;background:#e4d9b4;color:#243e43;font:18px SpirimonPixel;cursor:pointer}
 .transformation-overlay button:focus-visible{outline:3px solid #b7f5ff;outline-offset:4px}
 @media(max-height:500px){.transformation-stage{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}.transformation-overlay h2{grid-column:1/-1;margin:0}.transformation-overlay canvas{width:100%;height:auto;max-height:68dvh}.transformation-message{padding:10px}.transformation-overlay p{font-size:18px}}
+
+/* Reserve readable system text without changing the battle command positions. */
+body.battling .unified-battle .classic-dialogue{height:58px;max-height:58px;flex-basis:58px;padding:3px 9px;overflow:hidden}
+body.battling .unified-battle .classic-dialogue #battle-speech{font:12px/16px SpirimonPixel,monospace;white-space:normal;max-height:48px;text-overflow:clip;overflow:hidden;overflow-wrap:anywhere}
+body.battling .unified-battle .classic-dialogue:after{display:none}
+.classic-dialogue .energy-emergency:empty{display:none}
+.battle-system-dialogue .npc-battle-dialogue{grid-template-columns:minmax(0,1fr)}
+@media(max-height:360px) and (orientation:landscape){body.battling .unified-battle .classic-dialogue{height:36px;max-height:36px;flex-basis:36px}body.battling .unified-battle .classic-dialogue #battle-speech{font-size:11px;line-height:14px;max-height:28px}}

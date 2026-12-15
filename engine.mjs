@@ -301,7 +301,7 @@ function executeActionImplementation(actor,asp,target,tsp,move,style='normal',co
  move=balancedTechnique(move);
  const log=[],name=nameOf(actor,asp);if(actor.hp<=0||!target||target.hp<=0)return log;
  actor.conditions??={};target.conditions??={};actor.commit=clamp(commit??.5,0,1);actor.battleStyle=style;
- if(actor.status==='sleep'&&actor.statusTurns>0){log.push(name+' is asleep.');return log;}
+ if(actor.status==='sleep'&&actor.statusTurns>0){log.push(name+' is fast asleep.');return log;}
  if(actor.status==='freeze'){if(r()<.2||actor.statusTurns<=0){actor.status=null;log.push(name+' thaws.');}else{log.push(name+' is frozen.');return log;}}
  if(actor.conditions.flinch){delete actor.conditions.flinch;log.push(name+' flinches.');return log;}
  if(actor.recharging){actor.recharging=false;log.push(name+' recharges.');return log;}
@@ -315,7 +315,7 @@ function executeActionImplementation(actor,asp,target,tsp,move,style='normal',co
  if(!releasing&&!context.prepaid&&move.id!=='struggle'&&!canUseMove(actor,asp,move,context.pressure?{ability:'Pressure'}:tsp)){log.push(name+' cannot fund the technique.');return log;}
  if(move.id==='struggle')log.push(name+' is forced to use Struggle.');
  else if(!releasing&&!context.prepaid){const key=category==='Physical'?'pp':'willpower',other=key==='pp'?'willpower':'pp';normalizeResources(actor,asp);const cost=moveCost(move,context.pressure?{ability:'Pressure'}:tsp),native=Math.min(actor[key],cost);actor[key]-=native;const needed=cost-native;if(needed&&actor[other]>=2){const used=Math.min(actor[other],needed*2);actor[other]-=used;log.push(name+' converts '+used+' '+(other==='pp'?'Stanima':'Willpower')+'.');}}
- actor.lastMove=move.id;actor.entryAction=false;context.funded=true;if(hasHook(actor,'choiceLock',asp))actor.itemMoveLock??=move.id;
+ log.push(name+' used '+move.name+'!');actor.lastMove=move.id;actor.entryAction=false;context.funded=true;if(hasHook(actor,'choiceLock',asp))actor.itemMoveLock??=move.id;
  const targetName=nameOf(target,tsp),accuracy=hitChance(actor,target,move,style,asp,tsp),friendly=context.friendly===true;
  const support=friendly?target:actor,supportSp=friendly?tsp:asp;
  if(category==='Status'){
@@ -378,6 +378,7 @@ function executeActionImplementation(actor,asp,target,tsp,move,style='normal',co
  target.hp=Math.max(0,target.hp-amount);const dealt=before-target.hp;target.tookDamageThisRound=true;target.lastHit={amount:dealt,category,source:actor.id,...(context.realTime?{at:actor.realtimeNow}:{})};target.ward=false;
  if(dealt>0)context.onDamage?.(target,{amount:dealt,hits:Math.min(damagingHits,dealt),disruption:moveCooldownDisruption(move)});
  log.push(name+' uses '+move.name+': '+dealt+' damage'+(critical?' — critical hit!':'')+(hits>1?' ('+hits+' hits)':'')+'.');
+ if(dealt>0){if(critical)log.push('A critical hit!');const multiplier=effectiveness(move,tsp,target);if(multiplier>1)log.push("It’s super effective!");else if(multiplier<1)log.push("It’s not very effective...");}
  const chain=context.passiveChain||new Set(),drainKey=actor.id+':drain',thornsKey=target.id+':thorns';
  if(attackTraits.drain&&dealt>0&&actor.hp>0&&!chain.has(drainKey)){chain.add(drainKey);healHP(actor,asp,dealt*attackTraits.drain);}
  if(defenseTraits.thorns&&dealt>0&&actor.hp>0&&!chain.has(thornsKey)){chain.add(thornsKey);const before=actor.hp;actor.hp=Math.max(0,actor.hp-Math.max(1,Math.floor(dealt*defenseTraits.thorns)));context.onDamage?.(actor,{amount:before-actor.hp,periodic:true});log.push(targetName+' returns '+(before-actor.hp)+' passive damage.');}

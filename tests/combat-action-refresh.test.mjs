@@ -1,3 +1,4 @@
+import * as BT from '../battle-text.mjs';
 import {installBattleBoundaries} from './helpers/battle-boundaries.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -19,7 +20,7 @@ function harness(){
  const state=RT.createRealTimeState(0),battle={ally:allies[0].id,enemy,multi:{allies:allies.map(u=>u.id),enemies:[enemy]},rt:state,utilityReadyAt:3500,rules:{noSupport:true,noItems:true,maxActive:3}};
  const s={spirits:allies,party:allies.map(u=>u.id),species:{[sp.id]:sp},inventory:{},seed:'refresh'};SE.ensureSealer(s);
  const grid={innerHTML:'<p class="ua-wait">Waiting for an available action…</p>',dataset:{},contains:node=>node?.isConnected===true};let preserved=null;
- const h=vm.createContext({E,RT,SE,ST,CO,Q,individualSpecies,s,battle,grid,unifiedGesture:null,unifiedTap:null,unifiedSuppressClick:false,clearTimeout,document:{querySelector:()=>grid,querySelectorAll:()=>[]},esc:String,seconds:n=>n/1000+'s',refreshUnifiedActions:(el,html,held)=>{preserved=held;el.innerHTML=html;}});
+ const h=vm.createContext({BT,E,RT,SE,ST,CO,Q,individualSpecies,s,battle,grid,unifiedGesture:null,unifiedTap:null,unifiedSuppressClick:false,clearTimeout,document:{querySelector:selector=>selector==='#battle-speech'?null:grid,querySelectorAll:()=>[]},esc:String,seconds:n=>n/1000+'s',refreshUnifiedActions:(el,html,held)=>{preserved=held;el.innerHTML=html;}});
  vm.runInContext(['party','spOf','battleMoves','battleTeams','realTimeContext','unifiedBattleActionsHTML','clearUnifiedGesture','refreshRealTimeUI'].map(extract).join('\n'),h);
  installBattleBoundaries(h);const ctx=vm.runInContext('realTimeContext()',h);for(const u of allies){const c=RT.unitClock(state,u);c.gcdReadyAt=4000;c.readyAt=3500;}
  return {h,state,ctx,grid,allies,setGesture:g=>{h.inputGesture=g;vm.runInContext('unifiedGesture=inputGesture',h);},gesture:()=>vm.runInContext('unifiedGesture',h),preserved:()=>preserved,refresh:()=>vm.runInContext('refreshRealTimeUI()',h),advance:ms=>RT.advanceRealTime(state,ms,ctx,()=>.5)};

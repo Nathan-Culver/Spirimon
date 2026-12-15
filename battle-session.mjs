@@ -12,7 +12,7 @@ function battleTeams(){
 function realTimeContext(){
  const battle=getBattle(),s=getState();
  const teams=battleTeams(),active={a:(battle.multi?.allies||[battle.ally]).map(id=>s.spirits.find(i=>i.id===id)).filter(Boolean),b:battle.multi?.enemies||[battle.enemy]};
- return {active,teams:{a:teams.allies,b:teams.enemies},speciesOf:spOf,inventory:{a:s.inventory},sealers:{a:SE.ensureSealer(s),b:battle.enemySealer},rules:battle.rules||{}};
+ return {trainerName:battle.trainer?(battle.dialogueIdentity?.title||battle.dialogueIdentity?.name||'Opposing Sealer'):null,active,teams:{a:teams.allies,b:teams.enemies},speciesOf:spOf,inventory:{a:s.inventory},sealers:{a:SE.ensureSealer(s),b:battle.enemySealer},rules:battle.rules||{}};
 }
 function ensureRealTimeBattle(){
  const battle=getBattle(),s=getState();

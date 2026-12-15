@@ -24,7 +24,7 @@ export function migrateRealTimeState(legacy,now,units=[]){
  }
  state.fieldTimers=Object.fromEntries(Object.entries(legacy.fieldTimers||{}).map(([k,v])=>[k,{...v,until:shift(v.until)}]));return state;
 }
-export function unitClock(state,ind){const c=state.units[ind.id]??={readyAt:ind.animationReadyAt||0,gcdReadyAt:ind.gcdReadyAt||0,cooldowns:{},pending:null,conditions:{},buffs:{},status:null,itemReadyAt:ind.itemReadyAt||0,controlImmuneUntil:0,aiAt:state.elapsedMs+400};c.gcdReadyAt??=0;ind.moveCooldowns??={};if(c.cooldowns!==ind.moveCooldowns){for(const [id,at]of Object.entries(c.cooldowns))ind.moveCooldowns[id]=Math.max(ind.moveCooldowns[id]||0,at);c.cooldowns=ind.moveCooldowns;}c.damageDelays??=ind.cooldownDelayBudgets||{};ind.cooldownDelayBudgets=c.damageDelays;return c;}
+export function unitClock(state,ind){const c=state.units[ind.id]??={readyAt:ind.animationReadyAt||0,gcdReadyAt:ind.gcdReadyAt||0,cooldowns:{},pending:null,conditions:{},buffs:{},status:null,itemReadyAt:ind.itemReadyAt||0,controlImmuneUntil:0,faintReported:ind.hp<=0,aiAt:state.elapsedMs+400};c.gcdReadyAt??=0;ind.moveCooldowns??={};if(c.cooldowns!==ind.moveCooldowns){for(const [id,at]of Object.entries(c.cooldowns))ind.moveCooldowns[id]=Math.max(ind.moveCooldowns[id]||0,at);c.cooldowns=ind.moveCooldowns;}c.damageDelays??=ind.cooldownDelayBudgets||{};ind.cooldownDelayBudgets=c.damageDelays;return c;}
 // Delay budgets belong to each running timer; direct and ongoing damage have separate caps.
 function reportDamage(state,context,unit,options={}){
  applyDamageDelay(state,unit,options);
@@ -167,11 +167,12 @@ function expireTimers(state,context,log){
  if(c.delayedAt&&c.delayedAt<=now){log.push(...E.resolveDelayedDamage(u,context.speciesOf(u),{activeUnits:activeUnits(context),onDamage:(unit,options)=>reportDamage(state,context,unit,options)}));delete c.delayedAt;}
  if(c.itemReadyAt<=now)u.itemCooldowns={};u.controlImmuneUntil=c.controlImmuneUntil;
  }
- for(const [key,timer]of Object.entries(state.fieldTimers))if(timer.until<=now){if(key==='weather'||key==='terrain'){if(field?.[key]===timer.value){field[key]=key==='weather'?field.ambientWeather||null:null;if(key==='weather')delete field.weatherTurns;}}else{const [side,effect]=key.split('-');if(field?.sides?.[side])delete field.sides[side].screens[effect];}delete state.fieldTimers[key];}
+ for(const [key,timer]of Object.entries(state.fieldTimers))if(timer.until<=now){if(key==='weather'||key==='terrain'){if(field?.[key]===timer.value){log.push('The '+timer.value+' '+key+' effect ended.');field[key]=key==='weather'?field.ambientWeather||null:null;if(key==='weather')delete field.weatherTurns;}}else{const [side,effect]=key.split('-');if(field?.sides?.[side])delete field.sides[side].screens[effect];}delete state.fieldTimers[key];}
 }
 function pulseEffects(state,context,log){
  const live=activeUnits(context);
  for(const u of live){const sp=context.speciesOf(u),max=E.stats(u,sp).hp,c=u.conditions||{},field=u.battlefield||{};let loss=0;
+ const clock=unitClock(state,u);if(u.status==='sleep'&&state.elapsedMs>=(clock.nextSleepNotice||0)){log.push(name(u,sp)+' is fast asleep.');clock.nextSleepNotice=state.elapsedMs+6000;}
  const suffer=amount=>{if(amount<=0||u.hp<=0)return;const hp=u.hp;u.hp=Math.max(0,u.hp-amount);loss+=hp-u.hp;reportDamage(state,context,u,{amount:hp-u.hp,periodic:true});};
  if(['poison','burn','frostbite'].includes(u.status))suffer(accruedPeriodicDamage(max/32,u.status,sp,u));
  if(u.status==='toxic'){u.toxicTurns=(u.toxicTurns||0)+1;suffer(accruedPeriodicDamage(max*Math.min(6,u.toxicTurns)/96,'toxic',sp,u));}
@@ -198,7 +199,7 @@ function resolvePending(state,context,actor,clock,log,events,r){
  if(actor.lastHit&&state.elapsedMs-(actor.lastHit.at??state.elapsedMs)>8000)actor.lastHit=null;
  if(choice.type==='switch'){
   const incoming=context.teams[side].find(u=>u.id===choice.switchId&&u.hp>0),index=allies.findIndex(u=>u.id===actor.id);if(!incoming||allies.includes(incoming))return;
-  const q=context.sealers?.[side],cost=q?SE.manifestationCost(q,incoming,context.speciesOf(incoming)):0;if(q&&q.energy<cost){log.push('Insufficient Spiritual Energy to complete the release.');return;}const result=E.switchUnits(actor,incoming,context.speciesOf(incoming),{outSpecies:sp,forced:choice.forced,onDamage:ctx.onDamage});if(result.ok&&q)SE.spendEnergy(q,cost);log.push(...result.log);if(result.ok){allies[index]=incoming;const entry=unitClock(state,incoming);entry.readyAt=Math.max(entry.readyAt,state.elapsedMs+1800);entry.pending=null;}
+  const q=context.sealers?.[side],cost=q?SE.manifestationCost(q,incoming,context.speciesOf(incoming)):0;if(q&&q.energy<cost){log.push('Insufficient Spiritual Energy to complete the release.');return;}const result=E.switchUnits(actor,incoming,context.speciesOf(incoming),{outSpecies:sp,forced:choice.forced,onDamage:ctx.onDamage});if(result.ok&&q)SE.spendEnergy(q,cost);log.push(...result.log);if(result.ok){log.push(name(actor,sp)+', come back!');log.push(side==='a'?'Go! '+name(incoming,context.speciesOf(incoming))+'!':(context.trainerName||'The opposing Sealer')+' sent out '+name(incoming,context.speciesOf(incoming))+'!');allies[index]=incoming;const entry=unitClock(state,incoming);entry.readyAt=Math.max(entry.readyAt,state.elapsedMs+1800);entry.pending=null;}
  }else if(choice.type==='item'){
   const key=choice.item==='tonic'?'tonics':'ethers',inventory=context.inventory?.[side];if(!inventory?.[key]){log.push('No supplies remaining.');return;}
   if(!applyItem(target,context.speciesOf(target),choice.item,unitClock(state,target)).ok)return;
@@ -278,6 +279,7 @@ export function advanceRealTime(state,deltaMs,context,r=Math.random){
  if(state.elapsedMs>=state.nextPulseAt){pulseEffects(state,context,log);state.nextPulseAt+=EFFECT_PULSE_MS;synchronizeTimers(state,context);updateTransformations(context,log);}
  for(const side of ['a','b'])if(!context.active[side].some(u=>u.hp>0))state['undefended'+side]=(state['undefended'+side]||0)+step;else state['undefended'+side]=0;
  }
+ for(const u of allUnits(context)){const clock=unitClock(state,u);if(u.hp>0)clock.faintReported=false;else if(!clock.faintReported){clock.faintReported=true;log.push((context.teams.b.includes(u)?'Foe ':'')+name(u,context.speciesOf(u))+' fainted!');}}
  events.push(...(state.techniqueEvents||[]));state.techniqueEvents=[];
  return {log,events};
 }
@@ -301,7 +303,7 @@ export function deploySpirimon(state,context,side,ind,options={}){
  if(!result.ok){if(q)SE.restoreEnergy(q,check.cost);return {ok:false,reason:result.log.join(' ')};}
  context.active[side]=context.active[side].filter(u=>u.hp>0);context.active[side].push(ind);if(q&&!q.vowFormationClosed){q.initialManifested??=[];if(!q.initialManifested.includes(ind.id))q.initialManifested.push(ind.id);}
  const clock=unitClock(state,ind);clock.pending=null;clock.readyAt=state.elapsedMs+650;SE.setExhaustion(ind,q);
- return {ok:true,cost:check.cost,log:result.log};
+ return {ok:true,cost:check.cost,log:[side==='a'?'Go! '+name(ind,context.speciesOf(ind))+'!':context.trainerName?context.trainerName+' sent out '+name(ind,context.speciesOf(ind))+'!':'Wild '+name(ind,context.speciesOf(ind))+' joined the battle!',...result.log]};
 }
 export function supportAvailability(state,context,side,techniqueId,recipientId,{extra=0,breakVow=false}={}){
  if(context.rules?.noSupport)return {ok:false,reason:'Support is restricted in this challenge'};

@@ -15,7 +15,7 @@ function harness(){
  const units=species.map((sp,n)=>({...E.heal(E.makeIndividual(sp,4,0,E.rng(n)),sp),id:'ally-'+n,xp:71}));state.spirits=units;state.party=units.map(u=>u.id);
  const dialogs=[],toasts=[],details=[],transforms=[];let saves=0;
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- const h=vm.createContext({battleClosingDialogue:()=>false,cloneScene:()=>null,queueBattleIntroduction(){},requestStartupFullscreen(){},sceneFadeUntil:0,performance,requestsHTML:()=>'',TUTORIAL,restoreDomainRegistry,discoverCustomDomain,enemySpeech,encounterAftermath:()=>'',E,battleRewards,participantRewards,s:state,battle:{ally:units[0].id,enemy:{level:10},participants:units.map(u=>u.id),trainer:false},SE:{gainSealerXP(){},bondRecovery(){}},esc,spOf:ind=>state.species[ind.species],sprite:(sp,form)=>'<canvas data-species="'+sp.id+'" data-form="'+form+'"></canvas>',action:(type,text,value='')=>'<button data-action="'+type+'" data-value="'+value+'">'+text+'</button>',safe:()=>true,showModal:(title,html,options)=>dialogs.push({title,html,options}),toast:text=>toasts.push(text),detail:id=>details.push(id),transformSpirit:(...args)=>transforms.push(args),save:()=>saves++,render(){},endCombatState(){},questState:()=>({}),renown(){},awardBattleEquipment(){},removeRoamer(){},ensurePlayerOnPath(){},note(){}});
+ const h=vm.createContext({audio:{progressionCue:()=>{}},battleClosingDialogue:()=>false,cloneScene:()=>null,queueBattleIntroduction(){},requestStartupFullscreen(){},sceneFadeUntil:0,performance,requestsHTML:()=>'',TUTORIAL,restoreDomainRegistry,discoverCustomDomain,enemySpeech,encounterAftermath:()=>'',E,battleRewards,participantRewards,s:state,battle:{ally:units[0].id,enemy:{level:10},participants:units.map(u=>u.id),trainer:false},SE:{gainSealerXP(){},bondRecovery(){}},esc,spOf:ind=>state.species[ind.species],sprite:(sp,form)=>'<canvas data-species="'+sp.id+'" data-form="'+form+'"></canvas>',action:(type,text,value='')=>'<button data-action="'+type+'" data-value="'+value+'">'+text+'</button>',safe:()=>true,showModal:(title,html,options)=>dialogs.push({title,html,options}),toast:text=>toasts.push(text),detail:id=>details.push(id),transformSpirit:(...args)=>transforms.push(args),save:()=>saves++,render(){},endCombatState(){},questState:()=>({}),renown(){},awardBattleEquipment(){},removeRoamer(){},ensurePlayerOnPath(){},note(){}});
  vm.runInContext(['gainSpirimonXP','levelUpHTML','showTrainingAdvancement','training','shareOffering','recordBattleQuestProgress','winBattle'].map(extract).join('\n'),h);
  return {h,state,species,units,dialogs,toasts,details,transforms,saves:()=>saves,eval:code=>vm.runInContext(code,h)};
 }
@@ -96,4 +96,11 @@ test('battle evolution accepts every Type pair and every Domain, including gener
   sp.evolution='level';t.state.species[sp.id]=sp;u.species=sp.id;u.form=form;u.appearance=0;u.level=form?35:15;u.xp=u.level*18-1;u.bond=80;
   t.eval('winBattle()');assert.equal(u.form,form+1,base+'/'+alter);assert.deepEqual(t.transforms[0],[sp,form,form+1]);
  }
+});
+
+test('advancement dialogue names the attained level and plays one cue for a whole battle',()=>{
+ const t=harness(),sounds=[];t.h.audio.progressionCue=name=>sounds.push(name);t.eval('winBattle()');
+ assert.deepEqual(sounds,['level']);assert.match(t.dialogs.at(-1).html,/grew to level 5!/);
+ t.h.changes=[];t.eval('levelUpHTML(changes)');assert.deepEqual(sounds,['level'],'Rendering cannot replay a sound');
+ const quiet=harness();quiet.h.audio.progressionCue=()=>{throw Error('No false level-up cue');};for(const u of quiet.units){u.level=20;u.form=u.appearance=1;u.xp=0;}quiet.eval('winBattle()');
 });

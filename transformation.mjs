@@ -33,16 +33,17 @@ async function presentTransformation(sp,from,to){
  const oldName=sp.forms?.[from]||sp.name||'Your Spirimon',newName=sp.forms?.[to]||sp.name||'a new form';
  message.textContent=oldName+' is evolving!';
  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,scene=audio.scene;
- let frameId,timer,start=null,revealed=false,closed=false,ready=false,skipRequested=false,finish;
+ let frameId,timer,start=null,revealed=false,closed=false,ready=false,skipRequested=false,finish,sound,revealSound;
  const completion=new Promise(resolve=>{finish=resolve;});
  function close(){if(closed)return;closed=true;finish();}
+ function playRevealSound(){if(revealSound)return;sound?.stop();revealSound=audio.progressionCue('reveal');}
  function reveal(){
   if(revealed||closed)return;
   if(!ready){skipRequested=true;button.disabled=true;return;}
   revealed=true;cancelAnimationFrame(frameId);overlay.dataset.phase='complete';
   paint(1);message.textContent='Congratulations! '+oldName+' evolved into '+newName+'!';
   canvas.setAttribute('aria-label',newName);button.disabled=false;button.textContent='Continue';
-  if(audio.ctx)[74,78,81,86].forEach((note,n)=>audio.tone(note,audio.ctx.currentTime+n*.12,.55,.1,false,audio.effectsBus));
+  playRevealSound();
  }
  button.onclick=()=>revealed?close():reveal();
  // Keep game shortcuts and Escape from dismissing the results underneath.
@@ -110,7 +111,7 @@ async function presentTransformation(sp,from,to){
  function frame(now){
   if(closed||revealed)return;
   start??=now;const p=Math.min(1,(now-start)/(reduced?900:7200));
-  overlay.dataset.phase=p<.28?'gathering':p<.76?'morphing':'revealing';paint(p);
+  overlay.dataset.phase=p<.28?'gathering':p<.76?'morphing':'revealing';if(p>=.76)playRevealSound();paint(p);
   if(p>=1)reveal();else frameId=requestAnimationFrame(frame);
  }
  try{
@@ -120,10 +121,10 @@ async function presentTransformation(sp,from,to){
   if(sources.length)await Promise.race([preloadImages(sources).catch(()=>{}),new Promise(resolve=>{timer=setTimeout(resolve,2500);})]);
   clearTimeout(timer);
   if(!c){ready=true;revealed=true;overlay.dataset.phase='complete';message.textContent=oldName+' evolved into '+newName+'!';button.disabled=false;button.textContent='Continue';}
-  else{capture(from);capture(to);ready=true;button.focus({preventScroll:true});if(skipRequested)reveal();else frameId=requestAnimationFrame(frame);}
+  else{capture(from);capture(to);ready=true;if(!reduced)sound=audio.progressionCue('evolution');button.focus({preventScroll:true});if(skipRequested)reveal();else frameId=requestAnimationFrame(frame);}
   await completion;
  }finally{
-  clearTimeout(timer);cancelAnimationFrame(frameId);overlay.remove();
+  clearTimeout(timer);cancelAnimationFrame(frameId);sound?.stop();revealSound?.stop();overlay.remove();
   for(const {node,inert} of blocked)node.inert=inert;
   document.body.style.overflow=scroll;audio.setScene(scene);
   if(previousFocus?.isConnected)previousFocus.focus({preventScroll:true});
