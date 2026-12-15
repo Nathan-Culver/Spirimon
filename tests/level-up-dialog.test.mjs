@@ -77,3 +77,23 @@ test('targeted training awards the chosen EVs, stops at either cap and cannot sp
  u.evs={hp:252,might:252,defense:0,power:0,resistance:0,speed:5};t.eval("training('ally-0','speed')");assert.equal(u.evs.speed,6);assert.equal(E.geneticProfile(u).total,510);const capped=t.state.inventory.coins;t.eval("training('ally-0','power')");assert.equal(t.state.inventory.coins,capped);
  t.h.battle={};u.evs.power=0;t.eval("training('ally-0','power')");assert.equal(u.evs.power,0);assert.equal(t.state.inventory.coins,capped);
 });
+
+test('all evolving battle participants animate only after rewards are saved and battle is cleared',()=>{
+ const t=harness();
+ for(const u of t.units){u.level=15;u.xp=269;u.bond=80;}
+ t.h.transformSpirit=(sp,from,to)=>{assert.equal(t.h.battle,null);assert.equal(t.saves(),1);assert.equal(t.dialogs.length,1);t.transforms.push([sp,from,to]);};
+ t.eval('winBattle()');assert.equal(t.transforms.length,3);
+ assert.deepEqual(t.transforms.map(([sp,from,to])=>[sp.id,from,to]),t.species.map(sp=>[sp.id,0,1]));
+});
+test('final form evolution uses the unlocked form even when wearing an earlier cosmetic appearance',()=>{
+ const t=harness(),u=t.units[0];u.level=35;u.form=1;u.appearance=0;u.xp=629;u.bond=80;
+ t.eval('winBattle()');assert.equal(u.form,2);assert.deepEqual(t.transforms[0],[t.species[0],1,2]);
+});
+test('battle evolution accepts every Type pair and every Domain, including generated species',()=>{
+ const domains=['Life','Death','Fate','Void','Spirit','Psionic','Nature','Storm','Magic'];
+ for(const base of E.TYPES)for(const alter of E.TYPES.filter(type=>type!==base))for(const form of [0,1]){
+  const t=harness(),sp=E.makeSpecies('evolution-'+base+alter,base,alter,domains),u=t.units[0];
+  sp.evolution='level';t.state.species[sp.id]=sp;u.species=sp.id;u.form=form;u.appearance=0;u.level=form?35:15;u.xp=u.level*18-1;u.bond=80;
+  t.eval('winBattle()');assert.equal(u.form,form+1,base+'/'+alter);assert.deepEqual(t.transforms[0],[sp,form,form+1]);
+ }
+});
