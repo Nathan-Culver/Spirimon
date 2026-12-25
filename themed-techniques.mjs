@@ -5,6 +5,7 @@ import {canonicalDomain,DOMAIN_DEFINITIONS} from './domains.mjs';
 export {LINEAGE_TECHNIQUE_DATA};
 // Opening, utility, culmination, utility effect, culmination effect, opening category, thematic material.
 export const TYPE_TECHNIQUE_DATA={
+ Dragon:['Scale Lance','Ancient Composure','Dominion Breath','boostResistance','breakWard','spiritual','layered dragon scales, horned crests and coherent draconic breath without an assumed element'],
  Aberration:['Impossible Angle','Unblinking Witness','Non-Euclidean Fold','focus','confusion','spiritual','asymmetric eyes and folded space'],
  Beast:['Trailbreaker','Territorial Resolve','Apex Pursuit','boostMight','critical','physical','feral motion and territorial instinct'],
  Celestial:['Guiding Starshot','Merciful Constellation','Firmament Verdict','heal','breakWard','spiritual','star trails and concentric halos'],
