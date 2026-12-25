@@ -2,6 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as E from '../engine.mjs';
 const a=E.makeSpecies(41,'Beast','Plant',[]),b=E.makeSpecies(57,'Construct','Fey',[]);
+// Allocation/style tests require a damaging Physical move, independent of which
+// animal subtype a seeded catalog expansion happens to select.
+for(const sp of [a,b]){
+ const strike={...E.MOVE_CATALOG[0],power:50,type:sp.base,effect:null,accuracy:1};
+ sp.moves[0]=strike;sp.learnset.push({...strike,learnLevel:1,learnForm:0});
+}
 const ind=(sp,level=12)=>E.heal(E.makeIndividual(sp,level,0,E.rng(3)),sp);
 test('seeded terrain and negative world coordinates stay persistent',()=>{for(let x=-70;x<70;x+=3)for(let y=-40;y<40;y+=4){assert.equal(E.tile('seed',x,y),E.tile('seed',x,y));const c=E.coord(x,y);assert(c.lx>=0&&c.lx<48&&c.ly>=0&&c.ly<36);}assert.notDeepEqual(E.region('a',7,9),E.region('b',7,9));});
 test('every ordered type pair produces a valid three-form lineage',()=>{for(const base of E.TYPES)for(const alter of E.TYPES){if(base===alter)continue;const sp=E.makeSpecies(8,base,alter);assert.equal(sp.base,base);assert.equal(sp.alter,alter);assert.equal(sp.forms.length,3);assert.equal(sp.moves.length,4);assert(sp.moves.every(m=>m.speed===undefined&&Number.isFinite(m.power)));}assert.throws(()=>E.makeSpecies(1,'Beast','Beast'));assert.notEqual(E.makeSpecies(1,'Beast','Plant').id,E.makeSpecies(1,'Plant','Beast').id);});

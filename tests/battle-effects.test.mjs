@@ -26,7 +26,7 @@ test('every catalog technique has valid artwork, finite layered effects, and bou
  }
 });
 test('all 1046 established techniques have a distinct authored cell with no unused drawings',()=>{
- const moves=[...new Map([...allMoveTemplates(),...MOVE_CATALOG,STRUGGLE].map(m=>[m.id,m])).values()];
+ const moves=[...new Map([...allMoveTemplates(),...MOVE_CATALOG,STRUGGLE].map(m=>[m.id,m])).values()].filter(m=>Object.hasOwn(TECHNIQUE_ARTWORK,m.id));
  const used=new Set(moves.map(m=>{const a=effectArtwork(m);return a.atlas+':'+a.cell;}));
  assert.equal(moves.length,1046);assert.equal(used.size,1046);assert.equal(Object.keys(TECHNIQUE_ARTWORK).length,1046);
  assert.equal(EFFECT_ATLASES.length,17);

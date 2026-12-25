@@ -1,10 +1,16 @@
 import {DOMAINS} from './domains.mjs';
+import {SUBTYPE_GROUPS} from './subtype-data.mjs';
 // Curated generative references, not an exhaustive zoological taxonomy. No mass cutoff.
 // Trait values describe the adult reference; magic is layered on separately.
-export const CREATURE_TYPES=['Aberration','Beast','Celestial','Construct','Elemental','Fey','Fiend','Giant','Monstrosity','Ooze','Plant','Undead'];
+// Append restored Types so the original twelve retain their historical indices.
+export const CREATURE_TYPES=['Aberration','Beast','Celestial','Construct','Elemental','Fey','Fiend','Giant','Monstrosity','Ooze','Plant','Undead','Dragon'];
 export const CREATURE_DOMAINS=DOMAINS;
 const records=[];
-function group(type,plan,traits,names){for(const name of names.split('|'))records.push({id:name.toLowerCase().replace(/[^a-z0-9]+/g,'-'),family:names.split('|')[0],name,type,plan,traits:traits.split(' ').filter(Boolean)});}
+function group(type,plan,traits,names,manifestation,limbs){for(const name of names.split('|')){
+ const id=name.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+ if(records.some(r=>r.type===type&&r.id===id))continue;
+ records.push({id,family:names.split('|')[0],name,type,plan,traits:traits.split(' ').filter(Boolean),...(manifestation?{manifestation}:{}),...(limbs?{limbs:{...limbs}}:{})});
+}}
 group('Beast','quadruped','fur claws dig','red fox|arctic fox|fennec fox|gray wolf|dhole|African wild dog|coyote|golden jackal|bush dog|raccoon dog|maned wolf|dire wolf|thylacine');
 group('Beast','quadruped','fur claws strong','lion|tiger|jaguar|leopard|snow leopard|clouded leopard|cougar|cheetah|lynx|bobcat|caracal|serval|ocelot|fishing cat|Pallas cat|saber-toothed cat|cave lion|spotted hyena|striped hyena');
 group('Beast','quadruped','fur claws dig strong','brown bear|polar bear|American black bear|Asian black bear|sun bear|sloth bear|spectacled bear|giant panda|short-faced bear|wolverine|honey badger|European badger|American badger');
@@ -64,8 +70,32 @@ group('Ooze','amorphous','gel grasp','amber gel|ectoplasmic slime|mercurial ooze
 group('Undead','biped','hands bone','draugr|jiangshi|mummified sentinel|skeletal revenant|barrow guardian|desiccated oracle|tomb-bound walker|ancestral bone keeper|bog-preserved sentinel|shroud-bound wanderer');
 group('Undead','radial','spectral levitate','headless wraith|ancestral lantern spirit|banshee|will-o-wisp|restless shade|spectral procession|soul-flame phantom|burial mist|ghostly veil|grave echo');
 group('Undead','quadruped','bone claws','spectral hound|skeletal stag|mummified cat|revenant wolf|ghost horse|barrow bear');
-export const ANATOMY_CATALOG=Object.fromEntries(CREATURE_TYPES.map(type=>[type,records.filter(r=>r.type===type)]));
+for(const args of SUBTYPE_GROUPS)group(...args);
+for(const r of records.filter(r=>r.type==='Beast')){
+ const name=r.name.toLowerCase();
+ if(/spider|tarantula|scorpion|harvestman|pseudoscorpion|\btick\b|\bmite\b|solifuge/.test(name))r.limbs={legs:8,arms:0,wings:0,tentacles:0};
+ if(r.plan==='winged'&&r.traits.includes('shell'))r.limbs={legs:6,arms:0,wings:2,tentacles:0};
+ if(/octopus/.test(name))r.limbs={legs:0,arms:0,wings:0,tentacles:8};
+ if(/squid|cuttlefish/.test(name))r.limbs={legs:0,arms:0,wings:0,tentacles:10};
+ if(name==='velvet worm')r.limbs={legs:16,arms:0,wings:0,tentacles:0};
+ if(name==='pauropod')r.limbs={legs:18,arms:0,wings:0,tentacles:0};
+ if(name==='symphylan')r.limbs={legs:24,arms:0,wings:0,tentacles:0};
+ if(['aegirocassis','anomalocaris','opabinia','wiwaxia'].includes(name)){r.plan='aquatic';r.traits=['shell','swim'];}
+ if(name==='hallucigenia'){r.plan='many-legged';r.traits=['spines'];r.limbs={legs:14,arms:0,wings:0,tentacles:0};}
+ if(name==='pikaia'){r.plan='serpentine';r.traits=['skin','swim'];}
+}
+const dragonReferences=new Set(['wyvern','amphiptere','lindworm','wyrm','ormr','quetzal-serpent']);
+export const ANATOMY_CATALOG=Object.fromEntries(CREATURE_TYPES.map(type=>[type,records.filter(r=>r.type===type&&!(type==='Monstrosity'&&dragonReferences.has(r.id)))]));
+// A curated amphiptere already has complete artwork. Restoring its classification
+// supplies normal offline Dragon encounters without admitting unfinished images.
+export const RESTORED_DRAGON_LINEAGES={tempestrill:{base:'Dragon',alter:'Elemental',typeRevision:3}};
+export const TYPE_SUBTYPES=ANATOMY_CATALOG;
+export const SUBTYPE_REVISION=1;
+export function subtypesFor(type){return Object.hasOwn(TYPE_SUBTYPES,type)?TYPE_SUBTYPES[type]:[];}
+export function findSubtype(type,value){const id=String(value||'').trim().toLowerCase().replace(/[^a-z0-9]+/g,'-');return subtypesFor(type).find(r=>r.id===id)||null;}
+export function subtypeSummary(sp){const pair=sp.subtypes||sp.design?.subtypes;return pair?[pair.base,pair.alter].filter(Boolean).map(r=>r.type+': '+r.name).join(' · '):'';}
 export const MODIFIER_CATALOG={
+ Dragon:[['layered dragon scales and a draconic crest','scales horns'],['paired draconic wing membranes','scales wings fly'],['wingless wyrm contours and curved fangs','scales fangs'],['eastern dragon whiskers and a flowing mane','scales levitate'],['wyvern talons and articulated wing spurs','scales claws wings'],['drake shoulder plates and a heavy scaled tail','scales armor']],
  Aberration:[['recursive tendrils','tentacles eyes psionic'],['offset eyes and aperture markings','eyes psionic'],['asymmetric grasping limbs','tentacles grasp'],['fractured mirror plates','eyes armor']],
  Beast:[['layered fur and hooked claws','fur claws'],['horned brow and powerful shoulders','horns strong'],['scaled hide and biting jaws','scales fangs'],['feathered crest and talons','feathers talons']],
  Celestial:[['luminous halo and feather mantle','light wings'],['golden constellation markings','light'],['opal feathered wings','light wings fly'],['radiant ring crown','light']],
@@ -79,4 +109,4 @@ export const MODIFIER_CATALOG={
  Plant:[['symbiotic strangler vines','vines roots grasp'],['carnivorous pitcher growths','traps roots'],['parasitic sundew tendrils','traps vines'],['living thorn bark and root anchors','roots armor thorns']],
  Undead:[['spectral wisps and ancestral bone','bone spectral'],['burial wrappings and exposed ribs','bone'],['translucent ghostly contours','spectral levitate'],['preserved hide and faded soul light','bone spectral']]
 };
-export const NAME_FRAGMENTS={Aberration:['Ocul','Nyth','Vex','Fract','Spiral','Apert','Nerve','Parax'],Beast:['Fang','Pelt','Talon','Bront','Claw','Lyn','Tusk','Vulp'],Celestial:['Auri','Halo','Ser','Lumen','Dawn','Astra','Sol','Prism'],Construct:['Ferr','Kiln','Cog','Bron','Jade','Rivet','Lacquer','Porcel'],Elemental:['Gale','Rill','Cinder','Frost','Ember','Volt','Shard','Torrent'],Fey:['Syl','Lumi','Wisp','Goss','Petal','Mirth','Silk','Glim'],Fiend:['Mal','Ash','Dread','Censer','Scorn','Brim','Crown','Barb'],Giant:['Tor','Crag','Gron','Ridge','Coloss','Barrow','Terr','Plinth'],Monstrosity:['Griff','Chim','Drak','Basil','Myth','Wyrm','Mantic','Nue'],Ooze:['Gel','Mire','Amber','Dropl','Jell','Visc','Slime','Flow'],Plant:['Briar','Thorn','Moss','Reed','Nepen','Dew','Root','Bloom'],Undead:['Hush','Crypt','Wraith','Grave','Bone','Pall','Shroud','Ossi']};
+export const NAME_FRAGMENTS={Dragon:['Drak','Wyr','Ryu','Lung','Scal','Crest','Fang','Saur'],Aberration:['Ocul','Nyth','Vex','Fract','Spiral','Apert','Nerve','Parax'],Beast:['Fang','Pelt','Talon','Bront','Claw','Lyn','Tusk','Vulp'],Celestial:['Auri','Halo','Ser','Lumen','Dawn','Astra','Sol','Prism'],Construct:['Ferr','Kiln','Cog','Bron','Jade','Rivet','Lacquer','Porcel'],Elemental:['Gale','Rill','Cinder','Frost','Ember','Volt','Shard','Torrent'],Fey:['Syl','Lumi','Wisp','Goss','Petal','Mirth','Silk','Glim'],Fiend:['Mal','Ash','Dread','Censer','Scorn','Brim','Crown','Barb'],Giant:['Tor','Crag','Gron','Ridge','Coloss','Barrow','Terr','Plinth'],Monstrosity:['Griff','Chim','Drak','Basil','Myth','Wyrm','Mantic','Nue'],Ooze:['Gel','Mire','Amber','Dropl','Jell','Visc','Slime','Flow'],Plant:['Briar','Thorn','Moss','Reed','Nepen','Dew','Root','Bloom'],Undead:['Hush','Crypt','Wraith','Grave','Bone','Pall','Shroud','Ossi']};

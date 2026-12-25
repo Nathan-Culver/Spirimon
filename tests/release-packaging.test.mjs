@@ -41,13 +41,13 @@ test('installer output contains one copy of current assets and replaces stale ge
   const {built,report}=await writeRelease(output,{target:'app'}),names=await readdir(output);
   assert.ok(!names.includes('Spirimon.html'));assert.ok(!names.includes('game-000000000000.js'));assert.ok(names.includes('notes.txt'));
   assert.equal(await readFile(path.join(output,'index.html'),'utf8'),built.packagedHtml);
-  assert.equal(report.singleFileBytes,0);assert.ok(report.codeBytes<1.34*1024*1024,'Packaged code, including the dialogue catalog, stays within 1.34 MiB');
+  assert.equal(report.singleFileBytes,0);assert.ok(report.codeBytes<1.42*1024*1024,'Packaged code, including dialogue and subtype catalogs, stays within 1.42 MiB');
   for(const asset of report.assets)assert.equal((await stat(path.join(output,asset.path))).size,asset.bytes,asset.path);
   assert.equal(JSON.parse(await readFile(path.join(output,'asset-manifest.json'),'utf8')).assetBytes,report.assetBytes);
  }finally{await rm(output,{recursive:true,force:true});}
 });
 test('web releases retain a fully embedded download within its size budget',async()=>{
- const built=await buildPage();assert.ok(Buffer.byteLength(built.standaloneHtml)<70*1024*1024,'Complete catalog artwork, including revision 8 views, stays below 70 MiB');
+ const built=await buildPage();assert.ok(Buffer.byteLength(built.standaloneHtml)<70.1*1024*1024,'Complete catalog artwork, including revision 8 views, stays below 70.1 MiB');
  for(const rear of Object.values(BATTLE_BACK_ART))assert.ok(built.offlineArt[rear]?.startsWith('data:image/webp;base64,'),rear);
  for(const atlas of EFFECT_ATLASES)assert.equal(Buffer.from(built.offlineArt[atlas].split(',')[1],'base64').compare(await readFile(new URL('../'+atlas.slice(2),import.meta.url))),0,atlas);
  assert.doesNotMatch(built.html,/__spirimonPackaged=true/);

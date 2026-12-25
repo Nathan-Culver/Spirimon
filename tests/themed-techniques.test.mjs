@@ -10,9 +10,9 @@ import {LINEAGE_TECHNIQUE_DATA,allThemedTemplates,domainSignatureMoves} from '..
 import {animationProfile} from '../move-animations.mjs';
 function species(row){const sp={...E.makeSpecies('roster-'+row.id,row.base,row.alter,row.domains),...row,id:'roster-'+row.id,learnset:[],moveRevision:0};E.refreshTechniques(sp);return sp;}
 
-test('all 150 roster lineages, 12 Types and 36 Domains receive exactly three distinct additional techniques',()=>{
+test('all 150 roster lineages, 13 Types and 36 Domains receive exactly three distinct additional techniques',()=>{
  assert.equal(Object.keys(LINEAGE_TECHNIQUE_DATA).length,ROSTER.length);
- const additions=allThemedTemplates();assert.equal(additions.length,594);assert.equal(new Set(additions.map(m=>m.id)).size,594);assert.equal(new Set(additions.map(m=>m.name)).size,594);
+ const additions=allThemedTemplates();assert.equal(additions.length,597);assert.equal(new Set(additions.map(m=>m.id)).size,597);assert.equal(new Set(additions.map(m=>m.name)).size,597);
  const templates=new Set(allMoveTemplates().map(m=>m.id));
  for(const row of ROSTER){const sp=species(row),moves=sp.learnset.filter(m=>m.techniqueSource?.scope==='lineage');assert.equal(moves.length,3,row.id);for(const m of moves){assert.equal(m.techniqueSource.key,row.id);assert.ok(templates.has(m.id));}}
  for(const type of TYPES)assert.equal(TYPE_MOVES[type].filter(m=>m.techniqueSource?.scope==='type').length,3,type);

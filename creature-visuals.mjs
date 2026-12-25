@@ -1,5 +1,5 @@
 import {designHash,anatomyRecord,syncCapabilities} from './anatomy.mjs';
-const palette={Aberration:[131,81,174],Beast:[170,119,67],Celestial:[231,195,98],Construct:[108,139,148],Elemental:[217,111,63],Fey:[169,126,194],Fiend:[158,61,69],Giant:[150,134,103],Monstrosity:[117,151,103],Ooze:[103,177,142],Plant:[82,154,87],Undead:[132,159,174]};
+const palette={Dragon:[75,153,145],Aberration:[131,81,174],Beast:[170,119,67],Celestial:[231,195,98],Construct:[108,139,148],Elemental:[217,111,63],Fey:[169,126,194],Fiend:[158,61,69],Giant:[150,134,103],Monstrosity:[117,151,103],Ooze:[103,177,142],Plant:[82,154,87],Undead:[132,159,174]};
 // The same declarative geometry is used for rendering and the offline anatomy record.
 // This proves what our renderer drew; it is not a classifier for arbitrary images.
 export function renderCreaturePixels(sp,form=0,size=128){

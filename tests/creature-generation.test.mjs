@@ -9,20 +9,20 @@ import {moveFitsAnatomy,validateGeneratedMoves,generatedMoveBudget} from '../mov
 import {canEquipHeldItem,heldEquipment,generateHeldItem} from '../equipment.mjs';
 import {ROSTER} from '../roster.mjs';
 
-test('all twelve type catalogs are populated and animal references have no mass cutoff',()=>{
- assert.equal(E.TYPES.length,12);assert.ok(!E.TYPES.includes('Humanoid'));assert.ok(ANATOMY_CATALOG.Beast.length>450);
+test('all thirteen type catalogs are populated and animal references have no mass cutoff',()=>{
+ assert.equal(E.TYPES.length,13);assert.ok(!E.TYPES.includes('Humanoid'));assert.ok(ANATOMY_CATALOG.Beast.length>450);
  for(const type of E.TYPES){assert.ok(ANATOMY_CATALOG[type].length>=12,type);assert.ok(MODIFIER_CATALOG[type].length>=4,type);assert.equal(new Set(ANATOMY_CATALOG[type].map(r=>r.id)).size,ANATOMY_CATALOG[type].length);}
  assert.ok(ANATOMY_CATALOG.Beast.some(r=>r.name==='hummingbird'));assert.ok(ANATOMY_CATALOG.Beast.some(r=>r.name==='blue whale'));
  for(const row of ROSTER){assert.ok(E.TYPES.includes(row.base)&&E.TYPES.includes(row.alter));assert.notEqual(row.base,row.alter);assert.ok(row.domains.length>=1);}
 });
-test('all 132 ordered pairs deterministically create distinct forms, appropriate Domains and usable anatomical learnsets',()=>{
+test('all 156 ordered pairs deterministically create distinct forms, appropriate Domains and usable anatomical learnsets',()=>{
  let checked=0;for(const base of E.TYPES)for(const alter of E.TYPES)if(base!==alter){
  const sp=E.makeSpecies('pairs-'+base+alter,base,alter),again=E.makeSpecies('pairs-'+base+alter,base,alter);assert.deepEqual(sp,again);
  assert.equal(new Set(sp.forms).size,3);assert.ok(sp.domains.length>=1);assert.equal(new Set(sp.domains).size,sp.domains.length);
  assert.equal(sp.moves.length,4);assert.equal(new Set(sp.moves.map(m=>m.id)).size,4);assert.ok(sp.moves.every(m=>moveFitsAnatomy(m,sp.anatomy)));assert.ok(sp.moves.every(m=>sp.learnset.some(p=>p.id===m.id)));
  assert.equal(sp.design.reference.type,base);assert.equal(sp.design.modifier.type,alter);
  const valid=validateLineageImages([0,1,2].map(n=>renderCreaturePixels(sp,n)));assert.equal(valid.report.metrics.length,3);checked++;
- }assert.equal(checked,132);
+ }assert.equal(checked,156);
 });
 test('one baseline Domain is followed by repeated independent 1% checks without duplicates or reload rerolls',()=>{
  const sp={id:'fire-creature',base:'Elemental',description:'A living flame with ember vents.',domains:[]};const rolls=[.005,.1,.006,.2,.9];assignDomains(sp,()=>rolls.shift());assert.equal(sp.domains.length,3);assert.equal(new Set(sp.domains).size,3);const before=[...sp.domains];assignDomains(sp,()=>0);assert.deepEqual(sp.domains,before);
@@ -41,7 +41,7 @@ test('structured capabilities support natural and supernatural alternatives with
  const psychic=capabilitiesFromAnatomy(anatomyRecord('amorphous',['gel'],{source:'procedural-render',confidence:1}),['Psionic']);assert.equal(psychic.push.method,'telekinesis');assert.equal(psychic.crush.available,true);assert.equal(psychic.teleport.available,true);
 });
 test('visual observations must match ordered types, body plan, transformation, reference and nonhuman status',()=>{
- const sp=E.makeSpecies('observed','Construct','Plant'),observation={base:sp.base,alter:sp.alter,bodyPlan:sp.anatomy.bodyPlan,traits:sp.anatomy.traits,manipulators:sp.anatomy.manipulators,confidence:.95,referenceConfidence:.95,nonhuman:true,personhoodVisible:true,anatomySound:true,plannedSurrealism:true,typeIntegration:true,domainIntegration:true,quality:{style:.95,readability:.95,materialClarity:.95}};
+ const sp=E.makeSpecies('observed','Construct','Plant'),observation={base:sp.base,alter:sp.alter,bodyPlan:sp.anatomy.bodyPlan,traits:sp.anatomy.traits,manipulators:sp.anatomy.manipulators,confidence:.95,referenceConfidence:.95,nonhuman:true,personhoodVisible:true,anatomySound:true,plannedSurrealism:true,typeIntegration:true,subtypeIntegration:true,domainIntegration:true,quality:{style:.95,readability:.95,materialClarity:.95}};
  applyVisualObservation(sp,observation);assert.equal(sp.anatomy.source,'image-analysis');assert.equal(sp.capabilities.verified,true);
  for(const bad of [{confidence:.5},{base:'Beast'},{bodyPlan:'aquatic'},{nonhuman:false},{referenceConfidence:.5},{traits:['fur']}])assert.throws(()=>applyVisualObservation(sp,{...observation,...bad}));
 });
@@ -80,7 +80,7 @@ test('legacy Humanoid migration preserves owned and wild individuals, equipment,
 
 test('verified per-form anatomy grants equipment benefits only to the appropriate permanent form',()=>{
  const sp=E.makeSpecies('per-form','Construct','Plant'),traits=[...new Set([...sp.anatomy.traits,'hands'])];
- const observed={base:sp.base,alter:sp.alter,bodyPlan:sp.anatomy.bodyPlan,traits,limbs:{...sp.anatomy.limbs,arms:2},manipulators:2,confidence:.95,referenceConfidence:.95,nonhuman:true,personhoodVisible:true,anatomySound:true,plannedSurrealism:true,typeIntegration:true,domainIntegration:true,quality:{style:.95,readability:.95,materialClarity:.95}};
+ const observed={base:sp.base,alter:sp.alter,bodyPlan:sp.anatomy.bodyPlan,traits,limbs:{...sp.anatomy.limbs,arms:2},manipulators:2,confidence:.95,referenceConfidence:.95,nonhuman:true,personhoodVisible:true,anatomySound:true,plannedSurrealism:true,typeIntegration:true,subtypeIntegration:true,domainIntegration:true,quality:{style:.95,readability:.95,materialClarity:.95}};
  const juvenile={...observed,traits:traits.filter(t=>t!=='hands'&&t!=='grasp'&&t!=='tentacles'),limbs:{...observed.limbs,arms:0},manipulators:0};
  applyLineageObservations(sp,[juvenile,observed,observed]);
  assert.equal(individualSpecies(sp,{form:0,appearance:2}).capabilities.equipment.available,false);

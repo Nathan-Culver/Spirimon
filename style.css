@@ -735,3 +735,6 @@ body .modal:has(.level-up-list){max-width:760px;padding:16px}
  body .modal:has(.level-up-list) .level-up-level{font-size:16px}
  .modal:has(.level-up-list)>.btn-row{bottom:-10px;margin-top:4px;padding:6px 0}
 }
+
+/* Searchable type reference and lineage planner, using the existing parchment UI. */
+.subtype-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.subtype-controls label{display:flex;flex-direction:column;gap:6px}.subtype-controls input,.subtype-controls select{width:100%;min-height:40px}.subtype-name-list{max-height:42vh;overflow:auto;columns:3 150px;padding:12px 28px;border:1px solid #9caa79;border-radius:6px;background:#edf0d5}.subtype-name-list li{break-inside:avoid;padding:4px 0}@media(max-width:600px){.subtype-name-list{columns:2 120px}.subtype-controls{grid-template-columns:1fr}}

@@ -1,6 +1,22 @@
 // Individually curated pools. Each row is name | effect | percent | trigger.
 // Triggers and effect distributions are deliberately different across classifications.
 const DATA={
+Dragon:`Ancient Scales|d|8|incomingPhysical
+Draconic Core|e|7|affinity
+Wyrm Vitality|h|8|
+Unbroken Crest|z|14|control
+Sovereign Breath|e|12|heavy
+Watchful Hoard|a|9|healthy
+Scale Memory|d|10|repeat
+Wyrm Resolve|o|12|low
+Ancient Patience|c|10|repeat
+Predatory Bearing|p|8|physical
+Calm Dominion|z|12|clean
+Coiled Power|k|14|heavy
+Ridge Shelter|d|10|guarded
+Draconic Reprieve|w|10|low
+Territorial Poise|v|8|full
+Enduring Lineage|r|1|low`,
 Beast:`Pack Muscle|p|6|physical
 Hunter's Eye|a|8|hurtTarget
 Pounce|c|10|freshTarget

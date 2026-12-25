@@ -1,5 +1,5 @@
 import {assertGenerationObservation,plannedFormAnatomy} from './generation-policy.mjs';
-import {ANATOMY_CATALOG,MODIFIER_CATALOG,NAME_FRAGMENTS,CREATURE_TYPES,CREATURE_DOMAINS} from './creature-catalog.mjs';
+import {ANATOMY_CATALOG,MODIFIER_CATALOG,NAME_FRAGMENTS,CREATURE_TYPES,CREATURE_DOMAINS,SUBTYPE_REVISION,findSubtype,RESTORED_DRAGON_LINEAGES} from './creature-catalog.mjs';
 import {canSteed} from './steed.mjs';
 import {canonicalDomain,canonicalDomains,normalizeSpeciesDomains,fieldAffinities} from './domains.mjs';
 import {domainSources} from './classifications.mjs';
@@ -7,15 +7,25 @@ import {ensureIndividualPassives,ensurePassives} from './classification-passives
 export function designHash(...parts){let h=2166136261;for(const c of parts.join('|')){h^=c.charCodeAt(0);h=Math.imul(h,16777619);}return h>>>0;}
 const choose=(xs,seed)=>xs[designHash(seed)%xs.length];
 const cleanTypes=(base,alter)=>CREATURE_TYPES.includes(base)&&CREATURE_TYPES.includes(alter)&&base!==alter;
-export function buildDesign(seed,base,alter){
+export function buildDesign(seed,base,alter,subtypeChoices={}){
  if(!cleanTypes(base,alter))throw Error('Two distinct supported creature types are required.');
- const reference=choose(ANATOMY_CATALOG[base],seed+'|body'),modifier=choose(MODIFIER_CATALOG[alter],seed+'|modifier');
- const traits=[...new Set([...reference.traits,...modifier[1].split(' ')])];
+ const select=(type,role)=>{const requested=subtypeChoices?.[role];if(requested!=null&&requested!=='random'){const found=findSubtype(type,typeof requested==='object'?requested.id:requested);if(!found)throw Error('Invalid '+role+' subtype for '+type);return structuredClone(found);}return structuredClone(choose(ANATOMY_CATALOG[type],seed+'|'+type+'|'+role+'-subtype'));};
+ const reference=select(base,'base'),secondary=select(alter,'alter');
+ const fallback=choose(MODIFIER_CATALOG[alter],seed+'|modifier');
+ const modifier={type:alter,subtype:secondary.id,subtypeName:secondary.name,description:secondary.name+' transformation: '+(secondary.manifestation||fallback[0]),traits:[...secondary.traits]};
+ const traits=[...new Set([...reference.traits,...modifier.traits])];
  const stem=choose(NAME_FRAGMENTS[base],seed+'|name-a')+choose(NAME_FRAGMENTS[alter],seed+'|name-b').toLowerCase();
  const suffix=choose(['veil','scale','crest','stride','whorl','bloom','gaze','song','mantle','clasp'],reference.id+'|'+seed);
  const name=stem+suffix;
  const anatomy=anatomyRecord(reference.plan,traits,{source:'design',reference:reference.id,morphology:referenceMorphology(reference)});
- return {reference:{...reference},modifier:{type:alter,description:modifier[0],traits:modifier[1].split(' ')},anatomy,name,forms:[stem+choose(['kit','bud','mote','ling','wisp'],base+'|'+seed),name,name+' '+choose(['Regent','Sovereign','Ascendant','Elder','Warden'],seed+'|final')],description:'A '+reference.name+' transformed by '+modifier[0]+'. Its '+choose(['crest','markings','mantle','voice','footprints'],seed+'|motif')+' carries a distinctive '+choose(['spiral','lattice','crescent','branching','rippled'],seed+'|pattern')+' motif shared by all three forms.'};
+ if(reference.limbs)anatomy.limbs={...reference.limbs,wings:Math.max(reference.limbs.wings,traits.includes('wings')?2:0),tentacles:Math.max(reference.limbs.tentacles,traits.includes('tentacles')?6:0)};
+ // A material transformation does not conjure hands without planned arms.
+ if(!anatomy.limbs.arms&&!reference.traits.includes('hands')){
+  anatomy.traits=anatomy.traits.filter(t=>t!=='hands');modifier.traits=modifier.traits.filter(t=>t!=='hands');
+  anatomy.manipulators=(anatomy.limbs.tentacles||anatomy.traits.includes('grasp'))?(anatomy.limbs.tentacles||2):0;
+ }
+ const subtypes={base:{id:reference.id,name:reference.name,type:base},alter:{id:secondary.id,name:secondary.name,type:alter}};
+ return {reference,modifier,subtypes,subtypeRevision:SUBTYPE_REVISION,anatomy,name,forms:[stem+choose(['kit','bud','mote','ling','wisp'],base+'|'+seed),name,name+' '+choose(['Regent','Sovereign','Ascendant','Elder','Warden'],seed+'|final')],description:'A '+reference.name+' shaped by the '+secondary.name+' subtype: '+(secondary.manifestation||fallback[0])+'. Its '+choose(['crest','markings','mantle','voice','footprints'],seed+'|motif')+' carries a distinctive '+choose(['spiral','lattice','crescent','branching','rippled'],seed+'|pattern')+' motif shared by all three forms.'};
 }
 export function referenceMorphology(reference){
  const text=(reference.family||reference.name||'').toLowerCase(),name=(reference.name||'').toLowerCase();
@@ -40,7 +50,7 @@ export function anatomyRecord(plan,traits,extra={}){
  return {version:1,bodyPlan:plan,traits:t,limbs,manipulators:has('hands')?2:has('tentacles')?6:has('grasp')?2:0,strength:has('large')?3:has('strong')?2:1,scale:has('large')?'colossal':'ordinary',...extra};
 }
 const DOMAIN_CUES={Air:['air','wind','wing','gale','vortex'],Earth:['earth','stone','basalt','granite','sand','dig'],Fire:['fire','flame','ember','cinder','lava','furnace'],Water:['water','river','aquatic','swim','sea','ocean','fins'],Light:['light','luminous','radiant','halo'],Dark:['dark','shadow','ink','tar'],Sun:['solar','sun','dawn'],Moon:['moon','lunar'],Lightning:['lightning','volt','magnetic','electric'],Ice:['ice','frost','glacier','snow'],Metal:['metal','bronze','brass','iron','copper','armor'],Chaos:['recursive','fractal','asymmetric','paradox'],Law:['guardian','sentinel','keeper'],Creation:['woven','porcelain','origami'],Fear:['fangs','many-mouthed','horrific'],Dreams:['glamour','faerie','silk'],Life:['nectar','flower','regeneration'],Death:['bone','grave','mummy','revenant'],Spirit:['spectral','ancestral','ghost'],Psionic:['psionic','neural','nerve'],Nature:['roots','vines','fur','plant','feathers'],Void:['aperture','non-euclidean','tesseract'],Storm:['storm','thunder'],Magic:['prismatic','rune','crystal']};
-const BASE_DOMAIN={Aberration:'Psionic',Beast:'Nature',Celestial:'Light',Construct:'Metal',Elemental:'Earth',Fey:'Dreams',Fiend:'Fear',Giant:'Earth',Monstrosity:'War',Ooze:'Water',Plant:'Nature',Undead:'Spirit'};
+const BASE_DOMAIN={Dragon:'Magic',Aberration:'Psionic',Beast:'Nature',Celestial:'Light',Construct:'Metal',Elemental:'Earth',Fey:'Dreams',Fiend:'Fear',Giant:'Earth',Monstrosity:'War',Ooze:'Water',Plant:'Nature',Undead:'Spirit'};
 export function appropriateDomain(sp){
  const text=[sp.description,sp.body,sp.design?.reference?.name,...(sp.anatomy?.traits||[])].filter(Boolean).join(' ').toLowerCase(),score=new Map();
  for(const [domain,cues]of Object.entries(DOMAIN_CUES)){let n=0;for(const cue of cues)if(new RegExp('(^|[^a-z])'+cue.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^a-z]|$)').test(text))n+=2;if(n)score.set(domain,n);}
@@ -121,6 +131,8 @@ export function legacyAnatomy(sp){
 }
 export function migrateSpecies(sp){
  if(!sp||typeof sp!=='object')throw Error('Invalid saved species.');
+ const restored=String(sp.id||'').startsWith('roster-')&&RESTORED_DRAGON_LINEAGES[String(sp.id).slice(7)];
+ if(restored&&sp.typeRevision!==restored.typeRevision)Object.assign(sp,restored);
  if(sp.base==='Humanoid'||sp.alter==='Humanoid'){
   sp.legacyTypes??={base:sp.base,alter:sp.alter};const text=(sp.description||'').toLowerCase();
   const candidates=/reed|wood|vine|plant|bamboo/.test(text)?['Plant','Construct']:/mirror|offset|asymmetr|four.arm/.test(text)?['Aberration','Construct']:/bird|avian|feather|moth|fur|insect/.test(text)?['Beast','Fey']:['Fey','Construct'];

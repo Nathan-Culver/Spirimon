@@ -22,6 +22,7 @@ const PROFILE={
  Aberration:{mental:-.25,spirit:.25},
  Fey:{mental:-.25,control:-.1},
  Monstrosity:{control:-.1},
+ Dragon:{mental:-.1,control:-.1},
  Life:{nature:-.5,toxin:-.25},
  Death:{spirit:-.5,nature:.25},
  Spirit:{spirit:-.5},

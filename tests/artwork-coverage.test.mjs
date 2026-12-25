@@ -16,7 +16,7 @@ function harness(){
  vm.runInContext(['hasFinishedArtwork','speciesFor','roamerArtworkReady','normalizeWildPopulation','installRoster'].map(extract).join('\n'),h);
  return {h,state,library,eval:code=>vm.runInContext(code,h)};
 }
-test('new encounters never select unfinished or partial artwork across all 132 ordered type pairs',()=>{
+test('new encounters never select unfinished or partial artwork across all 156 ordered type pairs',()=>{
  const t=harness();let checked=0;
  for(const base of E.TYPES)for(const alter of E.TYPES)if(base!==alter){const sp=E.makeSpecies('unfinished-'+base+alter,base,alter);sp.sprites=['diagram0','diagram1','diagram2'];t.library[sp.id]=sp;}
  t.library['partial']={...E.makeSpecies('partial','Beast','Elemental'),id:'partial',proceduralArt:false,sprites:['one','two']};
@@ -24,7 +24,7 @@ test('new encounters never select unfinished or partial artwork across all 132 o
   const modifiers=E.TYPES.filter(type=>type!==base),rolls=[0,(modifiers.indexOf(alter)+.1)/modifiers.length,.95,.1];t.h.reg={biome:{types:[base]}};t.h.r=()=>rolls.shift()??.5;
   const selected=t.eval('speciesFor(reg,r)');assert.ok(t.eval('hasFinishedArtwork(library['+JSON.stringify(selected.id)+'])'));assert.equal(selected.base,base);assert.ok(selected.atlas);checked++;
  }
- assert.equal(checked,132);assert.equal(t.h.queued.length,0,'offline play must not queue impossible image jobs');
+ assert.equal(checked,156);assert.equal(t.h.queued.length,0,'offline play must not queue impossible image jobs');
 });
 test('AI discovery plans remain outside encounters until all three finished images exist',()=>{
  const t=harness();t.state.settings.aiEnabled=true;const pending=E.makeSpecies('pending','Beast','Elemental');t.library[pending.id]=pending;

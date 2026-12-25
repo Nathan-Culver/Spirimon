@@ -69,3 +69,7 @@ Normal wild, trainer, trade and facility encounters select only lineages with fi
 Legendary encounters and binding rites also require finished artwork. An unavailable legend reports the reason before starting a battle or spending ritual Energy. Its design stays queued when image generation is enabled.
 
 Artwork recovery covers owned, battle, trade, active roaming and seen species. Loading or importing an old species snapshot recovers completed images already stored under that same ID in the shared library without replacing names, stats or individual progress. Imports restore their own generation queue, and changing worlds cancels pending artwork jobs so late results cannot be installed into another save.
+
+## Ordered subtype selection
+
+The current catalog has thirteen Types and 156 ordered distinct Type pairs. Before naming, art, stat-role assignment or moves, each new lineage draws one subtype from its first Type and one from its second Type. Both selected identities are immutable through reload, evolution and generation repair. The first anchors anatomy; the second supplies a specific transformation. See [the complete subtype catalog](type-subtypes.md), including the optional planner, offline Dragon lineage and independent subtype-integration review.

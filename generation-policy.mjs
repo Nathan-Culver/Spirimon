@@ -2,6 +2,7 @@ import {GENERATION_REFERENCES} from './generation-references.mjs';
 export const GENERATION_REVISION=2;
 export const GENERATION_STYLE='Detailed painterly pixel-art-inspired JRPG creature sprites; deliberate clustered material shading, clear silhouettes at 64px, restrained highlights and clean readable surfaces. Match the approved General roster.';
 export const GENERATION_RULES=[
+ 'When selected subtypes are present, preserve BOTH named subtypes in every Form. The first supplies the anatomical anchor; the second supplies a specific material, anatomy or manifestation. Do not replace a selected ghost with a skeleton, a wolf with a generic beast, or a wyvern with an unrelated dragon body plan. Dragon is a Type distinct from Monstrosity and Beast; it does not automatically grant Fire, wings, extra limbs or a larger stat budget.',
  'Keep each Type recognizable: Beast retains a real living or extinct animal reference; Plant is dangerous or carnivorous; Monstrosity draws on myth; Giant is colossal; Ooze retains an amorphous body. Humanoid is anatomical status, never a Type.',
  'Both distinct ordered Types form one cohesive nonhuman identity. The first anchors the creature; the second transforms its materials, anatomy or manifestation. Never substitute an ordinary human.',
  'Every Form visibly expresses personhood through a face, prominent eyes, prominent mouth or face-depicting mask.',
@@ -40,11 +41,16 @@ function domainExpression(domain){
  return cues[domain]||domain+' expressed through one clear thematic motif and its material behavior';
 }
 export function completeGenerationDesign(sp){
- if(!sp.design)return sp;if(sp.generationRevision===GENERATION_REVISION&&sp.design.formPlans?.length===3)return sp;
+ if(!sp.design)return sp;
+ if(sp.subtypes){
+  sp.design.subtypes??=clone(sp.subtypes);
+  for(const role of ['base','alter'])for(const key of ['id','type','name'])if(sp.design.subtypes[role]?.[key]!==sp.subtypes[role]?.[key])throw Error('Selected '+role+' subtype cannot be changed by a generator.');
+ }
+ if(sp.generationRevision===GENERATION_REVISION&&sp.design.formPlans?.length===3)return sp;
  const d=sp.design,a=d.anatomy||sp.anatomy,seed=sp.seed||sp.id;
  const personhood=pick(['prominent amber eyes','a clearly readable face-mask','a prominent expressive mouth'],seed,'personhood');
  const motif=pick(['a suspended face-mask','paired disembodied watching eyes','a single ribbon passing through separated body pieces','a small hovering geometric heart'],seed,'spirit-motif');
- d.identity={reference:d.reference.name,modifier:d.modifier.description,personhood,motif,materials:[d.modifier.description,pick(['aged ivory and muted copper','deep teal and warm amber','slate blue and pearl','moss green and dark bronze'],seed,'materials')],temperament:sp.temperament,domainExpressions:(sp.domains||[]).map(domain=>({domain,expression:domainExpression(domain)}))};
+ d.identity={reference:d.reference.name,modifier:d.modifier.description,...(d.subtypes?{subtypes:clone(d.subtypes)}:{}),personhood,motif,materials:[d.modifier.description,pick(['aged ivory and muted copper','deep teal and warm amber','slate blue and pearl','moss green and dark bronze'],seed,'materials')],temperament:sp.temperament,domainExpressions:(sp.domains||[]).map(domain=>({domain,expression:domainExpression(domain)}))};
  let rows=clone(structures[a.bodyPlan]||structures.radial);
  if(hash(seed,'structural-path')%3===1)rows=rows.map((r,n)=>[r[0],['short tightly folded working appendages','long extended load-bearing appendages','broad braced appendages around a hollow central outline'][n],r[2]]);
  if(hash(seed,'structural-path')%3===2)rows=rows.map((r,n)=>[r[0],r[1],['tucked rounded resting silhouette','forward reaching open silhouette','arched sweeping guardian silhouette'][n]]);
@@ -94,6 +100,7 @@ export function validateGenerationPlan(sp,raw={}){
 }
 export function assertGenerationObservation(sp,observation,form=0){
  if(sp.generationRevision!==GENERATION_REVISION)return;
+ if(sp.subtypes&&observation.subtypeIntegration!==true)throw Object.assign(Error('Form '+(form+1)+' does not visibly integrate both selected subtypes.'),{repairForms:[form]});
  for(const key of ['personhoodVisible','anatomySound','plannedSurrealism','typeIntegration','domainIntegration'])if(observation[key]!==true)throw Object.assign(Error('Form '+(form+1)+' failed '+key+' verification.'),{repairForms:[form]});
  for(const key of ['style','readability','materialClarity'])if(!Number.isFinite(observation.quality?.[key])||observation.quality[key]<.8||observation.quality[key]>1)throw Object.assign(Error('Form '+(form+1)+' has insufficient '+key+'.'),{repairForms:[form]});
 }

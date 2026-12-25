@@ -7,8 +7,8 @@ import {GENERATION_REFERENCES} from '../generation-references.mjs';
 import {GENERATION_REVIEW} from '../generation-review.mjs';
 import {ROSTER} from '../roster.mjs';
 import {applyLineageObservations} from '../anatomy.mjs';
-const positive={nonhuman:true,confidence:.95,referenceConfidence:.95,personhoodVisible:true,anatomySound:true,plannedSurrealism:true,typeIntegration:true,domainIntegration:true,quality:{style:.95,readability:.95,materialClarity:.95}};
-test('all 132 new Type pairs have explicit balanced bases, strict learning sources and three structural plans',()=>{
+const positive={nonhuman:true,confidence:.95,referenceConfidence:.95,personhoodVisible:true,anatomySound:true,plannedSurrealism:true,typeIntegration:true,subtypeIntegration:true,domainIntegration:true,quality:{style:.95,readability:.95,materialClarity:.95}};
+test('all 156 new Type pairs have explicit balanced bases, strict learning sources and three structural plans',()=>{
  for(const base of E.TYPES)for(const alter of E.TYPES)if(base!==alter){
   const sp=E.makeSpecies('policy-'+base+'-'+alter,base,alter);assert.equal(sp.generationRevision,2);assert.equal(sp.design.formPlans.length,3);
   const sum=['health','might','defense','energyPower','resistance','speed'].reduce((n,k)=>{assert.ok(Number.isInteger(sp[k])&&sp[k]>=20&&sp[k]<=100,k);return n+sp[k];},0);assert.equal(sum,sp.generationProfile.baseStatTotal);assert.ok(sum>=306&&sum<=336);

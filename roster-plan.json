@@ -2200,7 +2200,7 @@
   {
     "index": 37,
     "id": "tempestrill",
-    "base": "Monstrosity",
+    "base": "Dragon",
     "alter": "Elemental",
     "forms": [
       "Skyscale",
@@ -2216,7 +2216,21 @@
       "Long serpentine flyer with broad separated feather wings and narrow wind-fringed body",
       "Grand amphiptere with an arched ribbonlike body, immense layered storm wings and a long streaming tail; no walking legs at any stage"
     ],
-    "proceduralArt": false
+    "proceduralArt": false,
+    "typeRevision": 3,
+    "subtypes": {
+      "base": {
+        "id": "amphiptere",
+        "name": "amphiptere",
+        "type": "Dragon"
+      },
+      "alter": {
+        "id": "storm-elemental",
+        "name": "storm elemental",
+        "type": "Elemental"
+      }
+    },
+    "subtypeRevision": 1
   },
   {
     "index": 38,

@@ -1,0 +1,21 @@
+{
+  "revision": 1,
+  "types": 13,
+  "orderedPairs": 156,
+  "total": 2398,
+  "counts": {
+    "Aberration": 71,
+    "Beast": 1101,
+    "Celestial": 74,
+    "Construct": 93,
+    "Elemental": 90,
+    "Fey": 105,
+    "Fiend": 84,
+    "Giant": 67,
+    "Monstrosity": 121,
+    "Ooze": 87,
+    "Plant": 278,
+    "Undead": 143,
+    "Dragon": 84
+  }
+}
