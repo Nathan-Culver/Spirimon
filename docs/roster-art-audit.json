@@ -39,7 +39,7 @@
           "sha256": "435b9d1a135558342f4277fd154120867f69e657cd8cb1fe6c2eea44cb269368"
         },
         {
-          "name": "Porcelain Sentinel",
+          "name": "Porcelarch",
           "bounds": [
             12,
             44,
@@ -86,7 +86,7 @@
           "sha256": "9c5a6429bf15bd669e6e3a2bfd63376594224a13885bbf1a5007a1400cf0017c"
         },
         {
-          "name": "Sundew Regent",
+          "name": "Drosire",
           "bounds": [
             13,
             42,
@@ -101,47 +101,47 @@
     {
       "entry": 3,
       "id": "zephyrtap",
-      "atlas": "./assets/roster/zephyrtap-v5.webp",
+      "atlas": "./assets/roster/zephyrtap-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 68092,
-      "sha256": "5215a0b315d4cc48b988e13040c4191cb1ee8c2f4a4d59bb38245c32d19a07dc",
+      "bytes": 82378,
+      "sha256": "cbd2cdd558288d3d79a970e1e153e6de1a1572a976c1de1ecdd036e74919d2fa",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Gustling",
           "bounds": [
-            43,
-            105,
-            212,
+            54,
+            116,
+            202,
             246
           ],
-          "visiblePixels": 12876,
-          "sha256": "943b48922adc9ac9251d0ea3b56640978452780ef31a524ea8d8051dd25210bc"
+          "visiblePixels": 11360,
+          "sha256": "c051bb33e449d0ad49132b2ec9e669686d121cb324c3019ee928196de866b8e8"
         },
         {
           "name": "Zephyrtap",
           "bounds": [
             14,
-            75,
+            88,
             241,
-            246
+            245
           ],
-          "visiblePixels": 20678,
-          "sha256": "9c84a39d8ff3cd43fa20d7b027add28c261e03704d2ba7b9ae475c63726e02f3"
+          "visiblePixels": 18824,
+          "sha256": "da08a121e957d949d6ec9df7f6fafa907c66d511b4cd0873b4b682923b13c9c0"
         },
         {
-          "name": "Tempest Treader",
+          "name": "Tempestride",
           "bounds": [
-            13,
-            33,
-            244,
-            246
+            12,
+            51,
+            243,
+            245
           ],
-          "visiblePixels": 31876,
-          "sha256": "8c4fbf7c24b353843e576bed7559a5f507936e26c76eaeb66ce6ce26a7da75a1"
+          "visiblePixels": 30645,
+          "sha256": "dd1fba12ad912004e41f0521e7ab0fd05aea1a63a7b39f321b1d9e78fa3b6918"
         }
       ]
     },
@@ -180,7 +180,7 @@
           "sha256": "61bbe4bfcc819abd8186c7b8323283a676215aabb8acddb50b3d997f7b4251b3"
         },
         {
-          "name": "Thousand Vigil",
+          "name": "Oculigil",
           "bounds": [
             13,
             14,
@@ -227,7 +227,7 @@
           "sha256": "dc9fb74ece562709aed8487c4f2026799ecc9fe8542aff4e78a2fc2757667463"
         },
         {
-          "name": "Verdant Witness",
+          "name": "Mycelseer",
           "bounds": [
             12,
             86,
@@ -274,7 +274,7 @@
           "sha256": "0d4e43af064016a82b353436271330e9a2de80a1814f6aa8b8d0aa40ecc5de21"
         },
         {
-          "name": "Paradox Tide",
+          "name": "Velluvium",
           "bounds": [
             24,
             65,
@@ -321,7 +321,7 @@
           "sha256": "d427784e397b57bd438f0e1d57ec2e5992a5ce1028d47e88cb244977c962a449"
         },
         {
-          "name": "Gossamer Courier",
+          "name": "Luminopter",
           "bounds": [
             21,
             55,
@@ -336,13 +336,13 @@
     {
       "entry": 8,
       "id": "veilstripe",
-      "atlas": "./assets/roster/veilstripe-v4.webp",
+      "atlas": "./assets/roster/veilstripe-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 49728,
-      "sha256": "fb12cfe06f29928b42726efa6437fc3e9f9b7efb3c15db6d31f48c593cde41af",
+      "bytes": 97812,
+      "sha256": "7e7e5b18945ef9f32490618afa150b61712ee344a29d42d4f98ae5aefc3c2544",
       "transparentBorder": true,
       "forms": [
         {
@@ -368,15 +368,15 @@
           "sha256": "bc6bdf3e7f1dea503d14b5a62bca12948379ddc37bca00ea9eb94161a2a1c975"
         },
         {
-          "name": "Pale Tracker",
+          "name": "Veilacine",
           "bounds": [
-            12,
-            86,
-            243,
-            246
+            13,
+            94,
+            241,
+            245
           ],
-          "visiblePixels": 15450,
-          "sha256": "5aed2c9dc436de02eb7ddb91c20c7d420c113acbe9fe605e8992c8f46ef46f94"
+          "visiblePixels": 15647,
+          "sha256": "a7b6c13da4efba88aec137668180a49c44d8263338326808b92b2d25350d985b"
         }
       ]
     },
@@ -415,7 +415,7 @@
           "sha256": "46011f44b04988ead66e154a4d881b79b2b5b79d3b16376a854b72a1ab7f5f77"
         },
         {
-          "name": "Valley Colossus",
+          "name": "Megalossus",
           "bounds": [
             12,
             42,
@@ -430,13 +430,13 @@
     {
       "entry": 10,
       "id": "aurelattice",
-      "atlas": "./assets/roster/aurelattice-v5.webp",
+      "atlas": "./assets/roster/aurelattice-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 77400,
-      "sha256": "1cd22503d96654695eaf4281b59180aa088a70d199df710fe94e86d9e0136c97",
+      "bytes": 158312,
+      "sha256": "4a9a2e7ace932a0cce02c967b693abd33806566e47efa9116768f66f5c1d5fa6",
       "transparentBorder": true,
       "forms": [
         {
@@ -448,7 +448,7 @@
             245
           ],
           "visiblePixels": 9971,
-          "sha256": "5a253fed03b8547f7dcedfe031e56900a0177232e7c3d44dbe76a42316ba9829"
+          "sha256": "a877ba7c1a438293cfe95c202b5e69ad524d18871bcb0a861a04d235ac936585"
         },
         {
           "name": "Aurelattice",
@@ -459,31 +459,31 @@
             246
           ],
           "visiblePixels": 23520,
-          "sha256": "07fae6f709e1baafe0beb38db36323a325942fa45e5d4ea365b498847deaf66d"
+          "sha256": "072a06577821c545059a870de51d6aa5d89c945c4b51aa1ab4424151d1b06d18"
         },
         {
-          "name": "Solar Mechanarch",
+          "name": "Aurelmane",
           "bounds": [
-            23,
-            35,
-            231,
+            46,
+            90,
+            218,
             245
           ],
-          "visiblePixels": 17974,
-          "sha256": "393f5fb59332e6e6d2e656771b8e4c96063c0f04294fd2efe59cf3c4ec55f272"
+          "visiblePixels": 14269,
+          "sha256": "b829eed47b8aa990295af42baba58f33605ce292404d1b21cab20a1832bda652"
         }
       ]
     },
     {
       "entry": 11,
       "id": "seralotus",
-      "atlas": "./assets/roster/seralotus-v4.webp",
+      "atlas": "./assets/roster/seralotus-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 96180,
-      "sha256": "08aad99bb73a3fbe6578c807afd2ea3b24bc8ba091f638f83b6eea9b0797601c",
+      "bytes": 182368,
+      "sha256": "ae9a1b5664e61ec48f0806b2113e5c1a13146ebc00db4ae6b4100701d56beee2",
       "transparentBorder": true,
       "forms": [
         {
@@ -509,28 +509,28 @@
           "sha256": "9b75576cedb1b5f45385cdfb5d6bb40d6f1bd219de681437c79867740c83f81e"
         },
         {
-          "name": "Blossom Seraph",
+          "name": "Lotoseraph",
           "bounds": [
-            13,
-            37,
-            243,
-            246
+            38,
+            75,
+            214,
+            245
           ],
-          "visiblePixels": 26671,
-          "sha256": "28512cae9db56abe987f1468ba645afacec66d0d266bc661fbac29f8b273d3b4"
+          "visiblePixels": 16583,
+          "sha256": "72d82e7f17dce65ff1b210ec748dae3d741cdf4e8fdf166c46c4282c20f88e2c"
         }
       ]
     },
     {
       "entry": 12,
       "id": "astraveil",
-      "atlas": "./assets/roster/astraveil-v4.webp",
+      "atlas": "./assets/roster/astraveil-v8.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 93728,
-      "sha256": "818916385bc7e379e5cbd24cff1b138bba903af52a36d3a6e58f4deb606f9ea1",
+      "bytes": 211106,
+      "sha256": "fec466521db2d44ee243e5146802475415a4254b41011fb9174ad3d24f2f8a0e",
       "transparentBorder": true,
       "forms": [
         {
@@ -556,28 +556,28 @@
           "sha256": "7141a048b215d3752566b330ab625f2b6595434003804978161936200f325600"
         },
         {
-          "name": "Ancestral Radiance",
+          "name": "Astralume",
           "bounds": [
             13,
-            42,
-            243,
-            246
+            15,
+            242,
+            245
           ],
-          "visiblePixels": 27754,
-          "sha256": "a85e990ae55f39d4f8e2f08e4f83b72f80cf3c8522c42d0048d7f1d6e8694b02"
+          "visiblePixels": 30496,
+          "sha256": "db4c4c15835de1745b9c56c0d374f5b9ad6d275bb246339db21c458536592a85"
         }
       ]
     },
     {
       "entry": 13,
       "id": "auroriel",
-      "atlas": "./assets/roster/auroriel-v4.webp",
+      "atlas": "./assets/roster/auroriel-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 95460,
-      "sha256": "6ae662e4d72b23d6e748079ce57ab7f37f5f17328642174d5ebb186d853b0ee2",
+      "bytes": 218362,
+      "sha256": "7e7dcbfc0dfc797adcfa6aa21980aa5992e654790706fed253cfe6de6d01e56e",
       "transparentBorder": true,
       "forms": [
         {
@@ -603,109 +603,109 @@
           "sha256": "92e86672885124f26bf94cb23f8d44a13dc561f99a4616ec72689bbca0c698d3"
         },
         {
-          "name": "Crown of Dawn",
+          "name": "Aurorion",
           "bounds": [
             15,
-            42,
-            240,
-            246
+            21,
+            242,
+            237
           ],
-          "visiblePixels": 36238,
-          "sha256": "b46dba3ceb182fa28d22d2ea9a6d7a26d739efca060b90499a9f77f669502baf"
+          "visiblePixels": 22243,
+          "sha256": "c21b3301892ee81728771647514453d837f3c88910400444db2291481feac1e1"
         }
       ]
     },
     {
       "entry": 14,
       "id": "bronzewade",
-      "atlas": "./assets/roster/bronzewade-v5.webp",
+      "atlas": "./assets/roster/bronzewade-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 55278,
-      "sha256": "cf7c71d2532ba63c57366f0f52f4d74c2e09dc7ed71d68c46a56d0d831e5b737",
+      "bytes": 69496,
+      "sha256": "8f6c3aefd8e1f01280b81cd50f3203f83339b55f562c18b7fc6909a5cebc87ec",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Rivetreed",
           "bounds": [
-            64,
-            113,
-            191,
+            62,
+            99,
+            194,
             246
           ],
-          "visiblePixels": 7490,
-          "sha256": "118722490b8d87b639fa3dada00540a34f02287516176a323ca397417879e5c9"
+          "visiblePixels": 8377,
+          "sha256": "51e206b7aabada8d1bc7c7d4673e7de3ea1f543c647646cd35aeea694392d925"
         },
         {
           "name": "Bronzewade",
           "bounds": [
-            36,
-            30,
-            219,
-            245
+            27,
+            34,
+            229,
+            246
           ],
-          "visiblePixels": 13514,
-          "sha256": "bb0c134ce771e81a43f7839c2677a4b3812cf5037acc38157e37e3053e4e737a"
+          "visiblePixels": 14379,
+          "sha256": "0e6590fe19c87c915e570f38d21571e9a43b43bcd628b750d8c55a2551d4cb13"
         },
         {
-          "name": "Heron Magistrate",
+          "name": "Ardearch",
           "bounds": [
-            23,
-            14,
-            233,
-            245
+            12,
+            21,
+            244,
+            246
           ],
-          "visiblePixels": 23505,
-          "sha256": "132911ad0eea99603e11c6940fdda36ecdfeb2e5761fe8ccef6b099b7ce2d965"
+          "visiblePixels": 25069,
+          "sha256": "a71fc4506e361987009cd99d7e38d1dbbbd6aa3564946770491eaa2436369d95"
         }
       ]
     },
     {
       "entry": 15,
       "id": "jarjell",
-      "atlas": "./assets/roster/jarjell-v5.webp",
+      "atlas": "./assets/roster/jarjell-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 61826,
-      "sha256": "2f3720b7454f308c67bc3e54cb843259d6cc48784ae9cb511c4d5ac67c8f8283",
+      "bytes": 64902,
+      "sha256": "c7d3a006ee9941990e4af48a5dd1aa417e11919848ba5f71c5d869fda235eee9",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Lacquib",
           "bounds": [
-            37,
-            93,
-            217,
+            61,
+            89,
+            194,
             246
           ],
-          "visiblePixels": 14438,
-          "sha256": "e21b2f4ce01a514c1beaaf32a236d168f3c15d37fdc10053ee9d07d2495af8ac"
+          "visiblePixels": 10049,
+          "sha256": "ff527462b0d0ac92f8cef8c7581ef8e6af634b87460f729f7471fe2f2ea72860"
         },
         {
           "name": "Jarjell",
           "bounds": [
-            19,
-            23,
-            236,
-            245
-          ],
-          "visiblePixels": 21794,
-          "sha256": "e9f34a7a1e9bb67b67e368a27166687eaa42aa74206f198f04b50e4b0bbe57d8"
-        },
-        {
-          "name": "Lacquer Custodian",
-          "bounds": [
-            18,
-            15,
-            239,
+            37,
+            68,
+            219,
             246
           ],
-          "visiblePixels": 24728,
-          "sha256": "2fe5366667af09ba4fc1f0e39e79ae8d03ee63d996fa5eeaa1f697ad8ec8a08c"
+          "visiblePixels": 16068,
+          "sha256": "a238c25bb7d47204ca6f00ea1163154726a1846a52666af20e963c251b66f482"
+        },
+        {
+          "name": "Urnwarden",
+          "bounds": [
+            12,
+            60,
+            244,
+            246
+          ],
+          "visiblePixels": 22527,
+          "sha256": "d428466cc7374843989aa888621168242a08509f980d016e571117711d924b9c"
         }
       ]
     },
@@ -744,7 +744,7 @@
           "sha256": "0cb0b32e4a2f278b678096fb196f73b2311fc2fe3dda5c523b886372a703a0f1"
         },
         {
-          "name": "Woodland Puppeteer",
+          "name": "Sylveteer",
           "bounds": [
             12,
             44,
@@ -759,47 +759,47 @@
     {
       "entry": 17,
       "id": "kilnwarden",
-      "atlas": "./assets/roster/kilnwarden-v3.webp",
+      "atlas": "./assets/roster/kilnwarden-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 82520,
-      "sha256": "2a3cd694440a8f905d6dc3e9a0d98cc193ac6c996522097731f8b0853ef5717e",
+      "bytes": 144572,
+      "sha256": "f40d8f85e4b8b64b8752603b96bef3d64001b72eb279c7d016aa094c2bfe77fe",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Cinderbolt",
           "bounds": [
-            70,
-            94,
-            186,
-            249
+            73,
+            87,
+            203,
+            238
           ],
-          "visiblePixels": 10001,
-          "sha256": "6f616bea199a808ca68874972aa2e393ff34040490c12540d911f0e815a8de8c"
+          "visiblePixels": 11567,
+          "sha256": "192d461be3123637adc4e93137fa454249e0e82d05391ecae048fb65d403123c"
         },
         {
           "name": "Kilnwarden",
           "bounds": [
-            33,
-            21,
-            222,
-            249
+            52,
+            42,
+            223,
+            242
           ],
-          "visiblePixels": 25008,
-          "sha256": "e8c2840501a21bd65e8e7d2bbad27d216aeca3187cbac4b4470e5e917d334055"
+          "visiblePixels": 17837,
+          "sha256": "831ee832fed0d3fd0410f7ff2f2e37b987afde622050160509bd68fa0adc1c7e"
         },
         {
-          "name": "Iron Hellkeeper",
+          "name": "Ferrarden",
           "bounds": [
-            15,
-            15,
-            240,
-            249
+            32,
+            100,
+            225,
+            245
           ],
-          "visiblePixels": 33073,
-          "sha256": "662cc994b7989612c74f8023dce684e3fafaa9e3af6df8c5902aeca6e6b6234c"
+          "visiblePixels": 18558,
+          "sha256": "14c06e7f35879d4bf6a5a3f82519914dd7761c63f938daf7c78bed7c13c61283"
         }
       ]
     },
@@ -838,7 +838,7 @@
           "sha256": "b1f2253f2580898d1b520d45ed6a4179490b76ce1730feaaa9b29de263b93a55"
         },
         {
-          "name": "Riverbloom Torrent",
+          "name": "Reedstrom",
           "bounds": [
             8,
             72,
@@ -853,154 +853,154 @@
     {
       "entry": 19,
       "id": "cinerwraith",
-      "atlas": "./assets/roster/cinerwraith-v5.webp",
+      "atlas": "./assets/roster/cinerwraith.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 79150,
-      "sha256": "87be1a3f869d232822a8b09cf0dab47e4a983553d3677cf39bdb70f41a5dfea9",
+      "bytes": 107062,
+      "sha256": "6f5f88663115e5c2135ee673eea6074e99055f2f8c880adfac1179d0650a9c80",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Ashwhisp",
           "bounds": [
-            53,
-            67,
-            203,
-            246
+            62,
+            68,
+            194,
+            248
           ],
-          "visiblePixels": 11105,
-          "sha256": "e33b71e98593d5db1668a3cae538cab1815a751e616b0bd142ea4a465885e3fc"
+          "visiblePixels": 9442,
+          "sha256": "c2d863f96dd2a7091201f86d22d3678edc235c1839aa477c8f721b1f760bb035"
         },
         {
           "name": "Cinerwraith",
           "bounds": [
-            28,
-            40,
-            227,
-            245
+            22,
+            56,
+            234,
+            248
           ],
-          "visiblePixels": 21721,
-          "sha256": "43dc86e1a424ddcd6f5526bb9e2622fe7887cf5bc9e12c0e95e70a498d63916a"
+          "visiblePixels": 18400,
+          "sha256": "8e219c327ec41774262115b59c1c2be513f8d73c7266ff5f3d42d2af96e31c23"
         },
         {
-          "name": "Last Emberstorm",
+          "name": "Cinerstorm",
           "bounds": [
-            13,
-            28,
-            243,
-            245
+            8,
+            54,
+            248,
+            248
           ],
-          "visiblePixels": 30305,
-          "sha256": "7dfe98d64e0fb72cf576bb192e67250188074beea79e564e6f480c35d42b2561"
+          "visiblePixels": 26480,
+          "sha256": "12e2a5fb73cd5f4179b9a953f277248c014e4194f909c79dbecb856c7e49ffb0"
         }
       ]
     },
     {
       "entry": 20,
       "id": "glasswhorl",
-      "atlas": "./assets/roster/glasswhorl-v5.webp",
+      "atlas": "./assets/roster/glasswhorl.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 94888,
-      "sha256": "300bef5403781defba07469285d88c6a7a70cc552e93bfd84df6b47b1d820ff2",
+      "bytes": 98836,
+      "sha256": "8ba06081671ec9bf26b42bee77580bcc16bc988b0b2126002ca01cfe2dc7c1c3",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Sandsplin",
           "bounds": [
-            54,
-            47,
-            202,
-            246
+            58,
+            68,
+            198,
+            248
           ],
-          "visiblePixels": 17023,
-          "sha256": "fadcd65c749de5577d6f217a323fe6f3a200457867a8a2a0baf1da050c76c74c"
+          "visiblePixels": 12228,
+          "sha256": "9fcbfdc4f5e45b3cd95ead307d9b2e7ef629a7e2804114d9ba7ae7dec1507e77"
         },
         {
           "name": "Glasswhorl",
           "bounds": [
-            35,
-            31,
-            219,
-            246
+            47,
+            36,
+            209,
+            248
           ],
-          "visiblePixels": 24810,
-          "sha256": "3585b8cdc72c23d253cb64efea4618efd315c03ffd92bcb28c45743e80fd7a30"
+          "visiblePixels": 17769,
+          "sha256": "71c8ee6dfff4467db0b4d04c0077763fce543b92e2b908912ddea4582fb96fcb"
         },
         {
-          "name": "Dune Orrery",
+          "name": "Vitrovolve",
           "bounds": [
-            17,
-            14,
+            18,
+            8,
             238,
-            245
+            248
           ],
-          "visiblePixels": 32321,
-          "sha256": "324b10513d48edd912598ccffd99ba2cad5a6cd845042067ff88c0a17efc8d73"
+          "visiblePixels": 24115,
+          "sha256": "48cb7efba28877efaa579b7348914f0c7d1f99f8d406a29de24fdbd7bbc89995"
         }
       ]
     },
     {
       "entry": 21,
       "id": "resonara",
-      "atlas": "./assets/roster/resonara-v5.webp",
+      "atlas": "./assets/roster/resonara-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 62000,
-      "sha256": "dbf51a535d834c8c8006df0899bd72b7944aa68b8e638ea74105dc231adda5f7",
+      "bytes": 174690,
+      "sha256": "5dce72f993d89dc4e06c232cc70e56c99ad07ff28f133b2caecc49a6e42b540a",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Plasmote",
           "bounds": [
-            87,
-            103,
-            170,
+            47,
+            115,
+            208,
             246
           ],
-          "visiblePixels": 6409,
-          "sha256": "252cb22cbe94b91fc59905e0b473cde63d4a571e9032b497221c732583a11e7e"
+          "visiblePixels": 6613,
+          "sha256": "92245c21408165bc21a87f23ecfc0e40a4afb372d620f73b6cb196c5f89fc8eb"
         },
         {
           "name": "Resonara",
           "bounds": [
-            12,
-            39,
-            244,
-            245
+            21,
+            63,
+            235,
+            246
           ],
-          "visiblePixels": 14777,
-          "sha256": "6ccbe02ac4169a7976708a70b57a3281e68bf3283dcd46e810d6ba12a6250545"
+          "visiblePixels": 14352,
+          "sha256": "7ee9d91f04ad056b6f755f1e2be7df19f8b582b8379df6c9a60c912aaffb4be9"
         },
         {
-          "name": "Heavenly Resonance",
+          "name": "Resonarch",
           "bounds": [
-            19,
-            32,
-            237,
-            245
+            21,
+            59,
+            235,
+            226
           ],
-          "visiblePixels": 22038,
-          "sha256": "13c020cc9835601dfddf8dd9cd4d41558b9d93719f661efa08eef3328ccfe009"
+          "visiblePixels": 18825,
+          "sha256": "a7ce97ea0b89be1c03a19e168ef05485631d4d35eed535a05e06932bffc5e75b"
         }
       ]
     },
     {
       "entry": 22,
       "id": "whiskerfey",
-      "atlas": "./assets/roster/whiskerfey-v4.webp",
+      "atlas": "./assets/roster/whiskerfey-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 68706,
-      "sha256": "d11f58d0e05125ba692b4cbc8f558bb47a97e1a9301988bb6819b1609a40c2d3",
+      "bytes": 152510,
+      "sha256": "aa622d59346ea350c8876171b1f0d36f71cc668e6db2c7d05ce1ed9df73de02d",
       "transparentBorder": true,
       "forms": [
         {
@@ -1026,15 +1026,15 @@
           "sha256": "0d170edab90fa27062aed49169d86e531048ea9a9fdc1236091ab36491dc0e28"
         },
         {
-          "name": "Velvet Regent",
+          "name": "Velvarch",
           "bounds": [
-            12,
-            45,
-            243,
-            245
+            22,
+            34,
+            241,
+            230
           ],
-          "visiblePixels": 29282,
-          "sha256": "2d0b1a3eeb936d92b4f4413567a65eae0dbd836e19630dde722d06670372d7bd"
+          "visiblePixels": 28040,
+          "sha256": "54ac816e9039b8e91543be369e1b6c5f49e543c98aece88b85d100be78593603"
         }
       ]
     },
@@ -1073,7 +1073,7 @@
           "sha256": "8452cbb97682d7841969fa3478e18d37a8cabb6b874b110481beafc20a78f718"
         },
         {
-          "name": "Gossamer Gelcourt",
+          "name": "Gelamour",
           "bounds": [
             12,
             32,
@@ -1088,47 +1088,47 @@
     {
       "entry": 24,
       "id": "silkvisage",
-      "atlas": "./assets/roster/silkvisage-v5.webp",
+      "atlas": "./assets/roster/silkvisage-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 60010,
-      "sha256": "fbbef336d82c61f660900e0c8011d510567fce58827771c9b320a687728b22f7",
+      "bytes": 53824,
+      "sha256": "08a499cdaeec215a45eba2cf3857342c6c0cd9f2cb045df2741d9f95b5ffc334",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Masklet",
           "bounds": [
-            65,
-            106,
-            191,
+            77,
+            125,
+            179,
             246
           ],
-          "visiblePixels": 8970,
-          "sha256": "3a07ef090fdb1b66398699098c2e2837488a7869a065952599fe6a7e585c99bc"
+          "visiblePixels": 6120,
+          "sha256": "e078019073d584b37e3652f4fca53f5236fd6d58627bb6fa72eb76488fbb5e0f"
         },
         {
           "name": "Silkvisage",
           "bounds": [
-            46,
-            38,
-            209,
-            246
+            56,
+            65,
+            199,
+            245
           ],
-          "visiblePixels": 15670,
-          "sha256": "350c5a8c1877a51705d2276c15bb93d11745b2ee0da99fc27cfcd8a21c5efd3b"
+          "visiblePixels": 10531,
+          "sha256": "39abe31b7e1280e6615fccffd561f4a3406e2b6f496ab13ea51c35bd2630bec6"
         },
         {
-          "name": "Sixfinger Envoy",
+          "name": "Hexavoy",
           "bounds": [
-            13,
-            49,
+            12,
+            71,
             244,
             245
           ],
-          "visiblePixels": 23782,
-          "sha256": "e2d44d9e368a0aea07f21236259e39cc0e96f9647ed338c4c308f8e5d50bde07"
+          "visiblePixels": 19131,
+          "sha256": "cb61af86ecfa87c872087a77d29cae00767e07cc895a0f7fcb9532e92fe41d9f"
         }
       ]
     },
@@ -1167,7 +1167,7 @@
           "sha256": "485b82e7b9d22764d0296b01388d9e391f31ea40f86af965848dade6565dee0b"
         },
         {
-          "name": "Thorn Court Jester",
+          "name": "Thornjape",
           "bounds": [
             13,
             51,
@@ -1214,7 +1214,7 @@
           "sha256": "536640640113467e89362363e7fd785884399a2eec7cd3c8aaf5e5d3fc71f6ab"
         },
         {
-          "name": "Infernal Briar",
+          "name": "Briarabol",
           "bounds": [
             13,
             86,
@@ -1229,13 +1229,13 @@
     {
       "entry": 27,
       "id": "chainhorn",
-      "atlas": "./assets/roster/chainhorn-v4.webp",
+      "atlas": "./assets/roster/chainhorn-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 59938,
-      "sha256": "5e1e3f690c66eb5996e20d23c490235f5a1c537443bfeba7c07ef9bf481e3ab1",
+      "bytes": 122716,
+      "sha256": "d991440e39633c4a692332d434747bd603e7fd8dae65c48e9e057f9710457684",
       "transparentBorder": true,
       "forms": [
         {
@@ -1261,15 +1261,15 @@
           "sha256": "5ff218ddf65324d9bd60bbde4e811211354fc5529c529205ef9627a5cd6ce27e"
         },
         {
-          "name": "Furnace Bailiff",
+          "name": "Catenarch",
           "bounds": [
-            12,
-            69,
-            244,
-            246
+            13,
+            96,
+            240,
+            233
           ],
-          "visiblePixels": 26264,
-          "sha256": "c33dbf65e7b0eb025b10b14f720a00db49fe90e42c9ae4e4f37ada76e0386edd"
+          "visiblePixels": 16834,
+          "sha256": "1a7121db54fd6cc699114188375d165b1cda21b7e7ba219865b4ef924b43f4d8"
         }
       ]
     },
@@ -1308,7 +1308,7 @@
           "sha256": "966e1d6f7cc69db49f39011280f505aee78bc82b19b496c1bf5f6405e182a667"
         },
         {
-          "name": "Eclipsed Herald",
+          "name": "Umbrarald",
           "bounds": [
             12,
             61,
@@ -1355,7 +1355,7 @@
           "sha256": "4282c1ef18b73d4b7458f36c1d7326ac6d45e8b6a86a7157d3ea3e437953b6e7"
         },
         {
-          "name": "Obsidian Mirefiend",
+          "name": "Obsimire",
           "bounds": [
             12,
             54,
@@ -1370,47 +1370,47 @@
     {
       "entry": 30,
       "id": "bonsaitor",
-      "atlas": "./assets/roster/bonsaitor-v4.webp",
+      "atlas": "./assets/roster/bonsaitor-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 63252,
-      "sha256": "b5f3cf9bfc2c9580f2c7a47f15e0cc085471d85dad176494690dacf762606aaa",
+      "bytes": 98704,
+      "sha256": "dcef86cc41573f0010fdeb8ee49f6b56bcfc2fe7fc39fa5f40d60fbe94f60673",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Terralow",
           "bounds": [
-            67,
-            119,
-            189,
-            246
+            70,
+            120,
+            184,
+            244
           ],
-          "visiblePixels": 9168,
-          "sha256": "7e6e8f42ddd9dd1813e3eb23b8f8eb5912a1189f451fd6922d387d39e0800664"
+          "visiblePixels": 9518,
+          "sha256": "ce706fc2295e8b70c77df7fa2ca8e8617fd1705846c20cdc372079ff98d7b689"
         },
         {
           "name": "Bonsaitor",
           "bounds": [
-            40,
-            82,
-            215,
-            246
+            49,
+            30,
+            210,
+            243
           ],
-          "visiblePixels": 18132,
-          "sha256": "f3d3ac350f55ae9b2176e30e72dcdce77e528cca5f6a18e813732ecfb64d6cc4"
+          "visiblePixels": 13350,
+          "sha256": "04fa932178ac66270ed2b268bced392f1a64c5b186fc7e3cb4dfa638c73f6501"
         },
         {
-          "name": "Terrace Patriarch",
+          "name": "Bonsaiarch",
           "bounds": [
-            12,
-            71,
-            244,
-            246
+            40,
+            139,
+            219,
+            245
           ],
-          "visiblePixels": 28523,
-          "sha256": "efd8ad32480c78b8200d958cfa8266a77b1ef1242163930b985a8f7ecfe5ffad"
+          "visiblePixels": 10723,
+          "sha256": "6349c5ee1095992ec25d5b291c036e5287d32a4daf2e2134d36f86e4aa61265e"
         }
       ]
     },
@@ -1449,7 +1449,7 @@
           "sha256": "cf0b6524fc557863d1d562e08988b9bea7422fd195ce2032e2c128b461f8fba3"
         },
         {
-          "name": "Monsoon Grandfather",
+          "name": "Cumulgron",
           "bounds": [
             12,
             39,
@@ -1464,60 +1464,60 @@
     {
       "entry": 32,
       "id": "lacquertor",
-      "atlas": "./assets/roster/lacquertor-v3.webp",
+      "atlas": "./assets/roster/lacquertor-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 62600,
-      "sha256": "f12244650eea40ac1307a4df354e1c332ed3616f68aa2574207a430487c132ee",
+      "bytes": 77196,
+      "sha256": "43fa86a0f21d44d165ffb158729008ee757a9ef6516b18964ba07f8f74811849",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Plinthkin",
           "bounds": [
-            60,
-            128,
-            196,
-            249
+            49,
+            127,
+            184,
+            244
           ],
-          "visiblePixels": 10771,
-          "sha256": "016bb35f26b422277d8b1ed2851d80bcaf2cd66ac6d310018b8ab372f7e5127c"
+          "visiblePixels": 11780,
+          "sha256": "d1f3359b3c4729848b77d0286ee5d9da8d6f282ff8f4134ddb71fd687ebf0930"
         },
         {
           "name": "Lacquertor",
           "bounds": [
-            39,
-            94,
-            215,
-            249
+            77,
+            113,
+            214,
+            245
           ],
-          "visiblePixels": 18551,
-          "sha256": "3600c0104226c97c8d66995fd602afa0cb8bfafc3e01be394463afac1e13c2cc"
+          "visiblePixels": 6156,
+          "sha256": "8ebf329bcb53fa9aaf1d27f7a9e38a000ec7d7fbd57cd122bf303d8414b08fe4"
         },
         {
-          "name": "Living Fortress",
+          "name": "Lacquerith",
           "bounds": [
-            11,
-            74,
-            246,
-            250
+            42,
+            137,
+            222,
+            245
           ],
-          "visiblePixels": 30378,
-          "sha256": "d813b90624025555991e563b2630c0e839dca91a133fb91c2eeb52bd4b37fb1a"
+          "visiblePixels": 11237,
+          "sha256": "7955c2869bc61969be9c68fb9035cbe6d43bda3d9807ca1e324565653f2da0d6"
         }
       ]
     },
     {
       "entry": 33,
       "id": "barrowgron",
-      "atlas": "./assets/roster/barrowgron-v4.webp",
+      "atlas": "./assets/roster/barrowgron-v8.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 60870,
-      "sha256": "06d04d2e06267175796a02d916ae3cde3dc1ee9067b874a8253c7ac8f538cf37",
+      "bytes": 153458,
+      "sha256": "5cc5b2007dbc132b9218ab34ffbde416f2582a9424e56b992cf7dfe167f6dec8",
       "transparentBorder": true,
       "forms": [
         {
@@ -1543,109 +1543,109 @@
           "sha256": "1ffd8f951d6f88dc9faed3c0c7ac76a1e5d6091d1b15dc3d901ecec862ee355e"
         },
         {
-          "name": "Sepulcher Titan",
+          "name": "Sepulgron",
           "bounds": [
-            12,
-            55,
-            244,
-            246
+            13,
+            15,
+            242,
+            245
           ],
-          "visiblePixels": 28394,
-          "sha256": "f7a0f869978b210ac388893ed8b7315a33e48f436dfc1aeaef1d9c7334e6125a"
+          "visiblePixels": 32067,
+          "sha256": "fcb7a86bcf5b5fa394fb1ffec29129a15d8894a70ce9842da3ffcb0e332f932a"
         }
       ]
     },
     {
       "entry": 34,
       "id": "silkclasp",
-      "atlas": "./assets/roster/silkclasp-v5.webp",
+      "atlas": "./assets/roster/silkclasp-v8.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 66098,
-      "sha256": "b42c76829085ebad3f80b25b02d4540092a5c7659225fc6d5e77d6a6d82bf59a",
+      "bytes": 155678,
+      "sha256": "3ed9436e07e161fc142ae53fa57f95e8fea18c61074216aefb0009f2f4d256cc",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Mothling",
           "bounds": [
-            76,
+            75,
             107,
-            178,
-            245
+            181,
+            246
           ],
-          "visiblePixels": 6284,
-          "sha256": "546183b174096c3dee3cf377215cb7b7276dd913d9825e9dc0b5987c65fa8a6f"
+          "visiblePixels": 7022,
+          "sha256": "989f81d6ae6e5116bade03d77786946376cc038065871d74840b3daf827cd853"
         },
         {
           "name": "Silkclasp",
           "bounds": [
-            28,
+            27,
             41,
-            227,
-            245
+            228,
+            246
           ],
-          "visiblePixels": 16435,
-          "sha256": "74edef2506e6667e51f47d44499ac581c62398743dbd791273b1ac1d59c2b36a"
+          "visiblePixels": 18701,
+          "sha256": "be6d4dd609a09f26f234352ee4386313cceb25f9934637c1dcf7cccca2833c7e"
         },
         {
-          "name": "Mothmask Adept",
+          "name": "Lepidact",
           "bounds": [
-            12,
-            38,
-            244,
+            13,
+            44,
+            243,
             245
           ],
-          "visiblePixels": 26152,
-          "sha256": "f8fc81cd2aa9be177eacf6c7517bed49243f73126a6a269e9490cce121641abf"
+          "visiblePixels": 25621,
+          "sha256": "8dbd41fc3874861fe216443525e24280077dbca5399881d63d7bc33136432ba9"
         }
       ]
     },
     {
       "entry": 35,
       "id": "wickerstride",
-      "atlas": "./assets/roster/wickerstride-v5.webp",
+      "atlas": "./assets/roster/wickerstride-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 77124,
-      "sha256": "a6039abc84768f53301017835371f1f8f0830d3a5c5131fbf4a58f75aa284374",
+      "bytes": 77296,
+      "sha256": "af0074d0dc66ae09db2bb97999a9536aa4c039d0654dd8e1034fc367572954b3",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Reedkin",
           "bounds": [
-            71,
-            83,
-            183,
-            245
+            77,
+            101,
+            179,
+            246
           ],
-          "visiblePixels": 7818,
-          "sha256": "0c671be3511432cefd42d0ba6073b59d39b8afa0ad7785c9f3a525063651a83e"
+          "visiblePixels": 5979,
+          "sha256": "ee4958ba1bd4fa6e063c6ed64046560c0f124f2cbfa798720628b53664974310"
         },
         {
           "name": "Wickerstride",
           "bounds": [
-            46,
-            16,
-            210,
+            54,
+            35,
+            201,
             245
           ],
-          "visiblePixels": 14453,
-          "sha256": "a266ac8bfb76646977c90d7aa0db5901b12213351da5ecae17d862e46e4d6a65"
+          "visiblePixels": 11146,
+          "sha256": "bbe80df34a1aaf2f9613c6bf806cd32b2f6a12404908298c38e0d598286594ec"
         },
         {
-          "name": "Bamboo Wayfarer",
+          "name": "Wickerroam",
           "bounds": [
-            13,
-            17,
-            243,
-            245
+            12,
+            23,
+            244,
+            246
           ],
-          "visiblePixels": 30612,
-          "sha256": "5cde17bf0e664f4ae60925b9ab0436adf7b68386231e212e296034b36ae7c61f"
+          "visiblePixels": 26696,
+          "sha256": "fc515aa257b381e7830c4f43e9572ba4b49b4f48d1194fd14964a5178e3f4ee8"
         }
       ]
     },
@@ -1684,7 +1684,7 @@
           "sha256": "4d91560515b467a90bcbe6ec677d475d0270980c7d57b76f0dc13fa466885f88"
         },
         {
-          "name": "Manyhand Reflection",
+          "name": "Mirroryx",
           "bounds": [
             13,
             18,
@@ -1731,7 +1731,7 @@
           "sha256": "6559394ec90fb44902f8a7ef6ae33c9bee13fa96879e69c65c8250f6499103be"
         },
         {
-          "name": "Iridescent Envoy",
+          "name": "Iridavian",
           "bounds": [
             13,
             34,
@@ -1778,7 +1778,7 @@
           "sha256": "6c5dc56fa190af37a6ba33f06d32117b4d1b09eb0cce512b645aa1a84e84fec1"
         },
         {
-          "name": "Storm Amphiptere",
+          "name": "Tempestrel",
           "bounds": [
             12,
             58,
@@ -1793,13 +1793,13 @@
     {
       "entry": 39,
       "id": "reinroot",
-      "atlas": "./assets/roster/reinroot-v4.webp",
+      "atlas": "./assets/roster/reinroot-v8.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 63652,
-      "sha256": "2a457bb10b9d48c80aeb806e9eb94c3bd1fe7b9685252239ff2aad72c0f22ce7",
+      "bytes": 153628,
+      "sha256": "b0779127535a2b7c4049a4db4566af51e424784dff9a765639505d79cbd6fdb7",
       "transparentBorder": true,
       "forms": [
         {
@@ -1825,15 +1825,15 @@
           "sha256": "f4f875ee11119e17871ca0f1010026a0a578568ec1c42a8f42c71b207d6a8f46"
         },
         {
-          "name": "Strangler Kelpie",
+          "name": "Strangallop",
           "bounds": [
-            12,
-            71,
-            244,
-            246
+            13,
+            37,
+            243,
+            245
           ],
-          "visiblePixels": 21166,
-          "sha256": "28d9dd19f37e1dc1b3f5742c508abdf3cee6847b7fecdfc4d53ac8d3548aaabc"
+          "visiblePixels": 25017,
+          "sha256": "70654e917661f38474a3e748c9bc91e833d5310aa09311992d2152bad16bd6cf"
         }
       ]
     },
@@ -1872,7 +1872,7 @@
           "sha256": "c9d36387ac714022af4b7981c01964ce381ff552569936c9f527211cb14ee15a"
         },
         {
-          "name": "Bronze Fenghuang",
+          "name": "Bronzhuang",
           "bounds": [
             12,
             59,
@@ -1919,7 +1919,7 @@
           "sha256": "83c941cecc355a5787cef5f42381f530d4bed03dea6ada772a5c0e47909140a4"
         },
         {
-          "name": "Basilisk of Glass",
+          "name": "Vitrilord",
           "bounds": [
             13,
             29,
@@ -1934,47 +1934,47 @@
     {
       "entry": 42,
       "id": "amberwork",
-      "atlas": "./assets/roster/amberwork-v5.webp",
+      "atlas": "./assets/roster/amberwork-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 58592,
-      "sha256": "fd0fff4895cee6643228c130e37ef82fc6b6cab093b9df489cd6a01c8ddcc30d",
+      "bytes": 65864,
+      "sha256": "3c16964050fa4eb7289ba9f591d81af4d01921e590485850df6345a067571129",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Ambit",
           "bounds": [
-            43,
-            166,
-            213,
+            47,
+            170,
+            208,
             246
           ],
-          "visiblePixels": 7652,
-          "sha256": "316dabce60ba848c0e8cab83e9dc0e165b9cf58b63bfdd2b409461997db54b16"
+          "visiblePixels": 6706,
+          "sha256": "3016f9c7ce040de039156b18ffa36dd629de63182241ff4a29d60a55d45cc9f6"
         },
         {
           "name": "Amberwork",
           "bounds": [
-            30,
-            103,
-            225,
+            39,
+            112,
+            216,
             246
           ],
-          "visiblePixels": 16923,
-          "sha256": "993008511331f07e79ede7240b9f33ea6f213880ca758b49bed06e5e00e55bf5"
+          "visiblePixels": 13355,
+          "sha256": "6aa1139dd28cffece8070456f81d02fb722a16a626cad4b84050159f2822ea45"
         },
         {
-          "name": "Living Reliquary",
+          "name": "Amberelique",
           "bounds": [
             12,
-            64,
+            62,
             244,
             246
           ],
-          "visiblePixels": 25194,
-          "sha256": "c739f96d67816518e46496e475b0bf763e7122e7712408eebaa232dcb50d44fd"
+          "visiblePixels": 24451,
+          "sha256": "e850593f412fb4d71d4929880af0804b3f9d075bf76c570312658fa7854983dd"
         }
       ]
     },
@@ -2013,7 +2013,7 @@
           "sha256": "4eeaeb384e17d888715c755270fcce4f6b3256e823d968352a38728ad5313ae8"
         },
         {
-          "name": "Celestial Tidelight",
+          "name": "Halolume",
           "bounds": [
             12,
             22,
@@ -2028,47 +2028,47 @@
     {
       "entry": 44,
       "id": "nepentide",
-      "atlas": "./assets/roster/nepentide-v5.webp",
+      "atlas": "./assets/roster/nepentide-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 62104,
-      "sha256": "76c122940d14f02d1f013191ab552b38e6f41380d5e2d6228ed1424334d13801",
+      "bytes": 70592,
+      "sha256": "c020f29a4c8d998e71388ebdd12cebc7f9c3a7e8d037089ae4336ea01477bb53",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Pitchdrop",
           "bounds": [
-            74,
-            153,
-            183,
+            70,
+            151,
+            185,
             246
           ],
-          "visiblePixels": 5757,
-          "sha256": "498afac1f263cf47f0bf92cabb4f6d09c020a050b4009a8f72cfccd8714bb38f"
+          "visiblePixels": 5614,
+          "sha256": "d141ebe72b36b3cf57c4ea070db3090e56019a85aab980378e7bb7c9fa6d3a67"
         },
         {
           "name": "Nepentide",
           "bounds": [
-            45,
+            47,
             74,
-            210,
+            209,
             246
           ],
-          "visiblePixels": 16458,
-          "sha256": "b58e8ec2b4d5e706c4e892bf76dde94e8796b84bc25d4f170e0118ca81b74a5d"
+          "visiblePixels": 14988,
+          "sha256": "c8e5f178840f14c17e636c2d0f9f1903e7e92e810d4d370622de055b6761bee5"
         },
         {
-          "name": "Pitcher Deluge",
+          "name": "Nepenturge",
           "bounds": [
             12,
-            81,
+            74,
             244,
-            245
+            246
           ],
-          "visiblePixels": 24926,
-          "sha256": "daceb30241e2cfe1afc1787f59cc3e7ff6864914d147f04312d4839d676d9650"
+          "visiblePixels": 24991,
+          "sha256": "6e75d20b8ae87cb197be58e57b36f14473220a14abf61ffbcc04672f18f7e88f"
         }
       ]
     },
@@ -2107,7 +2107,7 @@
           "sha256": "bfae78c51a4a816358deb3a8d20c2523b43cb7bde30d19bf6944b2f7fc9b9083"
         },
         {
-          "name": "Ossuary Drift",
+          "name": "Ossivane",
           "bounds": [
             12,
             67,
@@ -2154,7 +2154,7 @@
           "sha256": "7bf593da20aa4d6cf1891bde59b82fbfe68446b6d3fdac292b7f9af2cfa85bb7"
         },
         {
-          "name": "Ironwood Snare",
+          "name": "Strangliron",
           "bounds": [
             12,
             50,
@@ -2169,47 +2169,47 @@
     {
       "entry": 47,
       "id": "fumepitcher",
-      "atlas": "./assets/roster/fumepitcher-v5.webp",
+      "atlas": "./assets/roster/fumepitcher-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 64088,
-      "sha256": "463048716e8324bb6a75b74bd36b161463d4f444cf43fda2cee18f1b3f73a6f9",
+      "bytes": 74216,
+      "sha256": "f6652008cfa022d9bf2f12a71a193308d81474a77588e4d5e215d088a2dc17a9",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Censerpod",
           "bounds": [
+            67,
             89,
-            78,
-            166,
-            245
+            189,
+            246
           ],
-          "visiblePixels": 6123,
-          "sha256": "5cdfa61494e11e1b24d1a8de2854727e9ede46bb7446a888c88806ab167e7569"
+          "visiblePixels": 6637,
+          "sha256": "2a7d6e89af219a98db54533384298ba3e93b6311eee42be41d4b4e3b1008ee35"
         },
         {
           "name": "Fumepitcher",
           "bounds": [
-            21,
-            57,
-            234,
+            12,
+            69,
+            244,
             246
           ],
-          "visiblePixels": 18949,
-          "sha256": "a373635a13cdbf5b71dcb98e07936ff9d0ac1af7ba3404af6a55bf0736742d28"
+          "visiblePixels": 18713,
+          "sha256": "301a97d8326f7402e81041d2458e1e0f7359efc4c25b3ad3e6a64077d645f5eb"
         },
         {
-          "name": "Censer Tyrant",
+          "name": "Fumetyr",
           "bounds": [
-            16,
-            14,
+            15,
+            28,
             241,
-            245
+            246
           ],
-          "visiblePixels": 25480,
-          "sha256": "f4ac7a75432e210a99226b99bfb3f578d7c99cf9572184e6ad394100f9b98768"
+          "visiblePixels": 26221,
+          "sha256": "20ad2a1c122944b31117faff7282f89d36c24a692a26d247ca7714e96f1ce5d3"
         }
       ]
     },
@@ -2248,7 +2248,7 @@
           "sha256": "d9710969f042ea65843a49b4973f8103c498a2699fd0523cbaabe08838e58fb2"
         },
         {
-          "name": "Stinging Grovebeast",
+          "name": "Nettlequill",
           "bounds": [
             13,
             54,
@@ -2263,47 +2263,47 @@
     {
       "entry": 49,
       "id": "jianglume",
-      "atlas": "./assets/roster/jianglume-v5.webp",
+      "atlas": "./assets/roster/jianglume-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 59168,
-      "sha256": "2f63ea525843e0a1e48b178413d18ec331ceea1219e853496ee326fa841ec151",
+      "bytes": 58582,
+      "sha256": "366c9b3f32dba673805264917fe6f88d89356ad9839fb18d39ad1b2a242b31fe",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Hushwick",
           "bounds": [
-            67,
-            120,
-            188,
+            83,
+            115,
+            173,
             246
           ],
-          "visiblePixels": 6779,
-          "sha256": "9ecc89d08a2e17401764f4cf598e35cf58fb72a48e34ef360c94878c306498fa"
+          "visiblePixels": 4877,
+          "sha256": "25379b3eeb3fc971910c485a3b3be048a0c2e1b545ac79fbef5038709fe9aeff"
         },
         {
           "name": "Jianglume",
           "bounds": [
-            33,
-            50,
-            223,
+            39,
+            74,
+            216,
             246
           ],
-          "visiblePixels": 19874,
-          "sha256": "dc7138481c18617553faaf444406f64151610ceb4e9686bcb02ba79463088a1f"
+          "visiblePixels": 14480,
+          "sha256": "96d879f11d643866619a2f888a8a8df28cd5812bdc8da6ae1a277ddfd928a42b"
         },
         {
-          "name": "Lantern Ancestor",
+          "name": "Jiangtern",
           "bounds": [
             12,
-            69,
+            40,
             244,
             246
           ],
-          "visiblePixels": 26322,
-          "sha256": "9f3da0317973d8d5e1b51027d5a7ace83eb495340b93f5b6090fb206ff049a19"
+          "visiblePixels": 24267,
+          "sha256": "4d7d00f252c72ced89750b479de020a179aafd6fe6547930fc4e5531c10fbab1"
         }
       ]
     },
@@ -2342,7 +2342,7 @@
           "sha256": "f7d34464783e96c9c6eb271f00e2d3b6d140c70acf861f945766606b3837b2f5"
         },
         {
-          "name": "Tempest Revenant",
+          "name": "Draugast",
           "bounds": [
             12,
             48,
@@ -2389,7 +2389,7 @@
           "sha256": "279764ffca679bcd3721deac5f41367815448191df3f84bf004798111cfc9034"
         },
         {
-          "name": "Aether Sovereign",
+          "name": "Aethergnath",
           "bounds": [
             12,
             105,
@@ -2436,7 +2436,7 @@
           "sha256": "fb00cfacf74e0edde021296e64c2d7ad69cf5966e1dcba5176af20282e7bb009"
         },
         {
-          "name": "Bramble Sovereign",
+          "name": "Bramblethane",
           "bounds": [
             12,
             65,
@@ -2483,7 +2483,7 @@
           "sha256": "73c88cf4a03b65a4db21776805ace383fa7025c4424c386f99a10006e50e4cb5"
         },
         {
-          "name": "Cinder Sovereign",
+          "name": "Cindrakirin",
           "bounds": [
             12,
             46,
@@ -2530,7 +2530,7 @@
           "sha256": "67a9c89e3902943200625783d9249e6f27fb35ff0b4530cc689e94109bf0aa86"
         },
         {
-          "name": "Dusk Sovereign",
+          "name": "Duskivett",
           "bounds": [
             17,
             59,
@@ -2545,47 +2545,47 @@
     {
       "entry": 55,
       "id": "embermoth",
-      "atlas": "./assets/roster/embermoth-v5.webp",
+      "atlas": "./assets/roster/embermoth-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 54794,
-      "sha256": "4cb4453f5ae9720505b659f0b50f989608ee8923266d139ae0f8295aca085808",
+      "bytes": 112148,
+      "sha256": "be8b0baad45ae533d147243cd96908ae79d57f52695046d1bab259df09c14930",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Emberlet",
           "bounds": [
-            77,
-            154,
-            178,
-            246
+            61,
+            100,
+            196,
+            211
           ],
-          "visiblePixels": 3714,
-          "sha256": "3025965b83a0e6527a22e13189014b4973ee53936233bb5eba6ee82596746c3a"
+          "visiblePixels": 7032,
+          "sha256": "4445bc5f9bf94d4814498ab5bf370e86182805a2a07b3afaf830d6f86a8fca2d"
         },
         {
           "name": "Embermoth",
           "bounds": [
-            33,
-            79,
-            222,
-            246
+            53,
+            89,
+            211,
+            223
           ],
-          "visiblePixels": 16571,
-          "sha256": "7fb4e0685908716d3d892b66fea9ba9fa684631b9a65c0b6d5ad8eabfb8fc581"
+          "visiblePixels": 10196,
+          "sha256": "3d1c646cab59e5494a0489931b91c34b287f17008d2cee5e6719f7eb8ff548e6"
         },
         {
-          "name": "Ember Sovereign",
+          "name": "Embermelt",
           "bounds": [
-            12,
-            56,
-            244,
-            246
+            44,
+            83,
+            215,
+            238
           ],
-          "visiblePixels": 27887,
-          "sha256": "7d1c9b5bb3a4e307762cf1c08f7684d157a73be828e322375c5274658af087c2"
+          "visiblePixels": 16148,
+          "sha256": "f4a40041cd2613d73c09b8d4108a30d39209bf7f1ce234f08c0ee0b458dd2b66"
         }
       ]
     },
@@ -2624,7 +2624,7 @@
           "sha256": "faefbdd4e44ba00a78717bb845ac34c3207b4a7414150b2e1dd68e163d7112a1"
         },
         {
-          "name": "Frost Sovereign",
+          "name": "Frostrake",
           "bounds": [
             21,
             50,
@@ -2671,7 +2671,7 @@
           "sha256": "fdd0139b2922a6cd1ee31be7a096d324975d77eac8ea6c436eba2acae5ffe3dc"
         },
         {
-          "name": "Gloom Sovereign",
+          "name": "Gloomtusk",
           "bounds": [
             12,
             61,
@@ -2686,13 +2686,13 @@
     {
       "entry": 58,
       "id": "hollowbloom",
-      "atlas": "./assets/roster/hollowbloom-v5.webp",
+      "atlas": "./assets/roster/hollowbloom-v8.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 50820,
-      "sha256": "9f5dde382bc0d69928512fc40ff0cfb8d7137cd013f55b2dd019e6cbc817da0c",
+      "bytes": 149774,
+      "sha256": "a436e73e70f8ab4f15e1bab5bcefec9ba409850e7b3044684f8fc3c0ddc08c9c",
       "transparentBorder": true,
       "forms": [
         {
@@ -2718,15 +2718,15 @@
           "sha256": "f03250c674cbad1beab3ba00d1513846d80cf93ffd8253cd7f3d6e7c36fd90b2"
         },
         {
-          "name": "Hollow Sovereign",
+          "name": "Hollowgraven",
           "bounds": [
-            12,
-            70,
-            244,
-            246
+            13,
+            23,
+            243,
+            245
           ],
-          "visiblePixels": 26809,
-          "sha256": "9b2f356d45266dd6f4e12bb92c46b9564ceda5d7c4b9e1fe1287a0dc07f568f3"
+          "visiblePixels": 35675,
+          "sha256": "f4e0b75d1f1068fc8c1b79ced14952dc1c6b68281b6ffd04de88686de274c05b"
         }
       ]
     },
@@ -2765,7 +2765,7 @@
           "sha256": "0d3c1fcab34a2099318932af32c0a643dbf4236b0d46850c56a973b2fd1794d9"
         },
         {
-          "name": "Ivory Sovereign",
+          "name": "Ivorygale",
           "bounds": [
             12,
             35,
@@ -2812,7 +2812,7 @@
           "sha256": "1e04582a90fa331870d1e77e300ec9d6061b67980341983a0d3ae563c3dc617a"
         },
         {
-          "name": "Jade Sovereign",
+          "name": "Jadengorge",
           "bounds": [
             12,
             75,
@@ -2827,47 +2827,47 @@
     {
       "entry": 61,
       "id": "kelpveil",
-      "atlas": "./assets/roster/kelpveil-v5.webp",
+      "atlas": "./assets/roster/kelpveil-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 47662,
-      "sha256": "a277f41ad7c56418898ba9b669bcbd8bd51b9821e020c54d6a8b507faf48c089",
+      "bytes": 42346,
+      "sha256": "2d6c37199bc8c7d13d78d76443ed9a34bda2cd6146b4a154fc7deb6019a3f458",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Kelplet",
           "bounds": [
-            85,
-            178,
-            171,
-            245
+            84,
+            180,
+            173,
+            246
           ],
-          "visiblePixels": 3796,
-          "sha256": "b68a29fbcc37408e25e6e5350c9fe1662fcec81e35dd00e4ddaab6172ec64ebf"
+          "visiblePixels": 3896,
+          "sha256": "83dcda1b86ca169d5c7e1ee338aa7076d9149d0f14b587a540fd15ab8b6ab2b7"
         },
         {
           "name": "Kelpveil",
           "bounds": [
-            31,
-            143,
+            30,
+            149,
             226,
             246
           ],
-          "visiblePixels": 10464,
-          "sha256": "160005000a7b4d832f1ed0179e120096970f9fc9e514a9a37a4bbf1b0bc32c79"
+          "visiblePixels": 10025,
+          "sha256": "bb0f479993c4ec2176e0e398e9dc5c77669e45a5fb2a180c8bc8435da6f843a2"
         },
         {
-          "name": "Kelp Sovereign",
+          "name": "Kelplutra",
           "bounds": [
-            13,
-            85,
-            243,
+            12,
+            92,
+            244,
             246
           ],
-          "visiblePixels": 22520,
-          "sha256": "bec6070635236e092ce76b6e79c9a11068fb6e4779baa6546914fa8e660f9c53"
+          "visiblePixels": 20378,
+          "sha256": "b4e9958092c9c5b186bccd7006e1424ec4c02feec1419a663ddc10cf7a448af9"
         }
       ]
     },
@@ -2906,7 +2906,7 @@
           "sha256": "73a582702bf44290611831171bd1f4fc98cd200d658257d57ef20187bb0954b0"
         },
         {
-          "name": "Lumen Sovereign",
+          "name": "Lumenvore",
           "bounds": [
             12,
             68,
@@ -2921,47 +2921,47 @@
     {
       "entry": 63,
       "id": "morrowfang",
-      "atlas": "./assets/roster/morrowfang-v4.webp",
+      "atlas": "./assets/roster/morrowfang-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 62814,
-      "sha256": "15219658ac34a47e210c53ac9ed4961d9dad93ec81d6442e881dda3c6b477b82",
+      "bytes": 92204,
+      "sha256": "5cb1c5ffe5bae815f3842bde304061b5a72ae9dcba8a47c25e21b2d131d6396d",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Morrowlet",
           "bounds": [
-            80,
-            164,
-            176,
-            246
+            94,
+            126,
+            175,
+            224
           ],
-          "visiblePixels": 3829,
-          "sha256": "98276ae042268793b33a5cfcb7fac6153ca68755887476667b184070c5353491"
+          "visiblePixels": 4405,
+          "sha256": "a6f577f30becd74f52130f71bdcdf2b3c7f7c61a81e1cf2758adf44fc9be40b6"
         },
         {
           "name": "Morrowfang",
           "bounds": [
-            63,
-            83,
-            193,
-            245
+            66,
+            58,
+            199,
+            230
           ],
-          "visiblePixels": 10937,
-          "sha256": "b47062791a9c3af001342ef91c9f73dc28f0b9e0e784aafb9418838955e74f43"
+          "visiblePixels": 8378,
+          "sha256": "8ff75ab3c4766443393ab460943792d2a831f30ae0e71ef480ee20720ab7041f"
         },
         {
-          "name": "Morrow Sovereign",
+          "name": "Morrowskull",
           "bounds": [
-            12,
-            83,
-            244,
-            245
+            48,
+            107,
+            215,
+            240
           ],
-          "visiblePixels": 21969,
-          "sha256": "a61dca8d98b769c541b55ebe8f2621f3b506c53549652016f45c3d5aeb3d3a59"
+          "visiblePixels": 12502,
+          "sha256": "a973ac2377608178ebbd0db8223efbb8ab7aef95d1aa7ed87815583d170652ac"
         }
       ]
     },
@@ -3000,7 +3000,7 @@
           "sha256": "b9e17ddd8df4b4608ee329d9da234622f85c03c843175ae52e4b887bda5f3c08"
         },
         {
-          "name": "Nacre Sovereign",
+          "name": "Nacreculus",
           "bounds": [
             12,
             85,
@@ -3015,47 +3015,47 @@
     {
       "entry": 65,
       "id": "obsidhorn",
-      "atlas": "./assets/roster/obsidhorn-v5.webp",
+      "atlas": "./assets/roster/obsidhorn-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 44452,
-      "sha256": "e2f33ea88387379ced6443bb4a4bfe62e4691b506b96e448e609f8bb7c3efd74",
+      "bytes": 40598,
+      "sha256": "2a3a043808a6b9d7fe6e132085d506ba648baf9e14022cb4b6b7476deccd661c",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Obsidlet",
           "bounds": [
-            80,
-            133,
-            174,
-            245
+            71,
+            167,
+            184,
+            246
           ],
-          "visiblePixels": 4727,
-          "sha256": "3a13818bfe1e252ca8d40b5cbd2015449c9e92a27159319f06f07367c45aca7c"
+          "visiblePixels": 4134,
+          "sha256": "1211b0c1a483f4613cb870ad25a1edf71ee3d23e1e630a74f9dab5f4660c20b9"
         },
         {
           "name": "Obsidhorn",
           "bounds": [
-            37,
-            65,
-            219,
-            245
+            39,
+            114,
+            217,
+            246
           ],
-          "visiblePixels": 11854,
-          "sha256": "5f9f325cb5f6c0762981ec90a1a5503307b8440331a81ceaa8a5069b102ccda0"
+          "visiblePixels": 8815,
+          "sha256": "f2fd5e11c0d4e8a37b415b672b1bc6d46074a656791a1b5577b4b67818c69bb6"
         },
         {
-          "name": "Obsid Sovereign",
+          "name": "Obsidaroo",
           "bounds": [
-            13,
-            62,
+            12,
+            114,
             244,
-            245
+            246
           ],
-          "visiblePixels": 23610,
-          "sha256": "8ae8079693f96704c28b478e07acfc32a088b05952ab2ee4140d26c9bef178d5"
+          "visiblePixels": 16870,
+          "sha256": "f69554946690777d5197ace27361d1ec2f7814b138c528dfb4d167dd251737f9"
         }
       ]
     },
@@ -3094,7 +3094,7 @@
           "sha256": "626b9c2c92a0c5c8bd336d042e9172227c334cc2504e1b2fa28b041819b399e6"
         },
         {
-          "name": "Pollen Sovereign",
+          "name": "Pollenoceros",
           "bounds": [
             12,
             57,
@@ -3109,94 +3109,94 @@
     {
       "entry": 67,
       "id": "quillclaw",
-      "atlas": "./assets/roster/quillclaw-v5.webp",
+      "atlas": "./assets/roster/quillclaw-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 57772,
-      "sha256": "8130eddb11049a55999b12f6c00925398699fc68215c710d77d843776372b210",
+      "bytes": 59424,
+      "sha256": "a18a79f3a58e0789ba7189b7cdad65d74741f54d82e10a64eb7c78be9efcb5d4",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Quilllet",
           "bounds": [
-            71,
-            129,
-            186,
-            245
+            80,
+            141,
+            176,
+            246
           ],
-          "visiblePixels": 8067,
-          "sha256": "b90e4b1a4e396d2f53d59a970d7f7f0f2a2791cf03f54dd1a369e1e9da351316"
+          "visiblePixels": 6513,
+          "sha256": "2ad83eac7c13bb7ceaf0f54f0cb31c951e9ec97c37bc0e74fe79a458b1a6e8f5"
         },
         {
           "name": "Quillclaw",
           "bounds": [
             27,
-            98,
+            89,
             229,
-            245
+            246
           ],
-          "visiblePixels": 17467,
-          "sha256": "6c887f5d2a74afbbca984dec2e8bc3306ad6102fd2189d9ad0020bd292b881ff"
+          "visiblePixels": 17161,
+          "sha256": "34e8fc548c1bc8b99743336f8b149c52ecd52e5e34e5ffba4a151d0c8b65fdce"
         },
         {
-          "name": "Quill Sovereign",
+          "name": "Quillforge",
           "bounds": [
             12,
             52,
-            243,
-            245
+            244,
+            246
           ],
-          "visiblePixels": 26871,
-          "sha256": "5ff4a7296e88f7bdd36cfee3e2db0bf4b7a70fe1663a7907ae123ba59b35d9da"
+          "visiblePixels": 27606,
+          "sha256": "05aa17800b2e60d398119b98e67ef3f19abf19896e2b7252f7e7d7db02b7cb4e"
         }
       ]
     },
     {
       "entry": 68,
       "id": "runemoth",
-      "atlas": "./assets/roster/runemoth-v5.webp",
+      "atlas": "./assets/roster/runemoth-v8.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 52870,
-      "sha256": "e9a0c14d39b943cf232267966f5f5a6e21a6e765cd08cc81f01c6ab3d646ab29",
+      "bytes": 168422,
+      "sha256": "e0a1be475ebd1648a1145c0631c4add2af221f32863a15cc20b136560c5258a6",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Runelet",
           "bounds": [
-            82,
-            156,
-            174,
-            245
+            35,
+            55,
+            218,
+            227
           ],
-          "visiblePixels": 3420,
-          "sha256": "12575d7787774c257de0990ba352f5a9b2d1e8160dc29e7a38aa9dc08827e8cb"
+          "visiblePixels": 13365,
+          "sha256": "66bf6ad085317352ca7314070975728996ad0a4f845796b751cfc65b65e63194"
         },
         {
           "name": "Runemoth",
           "bounds": [
-            38,
-            48,
-            218,
-            245
+            39,
+            39,
+            211,
+            226
           ],
-          "visiblePixels": 14847,
-          "sha256": "955d0992dd001df67ebb8dde893642033167272d74124582b38e45d0a39080d2"
+          "visiblePixels": 14520,
+          "sha256": "2fed55eab5a02e3e2dd8b1a79326d24b592d8670064c5320e9feb64d3897b50a"
         },
         {
-          "name": "Rune Sovereign",
+          "name": "Runemorph",
           "bounds": [
-            12,
-            106,
+            13,
+            21,
             243,
             245
           ],
-          "visiblePixels": 21150,
-          "sha256": "495d329ebd6c17e07cb325ea0ffa4e557ae4a4189605d3e10aca978b315f5a33"
+          "visiblePixels": 23379,
+          "sha256": "5d2d82af89111192bdccdb6bc029a44cc7cad2792a4479c2f816dbbb30466a60"
         }
       ]
     },
@@ -3235,7 +3235,7 @@
           "sha256": "2d8efe0ff10e45ae6b99d3bc19180d4ce105e2cbe2feb7d8ee050547ab3a7507"
         },
         {
-          "name": "Sable Sovereign",
+          "name": "Sablelune",
           "bounds": [
             12,
             105,
@@ -3282,7 +3282,7 @@
           "sha256": "f27d53365c8235e44faf5528de418b1430093ece8d641e9db7edd0e5a20d15d0"
         },
         {
-          "name": "Thorn Sovereign",
+          "name": "Thornogre",
           "bounds": [
             13,
             69,
@@ -3329,7 +3329,7 @@
           "sha256": "89b012796eeaeb126d6ba66432afdea3f4279fc2c7b5cfd999bbbaf0809bbf7f"
         },
         {
-          "name": "Umber Sovereign",
+          "name": "Umbertomb",
           "bounds": [
             13,
             64,
@@ -3376,7 +3376,7 @@
           "sha256": "02db24b605d617d06f1937bd4282a1dfb520b4a8870e87e275bce0ce22b19725"
         },
         {
-          "name": "Vesper Sovereign",
+          "name": "Vespertil",
           "bounds": [
             12,
             46,
@@ -3391,94 +3391,94 @@
     {
       "entry": 73,
       "id": "willowmaw",
-      "atlas": "./assets/roster/willowmaw-v5.webp",
+      "atlas": "./assets/roster/willowmaw-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 57774,
-      "sha256": "7f536df4027149b4e386ed5674f91afefb648561b9e6d024f0058ba27faeb363",
+      "bytes": 69132,
+      "sha256": "adaf19034ebab1d2f3efa72464c761c716c118d80c134290a443f13cc7e40b27",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Willowlet",
           "bounds": [
-            76,
-            175,
-            180,
-            245
+            78,
+            179,
+            178,
+            246
           ],
-          "visiblePixels": 4483,
-          "sha256": "4369052e560660cc39bf3288b9b5ce27c11108d0c061d821885304504d7dd247"
+          "visiblePixels": 3889,
+          "sha256": "554f6a73ec13a42c850602d9d156acee56a20a1222e17dde13e5aa5640d1b3dd"
         },
         {
           "name": "Willowmaw",
           "bounds": [
-            47,
-            76,
-            207,
-            245
+            51,
+            80,
+            205,
+            246
           ],
-          "visiblePixels": 18369,
-          "sha256": "394b53b99c0f8ce68cd3d3cf5708c5146394b212eb701443075ed90953647714"
+          "visiblePixels": 15706,
+          "sha256": "6b276fd08f58e1a3dd469b1e70cc3134d3c5f344db50954d11f73ca936b6f895"
         },
         {
-          "name": "Willow Sovereign",
+          "name": "Willogullet",
           "bounds": [
-            13,
-            77,
-            243,
-            245
+            12,
+            82,
+            244,
+            246
           ],
-          "visiblePixels": 26622,
-          "sha256": "85a4f450032168315f14d66b6f0d4b0daf89f66ef133f2674cab4aa84af76031"
+          "visiblePixels": 27569,
+          "sha256": "7966929532d488ba743f5104247eb49debd3037a7f7739b2102693e122f99a99"
         }
       ]
     },
     {
       "entry": 74,
       "id": "xyloveil",
-      "atlas": "./assets/roster/xyloveil-v5.webp",
+      "atlas": "./assets/roster/xyloveil-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 35958,
-      "sha256": "bc0159e5739025f973ec039ac7f6a9e1f262992ad497ab31862e8bb5b1a45078",
+      "bytes": 51378,
+      "sha256": "afab66a258f9c9b22a6e0e109b43a9ef0d95783eaadf3a1075c00c1506d745e9",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Xylolet",
           "bounds": [
-            86,
-            188,
+            85,
+            159,
             170,
-            245
+            246
           ],
-          "visiblePixels": 3080,
-          "sha256": "78b0c6b121da6f168e4debfcdba079525ca54205492326d11faf34f73bab190b"
+          "visiblePixels": 4072,
+          "sha256": "8a1731b37960f9e68f0559933537a52af783d8857e797f5db048653b72f08e4c"
         },
         {
           "name": "Xyloveil",
           "bounds": [
-            39,
-            157,
-            217,
-            245
+            45,
+            100,
+            210,
+            246
           ],
-          "visiblePixels": 8987,
-          "sha256": "ad9a9d49936ae7260ce7b9f6683f60b3953e0ff2842c121b0481a43c20fe5d36"
+          "visiblePixels": 11292,
+          "sha256": "ddec6acb18c36122882281d2517d6f6848e6db3e2a0cfc14c7cb978db99d0331"
         },
         {
-          "name": "Xylo Sovereign",
+          "name": "Xylotriton",
           "bounds": [
             12,
-            136,
+            31,
             244,
-            245
+            246
           ],
-          "visiblePixels": 14814,
-          "sha256": "d451d25d3e4246244331a31819838f011dbbff3ffbff49ccbb0aab3b8a75c957"
+          "visiblePixels": 25492,
+          "sha256": "1305dea429f1fbbc76a8c40ab83e1657a7ae60b56ac15e6b79f0237e69f3868b"
         }
       ]
     },
@@ -3517,7 +3517,7 @@
           "sha256": "f1ce242f46aa8bab890c988d94fc6e902303e55ada7a87f815f352d300057606"
         },
         {
-          "name": "Yarrow Sovereign",
+          "name": "Yarrovore",
           "bounds": [
             15,
             15,
@@ -3532,47 +3532,47 @@
     {
       "entry": 76,
       "id": "zephyrfang",
-      "atlas": "./assets/roster/zephyrfang-v5.webp",
+      "atlas": "./assets/roster/zephyrfang-v8.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 60386,
-      "sha256": "b90c8b3eb72635d87646c6a9df567d7e77c144fecb83627a11934291130785c5",
+      "bytes": 105450,
+      "sha256": "d202bc29cba8e9f00c1d9c355db3bd9866118b79dbe19b7bdd44120d478a6af0",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Zephyrlet",
           "bounds": [
-            85,
-            163,
-            171,
-            246
+            79,
+            122,
+            165,
+            232
           ],
-          "visiblePixels": 3415,
-          "sha256": "6548e4c8006c1fe916a966ddcfb9585ed140ff14c2fb34d915a8e78f7067b295"
+          "visiblePixels": 3336,
+          "sha256": "38c14d448026831b9ad61db9028acee92fcfebee5f5815589dc55f7f2a7dfc02"
         },
         {
           "name": "Zephyrfang",
           "bounds": [
-            41,
-            111,
-            215,
-            245
+            61,
+            118,
+            197,
+            237
           ],
-          "visiblePixels": 11660,
-          "sha256": "4b602be22bab576cae2b4b8bfbba54fabdcb2c7e1c17da705e853a6c0e2220f2"
+          "visiblePixels": 4847,
+          "sha256": "412c4fce52f33dbcc2f9743908280f6622e9085c30059a8f9d3fb29f20e84122"
         },
         {
-          "name": "Zephyr Sovereign",
+          "name": "Zephyrwarg",
           "bounds": [
-            12,
-            105,
+            13,
+            82,
             243,
             245
           ],
-          "visiblePixels": 16274,
-          "sha256": "c35f69ec4e96aa4a117745e98a9c94740439d1efb4a9d52f944a1d096f983376"
+          "visiblePixels": 18845,
+          "sha256": "e4da6985eeca04c66733afe1feede9a709e5204ff646999de1b96a51fe580c33"
         }
       ]
     },
@@ -3611,7 +3611,7 @@
           "sha256": "1d0e9343263d6c5e18421ec7592556692ac96a26392ef091dbed193f0c312a80"
         },
         {
-          "name": "Ashen Sovereign",
+          "name": "Ashenoclast",
           "bounds": [
             12,
             92,
@@ -3626,47 +3626,47 @@
     {
       "entry": 78,
       "id": "berylhorn",
-      "atlas": "./assets/roster/berylhorn-v5.webp",
+      "atlas": "./assets/roster/berylhorn-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 57704,
-      "sha256": "6fd3072cc4cbfa34cd89797c48a0902d950bbba2f34f09254428deb16b5ff744",
+      "bytes": 53190,
+      "sha256": "db1ad92b91054f6b3dacc912c021d3bd49a2b33d8b509814807791d2781d78aa",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Beryllet",
           "bounds": [
-            73,
-            119,
-            183,
-            245
+            71,
+            118,
+            185,
+            246
           ],
-          "visiblePixels": 6588,
-          "sha256": "5eef7fce25cdc42f9d2b7fc7617a33f44ba1fbd8eb27949f41935ffc2a4c59bd"
+          "visiblePixels": 4765,
+          "sha256": "575eaeeb3a41b0e875ea2a6b1a4e0c38f24671ed06f851041650c0074eb811ee"
         },
         {
           "name": "Berylhorn",
           "bounds": [
-            36,
-            15,
-            221,
-            245
+            41,
+            63,
+            214,
+            246
           ],
-          "visiblePixels": 14498,
-          "sha256": "fd91dabb61c537cdcce7ab8562b1d05de952bf4b4ef594037036e5916cfa2198"
+          "visiblePixels": 10215,
+          "sha256": "acdccf97357ed602373c9cbc4fd53033dd394e9c4b083e6b85241879347bed03"
         },
         {
-          "name": "Beryl Sovereign",
+          "name": "Beryllaby",
           "bounds": [
-            14,
-            21,
-            242,
-            245
+            12,
+            35,
+            244,
+            246
           ],
-          "visiblePixels": 26686,
-          "sha256": "f3309bca7dafc7f61e6362e10b6be6ee4843384993a70ea9bc55115fd0facba2"
+          "visiblePixels": 23192,
+          "sha256": "a66f216fdfaff361592a255717167de3541c399e0e19e33e59b0d1a71f5ab0f3"
         }
       ]
     },
@@ -3705,7 +3705,7 @@
           "sha256": "0b5fb39f25f139ac83d7b517786340e11f0d1fe21206a58b032c66388d6171b6"
         },
         {
-          "name": "Copper Sovereign",
+          "name": "Cupryphon",
           "bounds": [
             12,
             69,
@@ -3752,7 +3752,7 @@
           "sha256": "c4adb20818ac74f8c5e900de758dcbae15801b4d5bdabf11ebec187615c6fce7"
         },
         {
-          "name": "Drift Sovereign",
+          "name": "Driftomaton",
           "bounds": [
             12,
             90,
@@ -3767,47 +3767,47 @@
     {
       "entry": 81,
       "id": "eldermoth",
-      "atlas": "./assets/roster/eldermoth-v5.webp",
+      "atlas": "./assets/roster/eldermoth-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 64312,
-      "sha256": "06d3ff7d67a56ceeb41d438ae03e1a76545a47e205bc3171b23995e9ee64142d",
+      "bytes": 131828,
+      "sha256": "791889817b1a9d63e2d5ace92cd6cb181844e229a042a35fa4e241e21ca304de",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Elderlet",
           "bounds": [
-            80,
-            149,
-            176,
-            245
+            81,
+            134,
+            175,
+            246
           ],
-          "visiblePixels": 4138,
-          "sha256": "86da18eef8ba92df07c7fee38cfb795abd1763a50181cc71be413c5cb5844a53"
+          "visiblePixels": 4843,
+          "sha256": "e9e42679d15109dcc6b661613e75eec7c24f77a36a2e5ea431c178f8b6118a32"
         },
         {
           "name": "Eldermoth",
           "bounds": [
-            32,
-            56,
-            225,
+            34,
+            51,
+            222,
             246
           ],
-          "visiblePixels": 15567,
-          "sha256": "cf2f1604fb23dbddad737cf6ddada7c21f472c17cc39565dacfe25a13a36e5cb"
+          "visiblePixels": 17350,
+          "sha256": "fd50c09764fb22f68d36199614843c1faa2f762c6f74e8cbd65e94abc0af7744"
         },
         {
-          "name": "Elder Sovereign",
+          "name": "Elderesin",
           "bounds": [
-            13,
-            51,
-            243,
-            246
+            25,
+            82,
+            221,
+            241
           ],
-          "visiblePixels": 28301,
-          "sha256": "f9349f20f087b65c9935384d157568c7169669bce52c438a07c40fc62b0827bb"
+          "visiblePixels": 13431,
+          "sha256": "66ae79672467f1f24a9f2abeef8e95218b3ddd0fadb43c9275665bc3bf202b1f"
         }
       ]
     },
@@ -3846,7 +3846,7 @@
           "sha256": "7754b968a28f0135353bb910449515b34811518606e42f28f8a78acd519c420f"
         },
         {
-          "name": "Flint Sovereign",
+          "name": "Flintdrake",
           "bounds": [
             12,
             75,
@@ -3893,7 +3893,7 @@
           "sha256": "f6fd6183e8e854fc3f2f7bee53874fda9c3ae32423ff2eb920f1762aad6d39b0"
         },
         {
-          "name": "Garnet Sovereign",
+          "name": "Garnetyr",
           "bounds": [
             12,
             67,
@@ -3908,47 +3908,47 @@
     {
       "entry": 84,
       "id": "hazelbloom",
-      "atlas": "./assets/roster/hazelbloom-v5.webp",
+      "atlas": "./assets/roster/hazelbloom-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 58384,
-      "sha256": "962157e7c577891e41041a5187ad51df693b9e2518e8f9b8a68dca19fdb74666",
+      "bytes": 67062,
+      "sha256": "740fc9c7084836f90f5c5b592034c41884b3de625be67b004c16259459f021bf",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Hazellet",
           "bounds": [
-            84,
-            151,
-            172,
-            245
+            83,
+            155,
+            173,
+            246
           ],
-          "visiblePixels": 4454,
-          "sha256": "2f19448b0ae20b00b3a9fed498b1d5d057655fba7c8a26953bdbfb76f73faa6c"
+          "visiblePixels": 4719,
+          "sha256": "d8f4b7f63d2d092ba5172ca79290811610bbad42842e0a87594f03641240db6f"
         },
         {
           "name": "Hazelbloom",
           "bounds": [
-            44,
+            41,
             75,
-            212,
-            245
-          ],
-          "visiblePixels": 13779,
-          "sha256": "35e5dc8074b5162e1f2eda83597ac94074755dd1161bce05c37d3c573ef82d21"
-        },
-        {
-          "name": "Hazel Sovereign",
-          "bounds": [
-            13,
-            71,
-            243,
+            214,
             246
           ],
-          "visiblePixels": 25927,
-          "sha256": "5323c6d3086ae9d80f39eb25a157e474c370c8bb292f2f1d56ff45bcf7bbdad5"
+          "visiblePixels": 14032,
+          "sha256": "37350e86078b7816d7dd27382270ac11eb6accc1518c396eb05bcfc282654b98"
+        },
+        {
+          "name": "Hazelgrave",
+          "bounds": [
+            12,
+            70,
+            244,
+            246
+          ],
+          "visiblePixels": 28420,
+          "sha256": "f4e487b83be13ce926096eba1d12b4bff68bfad3a49dd87b53fb4cc15d5fcbdd"
         }
       ]
     },
@@ -3987,7 +3987,7 @@
           "sha256": "aabcf2f2ee08f521aa7b0464071fcecb1833fe89f39b578a5afcc84662f58025"
         },
         {
-          "name": "Indigo Sovereign",
+          "name": "Indigotl",
           "bounds": [
             13,
             69,
@@ -4034,7 +4034,7 @@
           "sha256": "b46cd7560ce35e7b7238c5abaf55639b928edb330dd21c8e96d53780fb866a44"
         },
         {
-          "name": "Juniper Sovereign",
+          "name": "Junivora",
           "bounds": [
             13,
             108,
@@ -4049,141 +4049,141 @@
     {
       "entry": 87,
       "id": "kestrelveil",
-      "atlas": "./assets/roster/kestrelveil-v5.webp",
+      "atlas": "./assets/roster/kestrelveil-v8.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 61864,
-      "sha256": "27f7bc237a018a99c4acdd6e2da45c92a1825e71d166eb7145042e685c478c09",
+      "bytes": 167924,
+      "sha256": "36de4e851b9c060830949ef2552488a895c134ab2992e763be8100a29db27d28",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Kestrellet",
           "bounds": [
-            82,
-            171,
-            174,
+            78,
+            165,
+            178,
             245
           ],
-          "visiblePixels": 4590,
-          "sha256": "9029f7eb2c07b1ce096cc48567988b62780798a54111c470cfe59555cda84ad4"
+          "visiblePixels": 5267,
+          "sha256": "e194c383b07ae59255bb7504e2c94145f41ca8325dde43891e9c187c6c6a37ac"
         },
         {
           "name": "Kestrelveil",
           "bounds": [
-            32,
-            124,
-            222,
-            245
-          ],
-          "visiblePixels": 13895,
-          "sha256": "8b272ab0ca35bab5e226d240656068c41108a241c164b697ecb23a6e407f86b0"
-        },
-        {
-          "name": "Kestrel Sovereign",
-          "bounds": [
-            12,
-            80,
-            244,
+            23,
+            119,
+            232,
             246
           ],
-          "visiblePixels": 22496,
-          "sha256": "2489f5ddb6e82f16da9070dc325c293509c980de68ce4ac0d7128ae56bd0c310"
+          "visiblePixels": 15820,
+          "sha256": "2d903d87581512c3db7478fc4eef0f01b461e5ad07116cdb0d38aca1d063e975"
+        },
+        {
+          "name": "Kestregel",
+          "bounds": [
+            13,
+            43,
+            243,
+            245
+          ],
+          "visiblePixels": 27242,
+          "sha256": "b13b93964c2ec40d544abdd3aba8c4fa4df90d1c192f66576cf994f1485eb435"
         }
       ]
     },
     {
       "entry": 88,
       "id": "lichenwing",
-      "atlas": "./assets/roster/lichenwing-v5.webp",
+      "atlas": "./assets/roster/lichenwing-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 65940,
-      "sha256": "74964c3393d1cc75c78103bc2651b0b34534dba4458d714f7b4ef8ad901ba4b3",
+      "bytes": 67898,
+      "sha256": "6d6d389a0f2066d28073210b63969fb1b213aa9dc56ca3da8c8abaa3aaa22f4e",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Lichenlet",
           "bounds": [
-            82,
-            133,
-            173,
+            56,
+            144,
+            200,
             246
           ],
-          "visiblePixels": 5566,
-          "sha256": "78e9b4113b741a6f9bb313fcbf8f691900c4662539323d6742918549d325ad0e"
+          "visiblePixels": 6203,
+          "sha256": "dd9f53fc0f18c2d41fdeb91a3f6075ce29f8e52a5e0ca2c71656fcb91dbf50a2"
         },
         {
           "name": "Lichenwing",
           "bounds": [
-            13,
-            85,
-            243,
-            245
+            14,
+            101,
+            241,
+            246
           ],
-          "visiblePixels": 17988,
-          "sha256": "5d2ea0d6e065afb627e60565ed42e6ab0e74955c2dab6c15f0a6ed9ff365aad6"
+          "visiblePixels": 18493,
+          "sha256": "de148a7a0c804fac07343d2544dffc86a772a59d66f32ce85019420434c3d69d"
         },
         {
-          "name": "Lichen Sovereign",
+          "name": "Lichenfer",
           "bounds": [
-            19,
-            39,
-            235,
-            245
+            12,
+            58,
+            244,
+            246
           ],
-          "visiblePixels": 24392,
-          "sha256": "95e571328f1730990eed4e273ad710f8f1df9b21d7cbbad0e272197a9e593296"
+          "visiblePixels": 25322,
+          "sha256": "6ecddf1bb0b3aa86dee5634ba2647f46f854a7000200a18df7fbc390520380f7"
         }
       ]
     },
     {
       "entry": 89,
       "id": "marrowfang",
-      "atlas": "./assets/roster/marrowfang-v4.webp",
+      "atlas": "./assets/roster/marrowfang-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 64020,
-      "sha256": "da75b7979083ccfb4c8504951a4690f743c5db063bc9d881a7c26bbf5d138a40",
+      "bytes": 79400,
+      "sha256": "ca8ee6e3198fa08a498b2bdd4ff6c2c26d394b54eb94417b522afbf8409fd77b",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Marrowlet",
           "bounds": [
-            78,
-            151,
-            178,
-            245
+            81,
+            113,
+            182,
+            211
           ],
-          "visiblePixels": 4639,
-          "sha256": "d8bb25059cc6732737607ad138963b9688f59d54eedc29f0ac34395c830e18d1"
+          "visiblePixels": 5421,
+          "sha256": "ea62db2b7488967e22ff08e52b3e5cc9a6768a8405ebf82eae82f3560bac89f3"
         },
         {
           "name": "Marrowfang",
           "bounds": [
-            56,
-            74,
-            199,
-            246
+            40,
+            130,
+            218,
+            218
           ],
-          "visiblePixels": 10862,
-          "sha256": "ce3278ad26e2cec9bde34504646d683ba14edc9c8afda01f4d32f22794ab3593"
+          "visiblePixels": 8488,
+          "sha256": "8ee7df160f189b6f71936f34a951d510df0e3abfca7468601d37b92da0fcf12b"
         },
         {
-          "name": "Marrow Sovereign",
+          "name": "Marrowtrap",
           "bounds": [
-            12,
-            72,
-            244,
-            246
+            36,
+            129,
+            218,
+            231
           ],
-          "visiblePixels": 23484,
-          "sha256": "17ca7a312c3588da8b66f148c77da60559811b80aa55d49d1c687e607c065ce6"
+          "visiblePixels": 10097,
+          "sha256": "87bbcf59d3cdec655a69f2defa2af22f86302f6e040928693bf14d66cf3762f9"
         }
       ]
     },
@@ -4222,7 +4222,7 @@
           "sha256": "2c5fbf7c855ea71442373c2ab1d1e2ed34e40ffcda109f4c814e19c49adcb3f5"
         },
         {
-          "name": "Nimbus Sovereign",
+          "name": "Nimbuloc",
           "bounds": [
             12,
             93,
@@ -4237,47 +4237,47 @@
     {
       "entry": 91,
       "id": "opalhorn",
-      "atlas": "./assets/roster/opalhorn-v5.webp",
+      "atlas": "./assets/roster/opalhorn-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 71626,
-      "sha256": "2e6cb6cf35c4a9fd58f480a07feca16170e46c1aafee6b62ff337bbac6b9d64f",
+      "bytes": 64854,
+      "sha256": "58ac27c1e000fac2f02628914052f7dfaf2c5fb2b0e4dc71f239d5b8034a267a",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Opallet",
           "bounds": [
-            72,
-            95,
-            184,
-            245
+            59,
+            90,
+            196,
+            246
           ],
-          "visiblePixels": 9085,
-          "sha256": "fe6eeb19bf8f418b2c5e6272ceb93b15fd7280033639ca9a1bcf752454949290"
+          "visiblePixels": 9094,
+          "sha256": "4108b98117f225a316271cdd3cf9aefa4badc824ee83abcac3406274b4abca25"
         },
         {
           "name": "Opalhorn",
           "bounds": [
-            23,
-            22,
-            233,
+            15,
+            33,
+            241,
             246
           ],
-          "visiblePixels": 19314,
-          "sha256": "f03c644eb350df9607e6d58c07b551a10041037173f1309699d3dbeb1de47596"
+          "visiblePixels": 19409,
+          "sha256": "2fad22f92cf5cb9f044792b6ccd91db6c81e65d2a4c3811f28a9f0f8e7ca3cee"
         },
         {
-          "name": "Opal Sovereign",
+          "name": "Opalepus",
           "bounds": [
-            13,
-            16,
+            12,
+            38,
             244,
             246
           ],
-          "visiblePixels": 34600,
-          "sha256": "8fde47ff680081113bb74ee6e1ee6c6b5fc8dbd8b77fdf0d29bf1ebeabac69e0"
+          "visiblePixels": 31987,
+          "sha256": "819de76bf9a2fdf2216eb5c22e6e065f120e7517ef5953c84b611b99fde9772b"
         }
       ]
     },
@@ -4316,7 +4316,7 @@
           "sha256": "98e48be04e19266c7248e3e60f365d4e549e8fe517fd21b5f7c5fa0ffbe0ce27"
         },
         {
-          "name": "Pyre Sovereign",
+          "name": "Pyreleon",
           "bounds": [
             12,
             55,
@@ -4331,94 +4331,94 @@
     {
       "entry": 93,
       "id": "quartzclaw",
-      "atlas": "./assets/roster/quartzclaw-v5.webp",
+      "atlas": "./assets/roster/quartzclaw-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 70480,
-      "sha256": "01bdb17fc04df603e8fa297e5748ff3aaf778d3a151d0eda0276905cc893401c",
+      "bytes": 61700,
+      "sha256": "e40a14d6a36443427cb1db4992e424d139a786fa8b853792047d26e3cc914409",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Quartzlet",
           "bounds": [
-            58,
-            119,
-            199,
-            245
+            52,
+            100,
+            204,
+            246
           ],
-          "visiblePixels": 10396,
-          "sha256": "940503695d8704b2eed8b8108aea5a99e61b20798b59c02fef7c9c08b79ef293"
+          "visiblePixels": 7658,
+          "sha256": "652cdf9f5e3152915b9c75bb81bf61f2c1624cf2d84802f6e8af9aad3ee41d3a"
         },
         {
           "name": "Quartzclaw",
           "bounds": [
-            19,
-            57,
-            237,
-            245
+            29,
+            56,
+            227,
+            246
           ],
-          "visiblePixels": 17056,
-          "sha256": "6d69b6da5ea781b0852dec8c221e462573b575507ffe0bf7b4faa35804c3bd94"
+          "visiblePixels": 12482,
+          "sha256": "05baa18d8b55924451bb32463baa36d0b4e8d1fb92d6d9a0bf1ac43b2d9a26c5"
         },
         {
-          "name": "Quartz Sovereign",
+          "name": "Quartzlynx",
           "bounds": [
-            13,
-            36,
-            243,
-            245
+            12,
+            40,
+            244,
+            246
           ],
-          "visiblePixels": 23924,
-          "sha256": "3c6b002d8d1bd575bcc6ca975b85976316e30c6ff8edcb15119a4d1e58d3ec42"
+          "visiblePixels": 21929,
+          "sha256": "b5bc20ea88f5c51892ea341adf8e176d211b26237f83582b37ccf3291bb04976"
         }
       ]
     },
     {
       "entry": 94,
       "id": "rimemoth",
-      "atlas": "./assets/roster/rimemoth-v5.webp",
+      "atlas": "./assets/roster/rimemoth-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 69172,
-      "sha256": "d356d23526c2fd967bad0e144c13def4b0e98ab4796e8a6de54b50e9087aea90",
+      "bytes": 101636,
+      "sha256": "8b12ccf7909d6d9aad1743b2eb7d26981dadaf42a4f1e95778e496ae4fe18cf9",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Rimelet",
           "bounds": [
-            73,
-            144,
-            182,
-            246
+            51,
+            88,
+            213,
+            200
           ],
-          "visiblePixels": 5098,
-          "sha256": "7e29bdc71cfddddf6941f923132b7a0157d2256ad8bd2257c14c280ccd0c9fb1"
+          "visiblePixels": 7309,
+          "sha256": "5b313e7ae6bb05eb6e12d7f8b326c9753d8139e6d0436b826a335ba46c9f7142"
         },
         {
           "name": "Rimemoth",
           "bounds": [
-            20,
-            69,
-            235,
-            245
+            39,
+            81,
+            212,
+            220
           ],
-          "visiblePixels": 17320,
-          "sha256": "e59f55d06e966635a31d4d36d9adc4b58cbaff9919a63e7c12a9f063f7b262af"
+          "visiblePixels": 10971,
+          "sha256": "ef7b807624576247076ae9b5425fcbc0a9889ed1b4ebd67f866ef31e35b9c4e1"
         },
         {
-          "name": "Rime Sovereign",
+          "name": "Rimelique",
           "bounds": [
-            12,
-            51,
-            244,
-            246
+            42,
+            91,
+            218,
+            235
           ],
-          "visiblePixels": 25954,
-          "sha256": "64b8e552589fc3d63ea747df212e699485f6ee1080c046f754b4b8d80d4f3e50"
+          "visiblePixels": 15415,
+          "sha256": "8f7ce64b8971bcf137a3e2411a365f0161b1495acc4397e24f49164825156eb5"
         }
       ]
     },
@@ -4457,7 +4457,7 @@
           "sha256": "afcc82c7e2a9101f2a9df2d8e3baab19eba3541f18e77e7f77c08fa4deb373c8"
         },
         {
-          "name": "Saffron Sovereign",
+          "name": "Saffrolutra",
           "bounds": [
             12,
             79,
@@ -4472,13 +4472,13 @@
     {
       "entry": 96,
       "id": "tundraglen",
-      "atlas": "./assets/roster/tundraglen-v4.webp",
+      "atlas": "./assets/roster/tundraglen-v8.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 60052,
-      "sha256": "7aec5942d76927449992230a135933ce5a5bf9bb17f14078905c1af15697fc37",
+      "bytes": 150252,
+      "sha256": "06aac15992d8b7f3852d501211783586cddda6dcc4411bf0a57425dd51c24f29",
       "transparentBorder": true,
       "forms": [
         {
@@ -4504,28 +4504,28 @@
           "sha256": "a66559a8344b7636820fdbf614b317c7529f7d62c49d1b217388618eaee5c398"
         },
         {
-          "name": "Tundra Sovereign",
+          "name": "Tundravor",
           "bounds": [
-            12,
-            67,
-            244,
-            246
+            15,
+            15,
+            240,
+            245
           ],
-          "visiblePixels": 30385,
-          "sha256": "4aeb88477c82cf304c118c56984f08e6cd9b2dbf8f2d0be844bfd0f7cfd14d99"
+          "visiblePixels": 31575,
+          "sha256": "b0674da36463db307d83541e09fea49829448a57377264e0867ba8a0152fa27e"
         }
       ]
     },
     {
       "entry": 97,
       "id": "verdantbloom",
-      "atlas": "./assets/roster/verdantbloom-v5.webp",
+      "atlas": "./assets/roster/verdantbloom-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 72250,
-      "sha256": "afdc671d9b2688d9f698f085e1c3c3b59bf20ff2a935c5f8b7c33b028943e00c",
+      "bytes": 117922,
+      "sha256": "dbbff392b72f08b831ab84117cb869b85bd2f656050d328b0040447e20081d9f",
       "transparentBorder": true,
       "forms": [
         {
@@ -4542,24 +4542,24 @@
         {
           "name": "Verdantbloom",
           "bounds": [
-            35,
-            57,
-            221,
-            245
+            70,
+            68,
+            193,
+            246
           ],
-          "visiblePixels": 21341,
-          "sha256": "d5082fa7de7c2745d42811a3af3eefbd3f875716bcbe402ef361e7c9c3307138"
+          "visiblePixels": 12141,
+          "sha256": "bf0f04c4a55efef889a3fea5b91bf07c8a18459a66b040cb54fa458797cd8439"
         },
         {
-          "name": "Verdant Sovereign",
+          "name": "Verdantomb",
           "bounds": [
-            13,
-            53,
-            244,
-            245
+            18,
+            91,
+            234,
+            238
           ],
-          "visiblePixels": 33465,
-          "sha256": "d72d6d5263b719349be78c2546ed997dde950a4d63d3bad2b26800870ddd6c1c"
+          "visiblePixels": 21560,
+          "sha256": "2e1ee6764c2d28ba11c1093d8f911c650e9171f966302821deb85fd7d5536869"
         }
       ]
     },
@@ -4598,7 +4598,7 @@
           "sha256": "e84330cb144237042077c5468d3e727ebb19bf7460124b2a858a47b79a84b319"
         },
         {
-          "name": "Wraith Sovereign",
+          "name": "Wraithwail",
           "bounds": [
             13,
             42,
@@ -4645,7 +4645,7 @@
           "sha256": "07e1cf4b88efa2b53d55ee02a21ace912c79c4788d6316677329aaaa409df02a"
         },
         {
-          "name": "Yew Sovereign",
+          "name": "Yewgullet",
           "bounds": [
             12,
             68,
@@ -4660,47 +4660,47 @@
     {
       "entry": 100,
       "id": "zirconveil",
-      "atlas": "./assets/roster/zirconveil-v5.webp",
+      "atlas": "./assets/roster/zirconveil-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 47780,
-      "sha256": "a94be323007a965324c7a5c8b5c33bfe6828c98dc4cf11da3c7ef0b4c178119a",
+      "bytes": 63752,
+      "sha256": "4d712d81a078729f2e1180a077092a6cf9d154388fb91e6c0d3ebe46be0e116e",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Zirconlet",
           "bounds": [
-            74,
-            155,
-            182,
+            68,
+            143,
+            188,
             246
           ],
-          "visiblePixels": 6055,
-          "sha256": "a2024ba377ba76bcee140db16631a0781b03ed33bd1f232bf037e5975014e23b"
+          "visiblePixels": 5224,
+          "sha256": "1eb28e00fb3bb9bd5186121c6c04a6478d1666f2fca404aeae0cac502eb500b0"
         },
         {
           "name": "Zirconveil",
           "bounds": [
             12,
-            128,
-            243,
-            245
-          ],
-          "visiblePixels": 16880,
-          "sha256": "dea947f46c9c6e12bd76ea7bfffa6cfe43f878ee905145ebfcf83bf33d1a1988"
-        },
-        {
-          "name": "Zircon Sovereign",
-          "bounds": [
-            24,
-            58,
-            232,
+            108,
+            244,
             246
           ],
-          "visiblePixels": 22282,
-          "sha256": "351438958cdae565f4769a7e1daa8f3b0fa75ddb7d5efeb4fb581d7971d905ea"
+          "visiblePixels": 15003,
+          "sha256": "c5730c277b878c94efd96e80823c07080ab7b28fce8f111d22da4a1314069785"
+        },
+        {
+          "name": "Zirconyx",
+          "bounds": [
+            13,
+            55,
+            243,
+            246
+          ],
+          "visiblePixels": 23156,
+          "sha256": "ef7594acd057445f638dacf0d694d640c196dad65c9b52279032a89d2546989a"
         }
       ]
     },
@@ -4739,7 +4739,7 @@
           "sha256": "3bb34a6ced9f42075b4489b9b9bf7888b684f5327e0f89266f0df0e81a8e33a1"
         },
         {
-          "name": "Arbor Exarch",
+          "name": "Arboriel",
           "bounds": [
             12,
             38,
@@ -4754,94 +4754,94 @@
     {
       "entry": 102,
       "id": "basilgore",
-      "atlas": "./assets/roster/basilgore-v5.webp",
+      "atlas": "./assets/roster/basilgore-v8.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 55698,
-      "sha256": "5794622e36e38c8fbc840eadb179e110c9188fdf4e580c47a06b1aca0b66a0c2",
+      "bytes": 107754,
+      "sha256": "011a7721415481ead4511cb27b150d4e8bc3bfd46515af3b9a479184b0095f56",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Basilling",
           "bounds": [
-            73,
-            164,
-            182,
-            245
+            72,
+            134,
+            183,
+            246
           ],
-          "visiblePixels": 5198,
-          "sha256": "394273fce7490cd11ea7d52c4901e76de22e234a615b037b761a8df457ec8a09"
+          "visiblePixels": 5282,
+          "sha256": "3eeadb420e7332a150e236e53c5c3dce356c1b5347898018e51d70e11dcc3611"
         },
         {
           "name": "Basilgore",
           "bounds": [
-            18,
-            128,
-            239,
-            245
+            33,
+            84,
+            222,
+            246
           ],
-          "visiblePixels": 15819,
-          "sha256": "462715d609531f977a8bba6f850142d094c53013d391380d62a13b6e972e6ec8"
+          "visiblePixels": 13813,
+          "sha256": "fd41dd95450ed796ffb77c432505280235cd3602d581331ec0a7e677e9409b72"
         },
         {
-          "name": "Basil Exarch",
+          "name": "Basilith",
           "bounds": [
             13,
-            68,
+            152,
             244,
             245
           ],
-          "visiblePixels": 25995,
-          "sha256": "736a302e881bd74157dde1d14352799c9e7739ba7b6c1c54d549e5009339041a"
+          "visiblePixels": 10922,
+          "sha256": "93a675afb597325e605e3d686a25d55166c8d92de4bc045f51267d00ac786de3"
         }
       ]
     },
     {
       "entry": 103,
       "id": "cobaltwisp",
-      "atlas": "./assets/roster/cobaltwisp-v5.webp",
+      "atlas": "./assets/roster/cobaltwisp-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 48116,
-      "sha256": "e5e7ef5b2725ed2d4473fa7d10e64228f9b7d74bb0836fa0a4f855f7d54d4b23",
+      "bytes": 58150,
+      "sha256": "0aadb5edbd7f9cc3f54f8f474d9fd597e9f37e6011d3eccc8d906d5b0fba72af",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Cobaltling",
           "bounds": [
-            85,
-            158,
-            170,
-            245
+            84,
+            166,
+            171,
+            246
           ],
-          "visiblePixels": 5107,
-          "sha256": "9044f9b58ab3e62cf70e4e953190943bcc887a60fc048253b70763cb33a575dc"
+          "visiblePixels": 3903,
+          "sha256": "1a8d8bc070c9b2202b83f91f9fff4671273bcf3835ea4653bef69f34f5e19286"
         },
         {
           "name": "Cobaltwisp",
           "bounds": [
-            52,
-            68,
-            203,
+            56,
+            86,
+            200,
             246
           ],
-          "visiblePixels": 10481,
-          "sha256": "41456f312ee86289eb0dc9ad4a7394231744b158769ca7e57789b24902fc30b2"
+          "visiblePixels": 8831,
+          "sha256": "04b9accddf3060cacc380d334c4a54fdc6f8cad2b8b46dc86e245214425af440"
         },
         {
-          "name": "Cobalt Exarch",
+          "name": "Cobalgear",
           "bounds": [
-            13,
-            71,
+            12,
+            78,
             244,
             246
           ],
-          "visiblePixels": 21488,
-          "sha256": "36f2c54ed119f154141494d32cdef5b72249cfaacc8b180410e626d33554c240"
+          "visiblePixels": 20317,
+          "sha256": "60fdad11a18ea00186ed4f833eb9bbe90b13a055644662233ef076c5f97927de"
         }
       ]
     },
@@ -4880,7 +4880,7 @@
           "sha256": "5b324dabb6207d3243a98d8f048522db9a2447fccaa44c9708d9c30ddaf8a70d"
         },
         {
-          "name": "Dapple Exarch",
+          "name": "Dapplivore",
           "bounds": [
             12,
             82,
@@ -4927,7 +4927,7 @@
           "sha256": "5169d34169a993f47a80764ce42bab9fcd47a0865618810090e6a8a72036a055"
         },
         {
-          "name": "Ebon Exarch",
+          "name": "Ebonpyre",
           "bounds": [
             16,
             69,
@@ -4942,47 +4942,47 @@
     {
       "entry": 106,
       "id": "fableroot",
-      "atlas": "./assets/roster/fableroot-v5.webp",
+      "atlas": "./assets/roster/fableroot-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 78044,
-      "sha256": "384a8075d2242d8048213eb15bcabe5dc0aa37d58d7168cc4e5deb1dd58b7647",
+      "bytes": 79008,
+      "sha256": "8177a1e79dc3e5ce8420c1886387dd41e3e4c67599218c37ae7c7f3a86ae6d65",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Fableling",
           "bounds": [
-            78,
-            149,
-            178,
-            245
+            60,
+            147,
+            196,
+            246
           ],
-          "visiblePixels": 4488,
-          "sha256": "d8e64f2b628151739dc327bdde7e8d61093cc450685f1df8dd8dd673cdea302e"
+          "visiblePixels": 5605,
+          "sha256": "f2b7bb88031b4ed4ea0d0f0c412cddfe80854df2eec226cf3cef4045a3c7aab2"
         },
         {
           "name": "Fableroot",
           "bounds": [
-            46,
-            59,
-            208,
-            245
-          ],
-          "visiblePixels": 16915,
-          "sha256": "e77c8b9cc05065ea5c3196751dacda89d32b46af485822944c34f319cd0924fe"
-        },
-        {
-          "name": "Fable Exarch",
-          "bounds": [
-            12,
-            43,
-            243,
+            29,
+            61,
+            226,
             246
           ],
-          "visiblePixels": 30638,
-          "sha256": "d4b6200b148ba51f08ef50a5f899d0974643e790eee3296a7f7b9f7e57b3f0ef"
+          "visiblePixels": 18892,
+          "sha256": "084e435ec4932db699952f0cd142442a01edc1423bfded47ae986f54bab79ce3"
+        },
+        {
+          "name": "Fablewither",
+          "bounds": [
+            12,
+            54,
+            244,
+            246
+          ],
+          "visiblePixels": 30806,
+          "sha256": "a730c4701b4d25b29289d0ed0d5d28866d48f1899e9a08d0b30d5b7e21a38808"
         }
       ]
     },
@@ -5021,7 +5021,7 @@
           "sha256": "0cfe653e6bd64e6bc320fe85675f757dbebc6684c29f4da6340ef43c0efa38f5"
         },
         {
-          "name": "Glacier Exarch",
+          "name": "Glacervan",
           "bounds": [
             12,
             51,
@@ -5036,47 +5036,47 @@
     {
       "entry": 108,
       "id": "harborgaze",
-      "atlas": "./assets/roster/harborgaze-v5.webp",
+      "atlas": "./assets/roster/harborgaze-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 51952,
-      "sha256": "3954d26dd6546f9c69f8a44c9892d4048447be90883aac2df1cbf0813fa1a31e",
+      "bytes": 49416,
+      "sha256": "2c3d830ef04e9cbb8af1763de774be9e64b253abb84e669ed792a631a2ed50af",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Harborling",
           "bounds": [
-            81,
-            143,
-            174,
-            245
+            90,
+            162,
+            165,
+            246
           ],
-          "visiblePixels": 5552,
-          "sha256": "ad52b24ea061915d09e7ad27698bdc7420ad38de5dd01fc58dc1467b98a5fee7"
+          "visiblePixels": 3618,
+          "sha256": "850eaee5e09d8f5f4b4a89eaf5e2690f7a44bae1cfc82ab43a5f6075bf31d377"
         },
         {
           "name": "Harborgaze",
           "bounds": [
-            31,
-            100,
+            30,
+            142,
             225,
-            245
+            246
           ],
-          "visiblePixels": 15553,
-          "sha256": "de5df6cea8eb537ce66d54e2bcc89202acf60c4671a7d537d225d3ee192a5b52"
+          "visiblePixels": 10741,
+          "sha256": "3af132d415906f532008a20e3fe77f024554c24c5b6f1a2af0b307b00a2abb80"
         },
         {
-          "name": "Harbor Exarch",
+          "name": "Harborwight",
           "bounds": [
             12,
-            114,
-            243,
-            245
+            71,
+            244,
+            246
           ],
-          "visiblePixels": 22587,
-          "sha256": "51877770a82de7f9cdcd11a915072220080435f451a52d6e4180f87c4f1ad6cb"
+          "visiblePixels": 24435,
+          "sha256": "411f35170f08766b4ac31f8b3a187f00ca7e1f0fb4f4ad64a9a010b8cfb09e64"
         }
       ]
     },
@@ -5115,7 +5115,7 @@
           "sha256": "881bdbcc6181500a46bdf540a072d90e850030af5ec3b75d6fe02aa389c48743"
         },
         {
-          "name": "Ichor Exarch",
+          "name": "Ichorhowl",
           "bounds": [
             12,
             98,
@@ -5162,7 +5162,7 @@
           "sha256": "622d23b3152a3569584818570dbd188c9f2b5a163bdf02a17e9e27257e0c87a1"
         },
         {
-          "name": "Jasper Exarch",
+          "name": "Jaspermor",
           "bounds": [
             13,
             55,
@@ -5177,141 +5177,141 @@
     {
       "entry": 111,
       "id": "kindlekin",
-      "atlas": "./assets/roster/kindlekin-v5.webp",
+      "atlas": "./assets/roster/kindlekin-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 57660,
-      "sha256": "43d732f3b006a3c0e4ea35953a0f55e56d5e9d25a25bc0c957f83057046331c3",
+      "bytes": 60690,
+      "sha256": "606a8e13e1652874510ef5de2841e8d3a3f6860538d02200a98cc8b8731be100",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Kindleling",
           "bounds": [
-            60,
-            130,
-            194,
-            245
+            65,
+            134,
+            190,
+            246
           ],
-          "visiblePixels": 9351,
-          "sha256": "709ff453d8e9c868744bf26a25124cd3f2254b81e45ecafe91fc5095ac73cca7"
+          "visiblePixels": 8832,
+          "sha256": "04774706dff5c65cb6694d5d53dfe19cd9d140f4e35a0e84243179b03a14df82"
         },
         {
           "name": "Kindlekin",
           "bounds": [
-            29,
-            48,
-            226,
-            245
+            36,
+            57,
+            219,
+            246
           ],
-          "visiblePixels": 17751,
-          "sha256": "ce4245c563ae676fc9514ada9b79aa7cf7c814eb4fe84f2f340358a882d10df9"
+          "visiblePixels": 16395,
+          "sha256": "f42de4a3d8aefc2a80d8fc8e1349df828b4db52ea0a238e77eb8afcf28ccccf8"
         },
         {
-          "name": "Kindle Exarch",
+          "name": "Kindletan",
           "bounds": [
-            13,
-            63,
-            243,
-            245
+            12,
+            64,
+            244,
+            246
           ],
-          "visiblePixels": 27565,
-          "sha256": "7db0aee2d106af3c168ff1efd2805cbb1e26265f48d8681b30c9d7834dcccc70"
+          "visiblePixels": 29124,
+          "sha256": "f9747ad49ab861343eafae36ab4e4fdcc87fa416730a064429c356c8ed270ceb"
         }
       ]
     },
     {
       "entry": 112,
       "id": "lotusgore",
-      "atlas": "./assets/roster/lotusgore-v5.webp",
+      "atlas": "./assets/roster/lotusgore-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 61306,
-      "sha256": "1ee38170b1b529f52535c3caaf5cc045e88f5f33363b2ae914efcd25e9d3cc08",
+      "bytes": 62610,
+      "sha256": "02ed61647574c5772109750193ea40ac175db1210ed8cc5e9c1d14482bb96a7a",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Lotusling",
           "bounds": [
-            66,
-            128,
-            191,
-            245
+            73,
+            131,
+            183,
+            246
           ],
-          "visiblePixels": 8860,
-          "sha256": "91f7e31e2a768a5cbc4e2e944361e4ed3c9c972cac7e5dd8c0f643416337f594"
+          "visiblePixels": 7541,
+          "sha256": "e422595b4a58a8833082efbf6e9804e83ad240bc6c823eb7c7f938481565069f"
         },
         {
           "name": "Lotusgore",
           "bounds": [
-            13,
-            85,
-            243,
+            20,
+            92,
+            235,
             246
           ],
-          "visiblePixels": 24109,
-          "sha256": "e416feeb0022f7467cb3b9f794f87473b74c5b65721f96acfab9f04d6628999d"
+          "visiblePixels": 18832,
+          "sha256": "04a2cc2bb716ba5391df22f8e106de017126b108af0c519a893f68545930cd38"
         },
         {
-          "name": "Lotus Exarch",
+          "name": "Lotopotamus",
           "bounds": [
-            15,
-            32,
-            240,
-            245
+            12,
+            42,
+            244,
+            246
           ],
-          "visiblePixels": 32997,
-          "sha256": "d81bc85c0ce131d81e08f88c8658dd4f9fd6062268bcf62e6c19bcfcc61e7b0f"
+          "visiblePixels": 26746,
+          "sha256": "50591b8492bfea264784069dd939fda1bc430087d04320ac1793b925bd02d1f6"
         }
       ]
     },
     {
       "entry": 113,
       "id": "mistralwisp",
-      "atlas": "./assets/roster/mistralwisp-v5.webp",
+      "atlas": "./assets/roster/mistralwisp-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 68148,
-      "sha256": "2c53219dbc730e639dd987e3864af8f0423834d7938510c36f034363c8a84acc",
+      "bytes": 74750,
+      "sha256": "13904e2f1568826b2ea21f46d042ede07535ea0941f2f23dc84adb78277e9d6d",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Mistralling",
           "bounds": [
-            60,
-            121,
-            194,
-            245
+            63,
+            119,
+            193,
+            246
           ],
-          "visiblePixels": 7857,
-          "sha256": "172b57982b099b57932663c628d724e906c7c54ec1b049d88ccb16ed66fc9f65"
+          "visiblePixels": 8103,
+          "sha256": "794d9792c72c90bb1f39cd710bdf709456651a44ffa5753f7fe13a5284647a62"
         },
         {
           "name": "Mistralwisp",
           "bounds": [
-            25,
-            49,
-            230,
-            245
+            29,
+            43,
+            226,
+            246
           ],
-          "visiblePixels": 17942,
-          "sha256": "5e8df6f7998583a8d4fd83c6dd7df9c86683569d44e9054312cc004bf92f00a1"
+          "visiblePixels": 18627,
+          "sha256": "8260c5cb40856b1aba468f83ed6faeb0fcf02f1506b570c7f73f6e7738d388f5"
         },
         {
-          "name": "Mistral Exarch",
+          "name": "Mistraptor",
           "bounds": [
             12,
-            51,
+            37,
             244,
-            245
+            246
           ],
-          "visiblePixels": 24703,
-          "sha256": "0d0dd79d235840967a36b2eddd803b4a0d4d67a30a464a69adbc94320a90eb30"
+          "visiblePixels": 26821,
+          "sha256": "816af1aec85fd588eb57df1f7d50441e0d72e834bfab75df443031fb281226cf"
         }
       ]
     },
@@ -5350,7 +5350,7 @@
           "sha256": "b765198ac42c1ee36aca9892f57f11a57069b3430d9bcb1f7137f6d767af498a"
         },
         {
-          "name": "Nettle Exarch",
+          "name": "Nettelume",
           "bounds": [
             21,
             75,
@@ -5365,188 +5365,188 @@
     {
       "entry": 115,
       "id": "onyxflare",
-      "atlas": "./assets/roster/onyxflare-v5.webp",
+      "atlas": "./assets/roster/onyxflare-v8.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 45942,
-      "sha256": "ff167852f0e2a5346db62e8548b5e56addc3f748b5935e2886b10ba0a68e587b",
+      "bytes": 119494,
+      "sha256": "7960093f1384bf6e87c22f66b785b134dbede65dd889974b2059421b8976d990",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Onyxling",
           "bounds": [
-            81,
-            168,
-            174,
+            76,
+            143,
+            179,
             246
           ],
-          "visiblePixels": 4520,
-          "sha256": "70f55a6e53e8b599bfee309314a73a3c911beeaa4ef28b77a794dc887280c908"
+          "visiblePixels": 5145,
+          "sha256": "d96077be3b7d52a30fa19a7591c100197e70e21c3810fc75cc4492265403c9fc"
         },
         {
           "name": "Onyxflare",
           "bounds": [
-            25,
-            119,
-            231,
-            245
-          ],
-          "visiblePixels": 15114,
-          "sha256": "52f0854c8c39fb3faff4cebe8c3e334c55aa32e486f5cbc6d81d2799a1317070"
-        },
-        {
-          "name": "Onyx Exarch",
-          "bounds": [
-            13,
-            91,
-            243,
+            29,
+            74,
+            226,
             246
           ],
-          "visiblePixels": 23880,
-          "sha256": "7a245c35f0d317b5467a94fcde6ebfc69a91868cfab923be2fed681f2cb88ef7"
+          "visiblePixels": 15361,
+          "sha256": "51ea6314cb3044b5be0e5db86ed0a0dc9aba9dc0d0ef81c4b6f23d8b6874cd1a"
+        },
+        {
+          "name": "Onyxodon",
+          "bounds": [
+            13,
+            110,
+            243,
+            245
+          ],
+          "visiblePixels": 18502,
+          "sha256": "2aed240969184a6f0cc1014b55f87ed8b15ff62909e42b561d2cc35ebce94cc8"
         }
       ]
     },
     {
       "entry": 116,
       "id": "petalroot",
-      "atlas": "./assets/roster/petalroot-v5.webp",
+      "atlas": "./assets/roster/petalroot-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 66432,
-      "sha256": "958d7f0ab0469c76328f7fe3f87073090c239d90a6d5ae09217065115616be07",
+      "bytes": 64220,
+      "sha256": "1dcf0c7ecab8e6426255dd898c096e8713ad7999ed902c20757bffad495eb9a6",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Petalling",
           "bounds": [
-            84,
-            177,
-            172,
+            64,
+            148,
+            192,
             246
           ],
-          "visiblePixels": 3543,
-          "sha256": "d738baba602bc147bd16efe6c98f4eab230dc38f4dad35312dd3aba97577f590"
+          "visiblePixels": 4601,
+          "sha256": "8ffd8116e0d57f50e61525b4c25e91591b53d2e9c6fbef9e7fa77e5bbb3e2a06"
         },
         {
           "name": "Petalroot",
           "bounds": [
-            56,
-            87,
-            198,
-            245
+            37,
+            82,
+            218,
+            246
           ],
-          "visiblePixels": 11468,
-          "sha256": "09addedbf54a416bd7fba8289d0e2a02ae6f2737f6957c0986c87c108d334ca5"
+          "visiblePixels": 12859,
+          "sha256": "c6ca41ad229751d53dc9a5b08c88fe619d4df77a876f36946c0ab0c9d6e0a845"
         },
         {
-          "name": "Petal Exarch",
+          "name": "Petalith",
           "bounds": [
             12,
-            82,
+            62,
             244,
-            245
+            246
           ],
-          "visiblePixels": 21155,
-          "sha256": "6389fb652b87a625d912ef627f14565226b428f65c3531cc39a1c74180929ef6"
+          "visiblePixels": 22953,
+          "sha256": "00544c05811486e57b73d887776f2e90b04a2ff28cbc4fba622931a2aef64917"
         }
       ]
     },
     {
       "entry": 117,
       "id": "quasarshard",
-      "atlas": "./assets/roster/quasarshard-v5.webp",
+      "atlas": "./assets/roster/quasarshard-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 35714,
-      "sha256": "4d88fd8d6238db4dd3d8733ac1beca02a19b2c1b8d320bc5bd77227f61453ee0",
+      "bytes": 41216,
+      "sha256": "11ceb0b04d8d14d9293f235c962daacfedbdc032c98f01e01b9a4f5d191fe2b5",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Quasarling",
           "bounds": [
-            89,
-            171,
-            166,
+            93,
+            175,
+            162,
             246
           ],
-          "visiblePixels": 3314,
-          "sha256": "18b1ff55c9156394901ee0c023df6b54ff9eae077787b5fb5fc77090c6b83155"
+          "visiblePixels": 3108,
+          "sha256": "21ff0dceb7c3f82240ae1624b48673a8e7dad56a284889a83646256b46b675e5"
         },
         {
           "name": "Quasarshard",
           "bounds": [
-            56,
-            85,
+            57,
+            99,
             199,
             246
           ],
-          "visiblePixels": 10875,
-          "sha256": "fd3912b083926898d6524e89426c77a622ef8b9e159e4fb44d84a1bcb0af6ac9"
+          "visiblePixels": 11075,
+          "sha256": "814a1667492fbc96f2f1ac89c618a4e428a5a3a05f8665586a80a9a0f798e152"
         },
         {
-          "name": "Quasar Exarch",
+          "name": "Quasarmire",
           "bounds": [
-            13,
-            94,
+            12,
+            95,
             244,
             246
           ],
-          "visiblePixels": 17342,
-          "sha256": "474a8d1f40acb026a6582ea46502090ea2eef0a0d9a21ec7b762c3f93ef3c953"
+          "visiblePixels": 20538,
+          "sha256": "72dd1fb457f431f496440966ee8ffb186c6d6e2394e6126010b90ac11c705a74"
         }
       ]
     },
     {
       "entry": 118,
       "id": "ravengaze",
-      "atlas": "./assets/roster/ravengaze-v5.webp",
+      "atlas": "./assets/roster/ravengaze-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 55014,
-      "sha256": "aa8204dad2999767ec309e6df01e6e7ea4ec6d95cc2ec97d4eeccb82f6525530",
+      "bytes": 70684,
+      "sha256": "7e280025348b45e9e84b913867ea1ffb5789b44ffd449272121cd81d35d77dd9",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Ravenling",
           "bounds": [
-            86,
-            147,
-            169,
+            82,
+            146,
+            173,
             245
           ],
-          "visiblePixels": 4797,
-          "sha256": "49ea923d57be8c3bea72aaa72254f294dbd05b034a3516475ea9337294c6acd0"
+          "visiblePixels": 4700,
+          "sha256": "e7b73df3f814759dcf77ebec52d0faad750c73d9fe48bdf10ded826f8d054eae"
         },
         {
           "name": "Ravengaze",
           "bounds": [
-            40,
-            101,
-            215,
+            29,
+            95,
+            226,
             245
           ],
-          "visiblePixels": 14648,
-          "sha256": "e9e67c3a36474db12eab1594bdb8af5253a37b260961392aeadbe72ff5ed16aa"
+          "visiblePixels": 14167,
+          "sha256": "04e194a1bcdf98be01be5e7c641ba9c16f393f51186cbeefc879787362b4336b"
         },
         {
-          "name": "Raven Exarch",
+          "name": "Raventempest",
           "bounds": [
             12,
-            66,
-            243,
+            57,
+            244,
             246
           ],
-          "visiblePixels": 24967,
-          "sha256": "b3783ee4cb1fae1a27d9896b8807c50536d17d9640a6fc6b2e538c851386d274"
+          "visiblePixels": 24332,
+          "sha256": "ed57d662a628dba0fc7c903576ad5261fbceed7ac33085cb19fd2e9eaa14570f"
         }
       ]
     },
@@ -5585,7 +5585,7 @@
           "sha256": "b73d82a27ef94d417fa15591e7c941a6f9c3f914d9626696a9840bd4366a393a"
         },
         {
-          "name": "Solace Exarch",
+          "name": "Solacrypt",
           "bounds": [
             12,
             37,
@@ -5600,47 +5600,47 @@
     {
       "entry": 120,
       "id": "talonplume",
-      "atlas": "./assets/roster/talonplume-v5.webp",
+      "atlas": "./assets/roster/talonplume-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 59974,
-      "sha256": "207855ce55ecfc2e8eb0ea6d87c42987021f8d0466f9b605a4ff7ae098c065c5",
+      "bytes": 59124,
+      "sha256": "a373ce0b41605040613805bd8028d2a2d515628b9cc8a606d88d7477aabdaf32",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Talonling",
           "bounds": [
-            81,
-            138,
-            174,
-            245
+            84,
+            147,
+            172,
+            246
           ],
-          "visiblePixels": 5350,
-          "sha256": "a4e379bcc84d05d964a376ab39e062c89e2ca7ef051966a8d408a2906ad0feef"
+          "visiblePixels": 4589,
+          "sha256": "caae7b923f0c1276e73a2812c5f84c09ebdb0d85c938da30ae70e28747e37631"
         },
         {
           "name": "Talonplume",
           "bounds": [
-            45,
-            73,
-            209,
-            245
+            53,
+            85,
+            202,
+            246
           ],
-          "visiblePixels": 15663,
-          "sha256": "7fa199dfc40bb8c22c2d53efbf50809f6e3a9a26b5d317b8246d166ff18e0e8b"
+          "visiblePixels": 13586,
+          "sha256": "0fa6a53e7645b9de5ecd698b146c8f48d125ee1add293b8a0d5abe74d4946e8e"
         },
         {
-          "name": "Talon Exarch",
+          "name": "Talonarch",
           "bounds": [
             12,
-            76,
+            78,
             244,
-            245
+            246
           ],
-          "visiblePixels": 26760,
-          "sha256": "e12ad43876e9a1fec21838dae89a7470ae6c808bd7406ccfdf990d22c8aedb4f"
+          "visiblePixels": 26725,
+          "sha256": "5ad7ccd6218a3eeab5745c16e609c8869e153f4aa29846591b62794992a8238d"
         }
       ]
     },
@@ -5679,7 +5679,7 @@
           "sha256": "67b362e15b32aca6006f7ae3a4a0c6807194d47619bc253b8945cbce9073da90"
         },
         {
-          "name": "Ulmar Exarch",
+          "name": "Ulmarillo",
           "bounds": [
             12,
             86,
@@ -5726,7 +5726,7 @@
           "sha256": "dce44d3b8fc379813f8178b796f33072118a95456a8366898e196af829ec0ced"
         },
         {
-          "name": "Velvet Exarch",
+          "name": "Velvetrage",
           "bounds": [
             18,
             52,
@@ -5773,7 +5773,7 @@
           "sha256": "94a6b2d044aa6828e7893663f4504f05d7b4aa60c54d6e42a8bc3537300a63be"
         },
         {
-          "name": "Whisper Exarch",
+          "name": "Whispermaw",
           "bounds": [
             12,
             62,
@@ -5788,47 +5788,47 @@
     {
       "entry": 124,
       "id": "xanthjaw",
-      "atlas": "./assets/roster/xanthjaw-v5.webp",
+      "atlas": "./assets/roster/xanthjaw-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 70200,
-      "sha256": "51b8e9b447e20b066d4ad835ea2caddb80e7a3077b0a908c5235102d5e878f70",
+      "bytes": 117612,
+      "sha256": "82bdc73f52c5ffe68c7b156d7620c2a8ab7e816898277311855c25784572642a",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Xanthling",
           "bounds": [
-            68,
-            129,
-            189,
+            66,
+            171,
+            190,
             246
           ],
-          "visiblePixels": 7862,
-          "sha256": "93fe8fa1b4759f85e563b4e9d133ef4b1653aa73195c7e7b97e0ce384d534270"
+          "visiblePixels": 3319,
+          "sha256": "646bdd5370dcd072a2b6c31b61e2f8c94a5ec1ffa4d9c6b50d2a30766b8a85d9"
         },
         {
           "name": "Xanthjaw",
           "bounds": [
-            32,
-            39,
-            224,
+            41,
+            118,
+            214,
             246
           ],
-          "visiblePixels": 22314,
-          "sha256": "87fdfdfc17276b2e180e4419b963ccc4f95d30e845bdf5f21e8e8b899163b098"
+          "visiblePixels": 9269,
+          "sha256": "f6015a6d902b8577051ac27914492f18adc5cb57c750079444c61d462a1322c9"
         },
         {
-          "name": "Xanth Exarch",
+          "name": "Xanthunder",
           "bounds": [
-            12,
-            51,
-            243,
-            246
+            19,
+            94,
+            242,
+            245
           ],
-          "visiblePixels": 29909,
-          "sha256": "3643e42fd7f75b8db5b61cc9059cd54dc40091b7131bdc9534cc1cb354ae7908"
+          "visiblePixels": 16340,
+          "sha256": "127deb77891881756f7bb03e6f753c5b9c9db6393a31ae162226e38f6620390c"
         }
       ]
     },
@@ -5867,7 +5867,7 @@
           "sha256": "e4ae650a643a11c42ae81fbb2ce4adb83c7c1aeaa28a5c70160c29238c7b7f10"
         },
         {
-          "name": "Yonder Exarch",
+          "name": "Yondergnath",
           "bounds": [
             12,
             61,
@@ -5914,7 +5914,7 @@
           "sha256": "2b99f41564a89feb18b9b6367014e47681b72b94f045816c5fe6e65864c3f233"
         },
         {
-          "name": "Zinnia Exarch",
+          "name": "Zinniantis",
           "bounds": [
             12,
             44,
@@ -5961,7 +5961,7 @@
           "sha256": "84fbdd44f22837a642d54c4064879852adcb821399ceb00701d2cfa0a0de9f9a"
         },
         {
-          "name": "Aurum Exarch",
+          "name": "Aurumbex",
           "bounds": [
             13,
             31,
@@ -5976,13 +5976,13 @@
     {
       "entry": 128,
       "id": "brackengaze",
-      "atlas": "./assets/roster/brackengaze-v5.webp",
+      "atlas": "./assets/roster/brackengaze-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 57376,
-      "sha256": "ffd60266b0bf3b67bf7668b56b7d15dcf3a412bf982da8bc160076af7d3c59d1",
+      "bytes": 56360,
+      "sha256": "5d9f157afcd024de67f37bab1ba66d097cb4f840334c91c71f22b96593be6bd3",
       "transparentBorder": true,
       "forms": [
         {
@@ -5994,21 +5994,21 @@
             245
           ],
           "visiblePixels": 7807,
-          "sha256": "7a651e2cfaac0dc789178d4916c37f344674286dc6aa2ec00c339caad0af5406"
+          "sha256": "6a9e8696822bf1dbb7ac590c352827138a5fabfefd83e96a6aada49f81649583"
         },
         {
           "name": "Brackengaze",
           "bounds": [
-            13,
+            12,
             124,
-            242,
-            245
+            243,
+            246
           ],
-          "visiblePixels": 17204,
-          "sha256": "a03446bdd44fec81657c7a85040ef6d8650f84a2fa184ea8fbb1272e6680fec9"
+          "visiblePixels": 17582,
+          "sha256": "44da40059e9602264a147997d96b3693be95f706c9eddf8dd1f31dfb855692fa"
         },
         {
-          "name": "Bracken Exarch",
+          "name": "Brackentusk",
           "bounds": [
             12,
             56,
@@ -6016,32 +6016,32 @@
             245
           ],
           "visiblePixels": 28563,
-          "sha256": "b24c25b7bfcc67fa85533a7c7b1ef09c53ffd9e7d0aa60497bc2927944ae9bd4"
+          "sha256": "d3b89e4b36851bc839e0fa9d7ae9da893dc4d4d0799e3f97209aa5cbcc684f68"
         }
       ]
     },
     {
       "entry": 129,
       "id": "coralfang",
-      "atlas": "./assets/roster/coralfang-v5.webp",
+      "atlas": "./assets/roster/coralfang-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 69704,
-      "sha256": "aa5ee0f5c2243e03519768786dc7f0acbc1b628a26f7016a5a0e02c83aee23eb",
+      "bytes": 130518,
+      "sha256": "86d4d2b8c75db6ad2e36d46dcf7266b24ec379b171b680c1eb5589e9e67ab2a0",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Coralling",
           "bounds": [
             79,
-            123,
+            124,
             177,
-            245
+            246
           ],
-          "visiblePixels": 6068,
-          "sha256": "5f7ccc9d9968e9b1954c30975f3e755a7ad49c748f85706e774eaa80ccf1ca8d"
+          "visiblePixels": 6189,
+          "sha256": "1eb0b6d4b16cf674bf19f80749bf8ce9c7a4feb51bed4fcad856b513b841ccd1"
         },
         {
           "name": "Coralfang",
@@ -6051,66 +6051,66 @@
             220,
             246
           ],
-          "visiblePixels": 19387,
-          "sha256": "4998e92692be67fa0d373d18660e2f1b08651ecb96251758be06bd742f0119a4"
+          "visiblePixels": 21470,
+          "sha256": "295679a88a23f5e35bbecf5edf4709ad0fc3cf1d74d22d57cd06ca563b173577"
         },
         {
-          "name": "Coral Exarch",
+          "name": "Coralloy",
           "bounds": [
-            12,
-            46,
-            243,
-            245
+            19,
+            95,
+            236,
+            229
           ],
-          "visiblePixels": 28592,
-          "sha256": "466198522c8938b2a17022cc0e72ea0c91459febb222debe6e3376e1759b39c8"
+          "visiblePixels": 16316,
+          "sha256": "a6d6fc670b4c27468563be09db209170e5fd6233d7b81468f83e4fb25f73d922"
         }
       ]
     },
     {
       "entry": 130,
       "id": "daggerplume",
-      "atlas": "./assets/roster/daggerplume-v5.webp",
+      "atlas": "./assets/roster/daggerplume-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 52106,
-      "sha256": "5c456a4fcda64daebb6d0a08f5155433edffdb377b983ad30d6a39b2ae69246c",
+      "bytes": 74412,
+      "sha256": "56da9414169ce613faa3a8b89c5c99aa7e9a35e7f5604bfeb2dec2413600243a",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Daggerling",
           "bounds": [
-            58,
-            167,
-            197,
+            61,
+            168,
+            195,
             246
           ],
-          "visiblePixels": 5544,
-          "sha256": "b68cf24581a0e40bcc3ecfdd988e3a10e6b80d684617e715056159b45a125925"
+          "visiblePixels": 5291,
+          "sha256": "4e2dd86bb26ab752d3aab8f270ac7fea3fa9d7b470925c91e80860c993a3501c"
         },
         {
           "name": "Daggerplume",
           "bounds": [
-            26,
-            63,
-            229,
+            21,
+            65,
+            235,
             245
           ],
-          "visiblePixels": 17284,
-          "sha256": "05ddd53b2e2511d9b390b4b4cda05ddc415cb36943453cde6ad030889b5745dc"
+          "visiblePixels": 18114,
+          "sha256": "1158a426423819f872f0f0c9101f35d1560fceebe4f540743643e7a010767ef1"
         },
         {
-          "name": "Dagger Exarch",
+          "name": "Daggerflux",
           "bounds": [
-            13,
-            43,
-            243,
-            245
+            12,
+            39,
+            244,
+            246
           ],
-          "visiblePixels": 25133,
-          "sha256": "fc11d99ceaf1dda367740fcc4970d4d012a326e77fded11985248d8335943697"
+          "visiblePixels": 28960,
+          "sha256": "99031ceccf7d2d2a39ad2ea533419970d31194c89595b96e0fd64753e9867de1"
         }
       ]
     },
@@ -6149,7 +6149,7 @@
           "sha256": "898856ce50396ec8da6db0ddee69965b35717c7910e5169b49913b0bff62f912"
         },
         {
-          "name": "Eclipse Exarch",
+          "name": "Eclipstag",
           "bounds": [
             13,
             31,
@@ -6196,7 +6196,7 @@
           "sha256": "fd2a56554147856bb73e7861e2bf17af14ca007c2988b4d88d0a0d1353eb39d9"
         },
         {
-          "name": "Fennel Exarch",
+          "name": "Fennelwraith",
           "bounds": [
             12,
             54,
@@ -6211,47 +6211,47 @@
     {
       "entry": 133,
       "id": "gossamerwisp",
-      "atlas": "./assets/roster/gossamerwisp-v5.webp",
+      "atlas": "./assets/roster/gossamerwisp-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 63954,
-      "sha256": "9f52b1774381fbf45cdfeea050e1bb0ce01d4d6191fc41ba4024766cf0765911",
+      "bytes": 161700,
+      "sha256": "8ef7b8eb6c2ea22afee8b6a9dc0beb1a799595fa263cb4b137f114431a1fb2a4",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Gossamerling",
           "bounds": [
-            80,
-            144,
-            175,
-            245
+            85,
+            150,
+            170,
+            246
           ],
-          "visiblePixels": 5460,
-          "sha256": "e7af187bb754236540f62bbb97566a40edf70d70a52ce92c4b7bf76116d629ea"
+          "visiblePixels": 5043,
+          "sha256": "1b80db92fa94b01356e2668c74c9b53963726433cd101488b1000afe51a25411"
         },
         {
           "name": "Gossamerwisp",
           "bounds": [
-            22,
-            55,
-            233,
+            28,
+            68,
+            228,
             246
           ],
-          "visiblePixels": 21475,
-          "sha256": "76dea344d4ac891fc2e6fc3d6a69bc8395405eb9171ac27897d8cdd2825ae5c2"
+          "visiblePixels": 20452,
+          "sha256": "0befa011deb890f18cb66d2a5b4d4f3e01e0787212ad5d2c369360bd1914f099"
         },
         {
-          "name": "Gossamer Exarch",
+          "name": "Gossarach",
           "bounds": [
-            13,
-            59,
-            244,
-            246
+            14,
+            17,
+            243,
+            241
           ],
-          "visiblePixels": 28366,
-          "sha256": "00a51edc3be692887340cdc4a862d87d5ef25b0eb237e96a0f60a6e646069507"
+          "visiblePixels": 31200,
+          "sha256": "ea8abadce643931535c467d18e60e23514f95bef76277ddc7697ab14170351cc"
         }
       ]
     },
@@ -6290,7 +6290,7 @@
           "sha256": "ef05f2d0e4808493ff071081da292fb43e901d3b44c6837eedd1b525dfe5520f"
         },
         {
-          "name": "Hearth Exarch",
+          "name": "Hearthgeist",
           "bounds": [
             13,
             109,
@@ -6305,47 +6305,47 @@
     {
       "entry": 135,
       "id": "isletflare",
-      "atlas": "./assets/roster/isletflare-v5.webp",
+      "atlas": "./assets/roster/isletflare-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 50908,
-      "sha256": "31024d927441c8cf3cae6188ab5ada7c3212bc6c332554f05cfb9cb0e78f841a",
+      "bytes": 31108,
+      "sha256": "f7cedfa7e3e1709296f725be2fb7168e818c61e510d635dc2c2a2560e44a7463",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Isletling",
           "bounds": [
-            75,
-            179,
-            182,
-            245
+            67,
+            198,
+            188,
+            246
           ],
-          "visiblePixels": 3986,
-          "sha256": "80c0053e187bd8da5d594de412379b5444e6f540d5808957702a1a0abe3d75a9"
+          "visiblePixels": 2042,
+          "sha256": "a996f5acd65398aeb6ce31d8efe96ba5e28edb228ffe892c7268c6a7dd4b4b84"
         },
         {
           "name": "Isletflare",
           "bounds": [
-            17,
-            126,
-            240,
-            245
+            40,
+            161,
+            216,
+            246
           ],
-          "visiblePixels": 12363,
-          "sha256": "4a16cbaf80fa281d3d1abc96631b98ac3fcbb90a5639c7b9d81f910f8e95973b"
+          "visiblePixels": 5372,
+          "sha256": "25c02d1512a92fea46d9c0acf0c3093b9beb7e0143cee3695f843556cdd37089"
         },
         {
-          "name": "Islet Exarch",
+          "name": "Isledraug",
           "bounds": [
-            13,
-            120,
+            12,
+            140,
             244,
-            245
+            246
           ],
-          "visiblePixels": 19009,
-          "sha256": "ea3b5568d16b3e523418877fc1ade4fd17bf7acb405339ca0cab33a7bd03c8bb"
+          "visiblePixels": 11340,
+          "sha256": "649a5fd9c8c2f1750731bdec8a0c1bfbd967985f45e468fe6aeddc2cf046d4fb"
         }
       ]
     },
@@ -6384,7 +6384,7 @@
           "sha256": "78b948ba565635becc02cf27ba98b0d8084fc59b680e0fa16a34c4d4276ef206"
         },
         {
-          "name": "Jubil Exarch",
+          "name": "Jubilgrim",
           "bounds": [
             12,
             66,
@@ -6399,47 +6399,47 @@
     {
       "entry": 137,
       "id": "kryptonshard",
-      "atlas": "./assets/roster/kryptonshard-v5.webp",
+      "atlas": "./assets/roster/kryptonshard-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 61226,
-      "sha256": "326b24356fe18870667285c3458f23efa4ded770b94a790c96c4fb2393d9b90d",
+      "bytes": 105468,
+      "sha256": "8d79e8f1512054067881f1e982dbd18107d9160bddfbd06b701c067680b58638",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Kryptonling",
           "bounds": [
-            73,
-            129,
-            183,
-            245
+            86,
+            99,
+            188,
+            244
           ],
-          "visiblePixels": 7280,
-          "sha256": "095312c1278758d6c87d45e6d1d96ea3e3d70be28a0a1f9d112501ed872a1004"
+          "visiblePixels": 7445,
+          "sha256": "2ec6fb1b19a476a559656a586228b0ac5cdbc05db3d82331bd12259ecd17ed16"
         },
         {
           "name": "Kryptonshard",
           "bounds": [
-            24,
-            28,
-            231,
-            245
+            61,
+            47,
+            216,
+            235
           ],
-          "visiblePixels": 21606,
-          "sha256": "5155868e401b8f779bb05a75ef3c773675608b0f82d89ea64cbc2b4dc81e8363"
+          "visiblePixels": 13311,
+          "sha256": "38c18124c0b164ca1e302ff34c5dac655f176bc38d7e473701e9ee63bbee48c0"
         },
         {
-          "name": "Krypton Exarch",
+          "name": "Kryptolith",
           "bounds": [
-            13,
-            33,
-            244,
+            36,
+            79,
+            207,
             246
           ],
-          "visiblePixels": 30634,
-          "sha256": "2d462a038364e82d85719a5d83385c358bc75a22b56450f31a2cb2e8821d3eb7"
+          "visiblePixels": 16858,
+          "sha256": "1485816787db98944a9601db0a6bf12f1e600167aa3b5c283f6febf43a4c225f"
         }
       ]
     },
@@ -6478,7 +6478,7 @@
           "sha256": "4e84505f1d7108961a50e19fe047235ed2dde71a73348dc7e953487c91a9f6a3"
         },
         {
-          "name": "Larch Exarch",
+          "name": "Larchoceros",
           "bounds": [
             12,
             54,
@@ -6493,188 +6493,188 @@
     {
       "entry": 139,
       "id": "miragefang",
-      "atlas": "./assets/roster/miragefang-v5.webp",
+      "atlas": "./assets/roster/miragefang-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 59446,
-      "sha256": "6fced8f8e6faf1f07bbca1503be98f7818fc84da44e43389f8834025075951b5",
+      "bytes": 48708,
+      "sha256": "81b924aa2f739ae17abcdedf5e84720af648bcd456e3209ac16983df97d247d3",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Mirageling",
           "bounds": [
-            73,
-            137,
-            183,
-            245
+            51,
+            176,
+            205,
+            246
           ],
-          "visiblePixels": 5360,
-          "sha256": "b3e4b2954d0cb3cd8cf11d19cfcfd768b3df5c05af38c7de803a08ab9743d6cb"
+          "visiblePixels": 3947,
+          "sha256": "d6a1a07c14e5a484d373a2d2a3dde1d6c941b02ffb529e394d0f40130c655341"
         },
         {
           "name": "Miragefang",
           "bounds": [
-            41,
-            39,
-            216,
-            245
+            61,
+            88,
+            195,
+            246
           ],
-          "visiblePixels": 13756,
-          "sha256": "23fe3670c903e9eb7460f5d2e8b2d967eaab1a093ebba1f44604f148775d5d01"
+          "visiblePixels": 7333,
+          "sha256": "b0f80426491d4a433c5466bea6973e000ca096ddfafd4c1608a975b36e96a75c"
         },
         {
-          "name": "Mirage Exarch",
+          "name": "Miragnath",
           "bounds": [
             12,
-            46,
+            112,
             244,
-            245
+            246
           ],
-          "visiblePixels": 26832,
-          "sha256": "d32423113046810cd68c0ec426266f69ae7cca012367b40f2876c48c14738b4f"
+          "visiblePixels": 16971,
+          "sha256": "896ac6b017247614f60a97dc70918b26606c0fc6302ec100afe3fd2c2a418435"
         }
       ]
     },
     {
       "entry": 140,
       "id": "nectarplume",
-      "atlas": "./assets/roster/nectarplume-v5.webp",
+      "atlas": "./assets/roster/nectarplume-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 52114,
-      "sha256": "d0fd5d4f203dfe33a3dab45018ddbacc97802b8dfc1de2949c261fd3bf861fc5",
+      "bytes": 76758,
+      "sha256": "d16a9c051e1ffe123b066422dff7fff750874e799674919fe0760df66bdf33e2",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Nectarling",
           "bounds": [
-            69,
-            159,
-            187,
-            245
+            76,
+            147,
+            179,
+            246
           ],
-          "visiblePixels": 5368,
-          "sha256": "f7e9a54a40116fee7f5e1baefbad9c965681a455e35428923e4e2ba4cd01bca9"
+          "visiblePixels": 5903,
+          "sha256": "e748632bb9edd9366811d3b10d685ff3217b2dfcd0eed17739c123c1a6134085"
         },
         {
           "name": "Nectarplume",
           "bounds": [
-            13,
-            151,
+            12,
+            130,
             244,
             246
           ],
-          "visiblePixels": 12514,
-          "sha256": "e5dc3b33661aaa39673110ed10a877d257a7ecb2b0976b12de082a9d43ebe08e"
+          "visiblePixels": 16293,
+          "sha256": "49dd5c69a00e800fac79f115b08228979364f5820b157ac81cc57313c9a6900d"
         },
         {
-          "name": "Nectar Exarch",
+          "name": "Nectarostrum",
           "bounds": [
-            30,
-            95,
-            227,
+            22,
+            62,
+            235,
             246
           ],
-          "visiblePixels": 17449,
-          "sha256": "b04f2833eaee278b0964301a494ffa55c0a3a5d75ab1e8e22b20751b8c45efd3"
+          "visiblePixels": 23795,
+          "sha256": "1b807ed32c63f6ef0ba77f72d275c9b5d19f199142dd11c4199d36a45dcf3f22"
         }
       ]
     },
     {
       "entry": 141,
       "id": "oraclekin",
-      "atlas": "./assets/roster/oraclekin-v5.webp",
+      "atlas": "./assets/roster/oraclekin-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 49440,
-      "sha256": "b16f1b67a590a6b81210fe1a65aba7a81d45277f398b5a5ffcc66eddbb1bff4d",
+      "bytes": 84854,
+      "sha256": "19f3c8028b8885a1992333de9e4f111873a8cc385ce6a7966e43576639e24723",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Oracleling",
           "bounds": [
             70,
-            139,
+            189,
             185,
             246
           ],
-          "visiblePixels": 8065,
-          "sha256": "7afde6bb75808b462b520217027f26a89adce3aa8abd42100e3e6b488afcf1a5"
+          "visiblePixels": 3978,
+          "sha256": "77d0cf17a538d6c695b761530a0540104487104d11ee8d5bf6270fb586a34300"
         },
         {
           "name": "Oraclekin",
           "bounds": [
-            12,
-            117,
-            244,
-            245
+            36,
+            175,
+            219,
+            246
           ],
-          "visiblePixels": 19273,
-          "sha256": "93aa0c8d9f1ee795c5cddd5bbb8d73d742862ac21103cc280e33380bc7958013"
+          "visiblePixels": 8110,
+          "sha256": "d22237deee8c531d6d678e88bf058ee1855894cb5a27c3a48671f83f8662d45e"
         },
         {
-          "name": "Oracle Exarch",
+          "name": "Strigursa",
           "bounds": [
-            21,
-            75,
-            235,
-            245
+            27,
+            93,
+            237,
+            246
           ],
-          "visiblePixels": 25052,
-          "sha256": "48d129512b30dbbb2f9f17cd4e559a817befc7cd98a704f3e1ca5d5c5925bcee"
+          "visiblePixels": 19224,
+          "sha256": "7649baf6ffdda7bbc78099e6f6060abdb32ef7e77a0181f8c6a31ee17df450be"
         }
       ]
     },
     {
       "entry": 142,
       "id": "pewtergore",
-      "atlas": "./assets/roster/pewtergore-v5.webp",
+      "atlas": "./assets/roster/pewtergore-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 47128,
-      "sha256": "5594b90b3ed4080b45d0be8adc73a6b8916457243d2c0794dec91c7495d1ea77",
+      "bytes": 58508,
+      "sha256": "65fb0cba6ad5c5120446cc4fea53c07eca9cd7b3ca2e624aca1598fd75e8f032",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Pewterling",
           "bounds": [
-            57,
-            141,
-            198,
+            64,
+            156,
+            191,
             246
           ],
-          "visiblePixels": 8008,
-          "sha256": "4929c21db88eb5399c28ae4b10eab6844d2fde753b6b2e1376c645f0fe208df6"
+          "visiblePixels": 6336,
+          "sha256": "5595f696f44f5adcea55e050d73921917df5fb6b8e4decb68006cfd7da3bb601"
         },
         {
           "name": "Pewtergore",
           "bounds": [
             38,
-            42,
-            219,
+            62,
+            218,
             246
           ],
-          "visiblePixels": 18830,
-          "sha256": "ae4e81898f0937b12428d83d28efac97b20b46a9c7dfca24792237b21f19b12a"
+          "visiblePixels": 15946,
+          "sha256": "f5a79478244b6d8d09e8ccdaa43c1362604083f230bb08ae2d45e039ee105999"
         },
         {
-          "name": "Pewter Exarch",
+          "name": "Pewtermelt",
           "bounds": [
-            13,
-            49,
-            243,
+            12,
+            55,
+            244,
             246
           ],
-          "visiblePixels": 29795,
-          "sha256": "50bf51d5655de637b1f01d2856f711f85b4119db0a3dc265e5723d4bad24a804"
+          "visiblePixels": 28371,
+          "sha256": "e691c31b56ced366c7c500c2136abbfd62a383bc374a7a2bea5aeb0a1cb83a1c"
         }
       ]
     },
@@ -6713,7 +6713,7 @@
           "sha256": "3de64ae24be9a7c235873c469c488450dc3eb4ebe02aa6ba538f64f3196cb673"
         },
         {
-          "name": "Quiver Exarch",
+          "name": "Quiverbarb",
           "bounds": [
             12,
             115,
@@ -6728,47 +6728,47 @@
     {
       "entry": 144,
       "id": "ripplejaw",
-      "atlas": "./assets/roster/ripplejaw-v5.webp",
+      "atlas": "./assets/roster/ripplejaw-v7.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 53070,
-      "sha256": "307fb12676e6642ce016a2a9d67d25119b86c48569c230c7127d3b31a254232f",
+      "bytes": 103628,
+      "sha256": "4dcdfc6b802cbe4059858034c1270c6eba962f87093b730def18689354930172",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Rippleling",
           "bounds": [
-            82,
-            165,
+            80,
+            167,
             175,
-            245
+            246
           ],
-          "visiblePixels": 3939,
-          "sha256": "51c1e2ff123e6bbd619cd344877b92ca359e77891594de797c45d1ce1816c47a"
+          "visiblePixels": 4283,
+          "sha256": "6ecf75a0460cca8a05daa05693df4cb4fcc80639540dbe417470bad582658462"
         },
         {
           "name": "Ripplejaw",
           "bounds": [
-            35,
-            101,
-            221,
-            245
-          ],
-          "visiblePixels": 13358,
-          "sha256": "ab1343d0dfcaa97885de59002fd99fa6bda0420d14467029b78c6d3e43d5e2de"
-        },
-        {
-          "name": "Ripple Exarch",
-          "bounds": [
-            13,
-            67,
-            243,
+            44,
+            114,
+            212,
             246
           ],
-          "visiblePixels": 21933,
-          "sha256": "95ed626486d5b2390ef71c0dc89172cbaa6e406a8085f0c75a233c6bc7bb3c9d"
+          "visiblePixels": 12930,
+          "sha256": "131918cde4efbd78f1e04905c4dac86747285302dcdd8e25ec5d3bcfe893c365"
+        },
+        {
+          "name": "Ripplastron",
+          "bounds": [
+            22,
+            117,
+            235,
+            242
+          ],
+          "visiblePixels": 15327,
+          "sha256": "2b0a45138b5b06fb8a65362a5171d2220ee5bdd6cb70c400b6002b40fef2a343"
         }
       ]
     },
@@ -6807,7 +6807,7 @@
           "sha256": "eba9000f84afb1e8eec9bbea5c5806e91bac6180e07606ff23f26c6341a67041"
         },
         {
-          "name": "Starling Exarch",
+          "name": "Astercrypt",
           "bounds": [
             12,
             36,
@@ -6822,47 +6822,47 @@
     {
       "entry": 146,
       "id": "truffleroot",
-      "atlas": "./assets/roster/truffleroot-v5.webp",
+      "atlas": "./assets/roster/truffleroot-v6.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 64094,
-      "sha256": "5956d722e443b62baa9751202cc24af69218d98f29471bec38668e409d7db8fc",
+      "bytes": 77314,
+      "sha256": "f9fd56732d0d66006e0d2ef959956287015b502fd140014ac83eb5e8cd5733e2",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Truffleling",
           "bounds": [
-            69,
-            114,
-            188,
-            245
+            59,
+            100,
+            196,
+            246
           ],
-          "visiblePixels": 11839,
-          "sha256": "9837e4d5e2203cbec5d19c2a8ac1c030cf33f63665a72b0af62907919d2d4de9"
+          "visiblePixels": 12733,
+          "sha256": "3078b4165a592d8f9b86dbe634f86e544eb64a55f3e07a582a9ae66a32e2c174"
         },
         {
           "name": "Truffleroot",
           "bounds": [
-            38,
-            35,
-            218,
+            32,
+            27,
+            224,
             246
           ],
-          "visiblePixels": 24967,
-          "sha256": "6c16c21cbfe8c506649e76b198d5f0e6923a87a4b92d40589460c15944ca94d2"
+          "visiblePixels": 26272,
+          "sha256": "2a56c5cacbf77a81869d5cc4df82cfa71b7cb80d77774cb3ebf6fc60bd824cec"
         },
         {
-          "name": "Truffle Exarch",
+          "name": "Truffletan",
           "bounds": [
-            13,
-            46,
-            243,
+            12,
+            42,
+            244,
             246
           ],
-          "visiblePixels": 33572,
-          "sha256": "50f3539fe79d8da531b2b464b65ba25f0623697409becdcefef9dc193e3b1daa"
+          "visiblePixels": 34429,
+          "sha256": "8298019f017ab55183173fd85a8e35a8690e15a44b67f3127fe918f981964bc5"
         }
       ]
     },
@@ -6901,7 +6901,7 @@
           "sha256": "790c29587fd19dc62f981a716c9dea87018fa9e385c52de141452df9befb603a"
         },
         {
-          "name": "Upland Exarch",
+          "name": "Uplandrelic",
           "bounds": [
             13,
             21,
@@ -6916,94 +6916,94 @@
     {
       "entry": 148,
       "id": "violetgaze",
-      "atlas": "./assets/roster/violetgaze-v5.webp",
+      "atlas": "./assets/roster/violetgaze-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 45396,
-      "sha256": "688ac674bd37fc63dd55608cecfec61a6d7ff69aba05de60856f75d5a25bfbd7",
+      "bytes": 50794,
+      "sha256": "1f366fcdf8fdeba4e062be4f69f9d3300ae837db8dce4da7dcef34f2313a294b",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Violetling",
           "bounds": [
-            82,
+            79,
             172,
             176,
-            245
+            246
           ],
-          "visiblePixels": 3823,
-          "sha256": "cf095349c850673a9f1466c9988da2aa0f5a61eb637d5dc74a1f06e498c07365"
+          "visiblePixels": 3559,
+          "sha256": "63d69bcaf85b7d139ad3920ca03c3c3b8f5e7e7560f0e6162ef1d0140122472d"
         },
         {
           "name": "Violetgaze",
           "bounds": [
-            23,
-            116,
-            234,
-            245
+            29,
+            113,
+            227,
+            246
           ],
-          "visiblePixels": 11758,
-          "sha256": "41195a4f9422fc96622bdb19e063ad8a55f1883acc90db61aa8b812753ee7c32"
+          "visiblePixels": 10147,
+          "sha256": "39dd6e26f555e65a2fc5be509b55b662a550e43e9c9f86be56cb1956564a344d"
         },
         {
-          "name": "Violet Exarch",
+          "name": "Violetfang",
           "bounds": [
             12,
-            114,
-            243,
-            245
+            93,
+            244,
+            246
           ],
-          "visiblePixels": 16721,
-          "sha256": "fff03258f36ece9da72ed1ce50969159e3837a0aecdd412dac55e2579d24c5cf"
+          "visiblePixels": 19323,
+          "sha256": "8a71be7bfd3220b9c5579c2e9138889a51122953c7c6d6a801760c37a773f5ee"
         }
       ]
     },
     {
       "entry": 149,
       "id": "wardenfang",
-      "atlas": "./assets/roster/wardenfang-v5.webp",
+      "atlas": "./assets/roster/wardenfang-v4.webp",
       "dimensions": [
         768,
         256
       ],
-      "bytes": 62882,
-      "sha256": "44cab357e18295d4c6d166f7220d305293e0acb4cf3db233bfee32fb49b15bdd",
+      "bytes": 80694,
+      "sha256": "3d2559d1eb8b8ff684d5ac848793c98d555d2a5b49da5d4d5398757390069943",
       "transparentBorder": true,
       "forms": [
         {
           "name": "Wardenling",
           "bounds": [
-            79,
-            111,
-            177,
+            78,
+            113,
+            178,
             245
           ],
-          "visiblePixels": 6421,
-          "sha256": "874ed1aef40d7b36d04b58796fbafd6d46b8c7b2299440fa27b0444a054146ec"
+          "visiblePixels": 5736,
+          "sha256": "ad44377303f055627dd2c86b9c4928af391161ccf6ae94091589fd5f7afa37b9"
         },
         {
           "name": "Wardenfang",
           "bounds": [
-            26,
-            44,
+            25,
+            41,
             230,
             245
           ],
-          "visiblePixels": 17798,
-          "sha256": "f0853beab745335d4198ca206839720756102e92ccb2b0bcd98a5cef258c74af"
+          "visiblePixels": 14899,
+          "sha256": "74235959ec0384c4482a4084d7644a72a066ecc9a324b68b76f0d6748c76bec0"
         },
         {
-          "name": "Warden Exarch",
+          "name": "Wardenoculus",
           "bounds": [
             12,
-            52,
+            47,
             244,
             246
           ],
-          "visiblePixels": 29198,
-          "sha256": "cd35b8b998769234da47bfa855d35607e258c1a02cd5db46792309581da8fb28"
+          "visiblePixels": 29679,
+          "sha256": "6b1d7a8b2904b7fef89dc66f5804aea9a896c3593a9cdb1f78505909ea015240"
         }
       ]
     },
@@ -7042,7 +7042,7 @@
           "sha256": "102569d2575e6aed5a8d1a9f2f9283580b33571809e5151306641ab1c506be3d"
         },
         {
-          "name": "Zodiac Exarch",
+          "name": "Zodiarch",
           "bounds": [
             12,
             57,

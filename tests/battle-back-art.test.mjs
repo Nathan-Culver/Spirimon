@@ -93,7 +93,8 @@ const audit=JSON.parse(readFileSync(new URL('../docs/rear-atlas-audit.json',impo
 test('every shipped atlas matches its pixel audit and all 450 frames contain only their intended silhouette',()=>{
  assert.equal(audit.atlases,150);assert.equal(audit.forms,450);assert.equal(audit.records.length,150);
  for(const record of audit.records){
-  const bytes=readFileSync(new URL('../assets/battle-back/'+record.id+'.webp',import.meta.url));assert.equal(createHash('sha256').update(bytes).digest('hex'),record.sha256,'Reaudit changed artwork: '+record.id);
+  assert.equal(record.path,BATTLE_BACK_ART[record.id]);
+  const bytes=readFileSync(new URL('../'+record.path,import.meta.url));assert.equal(createHash('sha256').update(bytes).digest('hex'),record.sha256,'Reaudit changed artwork: '+record.id);
   assert.deepEqual(BATTLE_BACK_FRAMES[record.id],record.forms.map(f=>f.frame));
   for(const f of record.forms){const [x,y,w,h]=f.frame,[l,t,r,b]=f.bounds;
    assert.ok([x,y,w,h].every(Number.isInteger));assert.ok(x>=0&&y>=0&&w>0&&h>0&&x+w<=record.size[0]&&y+h<=record.size[1]);

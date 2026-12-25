@@ -20,6 +20,23 @@ The subsequent review of all 450 forms selected 74 lineages for correction. Thei
 
 ## Existing journeys
 
+### Selected Form 3 refinements (revision 8)
+
+The approved update replaces only Form 3 of Zephyrwarg, Lepidact, Kestregel,
+Astralume, Runemorph, Strangallop, Hollowgraven, Sepulgron, Basilith, Onyxodon,
+and Tundravor. Gelamour is excluded. Each selected creature has a transparent
+front sprite and an authored matching rear view. Front atlases use `-v8.webp`;
+rear atlases live in `assets/battle-back-v8/` so historical review sources stay
+intact and browser caches cannot mix the old and new designs.
+
+`roster-art-review-v8.json` records approved reference identities, prompts,
+source bounds, hashes and the decoded-pixel verification that Forms 1 and 2
+remain unchanged in both views. `tools/pack-approved-form3.mjs` only separates,
+fits and packs finished image_gen art. It locates the actual gap between views
+instead of cutting a tail at the nominal midpoint. The current rear-frame audit
+reads the shipped revision map. Form 3 companion rigs follow the observed new
+body plans, preserving Lepidact's four arms and the giants' bipedal stance.
+
 Existing journeys and imported backups receive the current atlas paths, descriptions and form anatomy automatically. Individual IDs, forms, levels, resources, bonds, cooldowns, equipment and techniques are preserved. Old procedural PNG caches are discarded for roster species with dedicated atlases. Unfinished generated lineages stay outside new encounters until their own finished artwork is supplied. Existing owned unfinished lineages retain their identities and the mystery sprite while their artwork is repaired.
 
 ## Packing and validation

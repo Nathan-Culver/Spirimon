@@ -1207,7 +1207,7 @@ document.addEventListener('pointerup',releaseTouch);document.addEventListener('p
 function installRoster(){
  s.tutorial??={battleStarted:s.spirits.length>0,battleComplete:s.spirits.length>0};restoreDomainRegistry(s);E.applyWorldDifficulty(s,s.settings?.difficulty||'normal');
  E.useRegionHistory(s.seed,s.regions??={});
- s.rosterRevision=7;
+ s.rosterRevision=8;
  for(const originalRow of ROSTER){const reference=GENERATION_REFERENCES.find(r=>r.id===originalRow.id),row=reference?{...originalRow,description:reference.description}:originalRow;const id='roster-'+row.id,old=s.species[id]||library[id];let sp;
   if(old)sp=E.migrateSpecies(old);
   else{sp={...E.makeSpecies(id,row.base,row.alter,row.domains),id,name:row.forms[1],forms:row.forms,description:row.description,body:row.description,anatomy:row.anatomy,legacyTypes:row.legacyTypes,atlas:row.atlas,proceduralArt:!!row.proceduralArt,source:'original-roster'};delete sp.design;sp.learnset=[];sp.moveRevision=0;syncCapabilities(sp);}

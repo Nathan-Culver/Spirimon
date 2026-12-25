@@ -1,0 +1,707 @@
+{
+  "revision": 8,
+  "generator": "OpenAI image_gen",
+  "approvedForms": 11,
+  "excludedForms": [
+    "Gelamour"
+  ],
+  "unchangedForms": [
+    1,
+    2
+  ],
+  "lineages": [
+    {
+      "id": "zephyrfang",
+      "name": "Zephyrwarg",
+      "forms": [
+        3
+      ],
+      "action": "revised",
+      "adjustment": "Use TOP ROW RIGHT proposal only. Preserve narrow wolf skull with pale green eye, ivory/taupe fan of wind-swept dry reeds, green sap streaks and darker central root torso. EXACTLY FOUR root legs, two front/two rear, each root foot with three separated short root tips. Reeds sweep backward/up and must never become extra ground-contact legs. Rear view shows source of reeds at back of skull and spine, four correctly attached root legs, no face on back of skull.",
+      "atlas": "./assets/roster/zephyrfang-v8.webp",
+      "previousAtlas": "./assets/roster/zephyrfang-v7.webp",
+      "atlasSha256": "d202bc29cba8e9f00c1d9c355db3bd9866118b79dbe19b7bdd44120d478a6af0",
+      "rearAtlas": "./assets/battle-back-v8/zephyrfang.webp",
+      "previousRearAtlas": "./assets/battle-back/zephyrfang.webp",
+      "rearSha256": "0e93a18392849ac7d334e1ca1d623b6f9567ba1c6910a995cd72bebdb88a12a7",
+      "sourceFile": "exec-a75df842-e23b-44a3-8a84-a4cd34adc387.png",
+      "sourceSha256": "26e9855248a6900a40b3a2cbfb65b381f44fcf9a5c6f6c2e00bd73eb96d46219",
+      "referenceLibraryFileId": "libfile_fde3_f-1b05b214ff3c8191a0e17549db80ffc7_ba05e2b7c9bc81919a0570fec2d1c778",
+      "referenceVersion": 0,
+      "referenceSha256": "43ae86e84ee6adba83e129a3a09411340da9d1a7b6d4773fea8786ccd2983100",
+      "sourceBoxes": [
+        [
+          49,
+          112,
+          895,
+          713
+        ],
+        [
+          956,
+          106,
+          1709,
+          729
+        ]
+      ],
+      "views": [
+        {
+          "view": "front",
+          "width": 232,
+          "height": 165
+        },
+        {
+          "view": "rear",
+          "width": 232,
+          "height": 192
+        }
+      ],
+      "unchangedFormsVerified": [
+        1,
+        2
+      ],
+      "unchangedPixels": [
+        {
+          "form": 1,
+          "frontPixelsSha256": "38c14d448026831b9ad61db9028acee92fcfebee5f5815589dc55f7f2a7dfc02",
+          "rearPixelsSha256": "e94363a4327ba696f3b00ca3cabc0011751fb9efe6095f4d40cf5d6eae4ca2aa"
+        },
+        {
+          "form": 2,
+          "frontPixelsSha256": "412c4fce52f33dbcc2f9743908280f6622e9085c30059a8f9d3fb29f20e84122",
+          "rearPixelsSha256": "7b2df2a88b4b52a8cbaee8f7032f786848944ebbd3009522b1a393c228f12eb4"
+        }
+      ],
+      "prompt": "Produce FINAL RUNTIME GAME SPRITE ART from the attached approved Spirimon comparison board. Exactly TWO images of the SAME Form 3 creature, side by side on a truly TRANSPARENT canvas with alpha (not a checkerboard drawing). Use a wide LANDSCAPE canvas, two equal cells with a clean transparent vertical gap through the exact middle. LEFT CELL: faithfully isolate the APPROVED RIGHT-COLUMN PROPOSED creature, full-body three-quarter FRONT view, head facing LEFT as on the board, same proportions, pose, palette and design. RIGHT CELL: a matching full-body three-quarter REAR view of that very same creature, viewed from behind, head directed toward the UPPER RIGHT, appropriate for an allied creature at the lower-left of an RPG battle facing a foe at upper-right. This is a real authored rear view, not a horizontally flipped front: show back of skull/torso, backs of wings or limbs and tail roots; only a small side glimpse of face when anatomically appropriate. Keep both views comparable size, all appendages fully inside their own cell with 5% clear padding on every side. Preserve the intricate fine hand-painted fantasy sprite style and the source approved character exactly, with crisp readable silhouettes and detailed shaded volumes. NO comparison headings, names, letters, border, parchment, scenery, ground plane, cast shadow or detached UI. Do not copy the left/current design from the source. Do not draw other creatures or evolution stages. All hands, feet and digits must be deliberately attached, anatomically coherent and consistent between views. Natural occlusion is allowed, but no extra/missing limbs, duplicated paws, floating claws or fused fingers.\nSUBJECT: Zephyrwarg.\nUse TOP ROW RIGHT proposal only. Preserve narrow wolf skull with pale green eye, ivory/taupe fan of wind-swept dry reeds, green sap streaks and darker central root torso. EXACTLY FOUR root legs, two front/two rear, each root foot with three separated short root tips. Reeds sweep backward/up and must never become extra ground-contact legs. Rear view shows source of reeds at back of skull and spine, four correctly attached root legs, no face on back of skull."
+    },
+    {
+      "id": "silkclasp",
+      "name": "Lepidact",
+      "forms": [
+        3
+      ],
+      "action": "revised",
+      "adjustment": "Use MIDDLE ROW RIGHT proposal only. Russet and cream nonhuman moth, black compound eye, plumed antennae, patterned wing-cape spread, FOUR grasping ARMS weaving a broad diamond silk net, TWO walking legs. Four hands at corners of web, THREE curved fingers plus ONE thumb on each hand; three forward claw toes on each foot. Web strands connect to fingertips and do not replace fingers. Rear view shows ornate backs of moth wings, four arms extending around them to web ahead; keep all four arms traceably attached and no extra arms or legs.",
+      "atlas": "./assets/roster/silkclasp-v8.webp",
+      "previousAtlas": "./assets/roster/silkclasp-v6.webp",
+      "atlasSha256": "3ed9436e07e161fc142ae53fa57f95e8fea18c61074216aefb0009f2f4d256cc",
+      "rearAtlas": "./assets/battle-back-v8/silkclasp.webp",
+      "previousRearAtlas": "./assets/battle-back/silkclasp.webp",
+      "rearSha256": "fed74f5e6e0a55e2ac371b245697af673b7e7d8100a99cd3d730316eb4abe206",
+      "sourceFile": "exec-6c2076e6-249e-4ee7-ab93-48adc0aaec75.png",
+      "sourceSha256": "f5b9ac3da627436def7713bf073adc460d98b41617a61fe6a1a64511cf8194b2",
+      "referenceLibraryFileId": "libfile_fde3_f-1b05b214ff3c8191a0e17549db80ffc7_ba05e2b7c9bc81919a0570fec2d1c778",
+      "referenceVersion": 0,
+      "referenceSha256": "43ae86e84ee6adba83e129a3a09411340da9d1a7b6d4773fea8786ccd2983100",
+      "sourceBoxes": [
+        [
+          12,
+          30,
+          895,
+          804
+        ],
+        [
+          938,
+          29,
+          1809,
+          797
+        ]
+      ],
+      "views": [
+        {
+          "view": "front",
+          "width": 232,
+          "height": 203
+        },
+        {
+          "view": "rear",
+          "width": 232,
+          "height": 205
+        }
+      ],
+      "unchangedFormsVerified": [
+        1,
+        2
+      ],
+      "unchangedPixels": [
+        {
+          "form": 1,
+          "frontPixelsSha256": "989f81d6ae6e5116bade03d77786946376cc038065871d74840b3daf827cd853",
+          "rearPixelsSha256": "724f32453858c6593ce0a1f2925c936ff2d7d377b88f164de1da08ec6f588a8b"
+        },
+        {
+          "form": 2,
+          "frontPixelsSha256": "be6d4dd609a09f26f234352ee4386313cceb25f9934637c1dcf7cccca2833c7e",
+          "rearPixelsSha256": "f4802cd26ee0d2bfd9d9ab491f469db60da081226b690ce2ae848a62cb05ded0"
+        }
+      ],
+      "prompt": "Produce FINAL RUNTIME GAME SPRITE ART from the attached approved Spirimon comparison board. Exactly TWO images of the SAME Form 3 creature, side by side on a truly TRANSPARENT canvas with alpha (not a checkerboard drawing). Use a wide LANDSCAPE canvas, two equal cells with a clean transparent vertical gap through the exact middle. LEFT CELL: faithfully isolate the APPROVED RIGHT-COLUMN PROPOSED creature, full-body three-quarter FRONT view, head facing LEFT as on the board, same proportions, pose, palette and design. RIGHT CELL: a matching full-body three-quarter REAR view of that very same creature, viewed from behind, head directed toward the UPPER RIGHT, appropriate for an allied creature at the lower-left of an RPG battle facing a foe at upper-right. This is a real authored rear view, not a horizontally flipped front: show back of skull/torso, backs of wings or limbs and tail roots; only a small side glimpse of face when anatomically appropriate. Keep both views comparable size, all appendages fully inside their own cell with 5% clear padding on every side. Preserve the intricate fine hand-painted fantasy sprite style and the source approved character exactly, with crisp readable silhouettes and detailed shaded volumes. NO comparison headings, names, letters, border, parchment, scenery, ground plane, cast shadow or detached UI. Do not copy the left/current design from the source. Do not draw other creatures or evolution stages. All hands, feet and digits must be deliberately attached, anatomically coherent and consistent between views. Natural occlusion is allowed, but no extra/missing limbs, duplicated paws, floating claws or fused fingers.\nSUBJECT: Lepidact.\nUse MIDDLE ROW RIGHT proposal only. Russet and cream nonhuman moth, black compound eye, plumed antennae, patterned wing-cape spread, FOUR grasping ARMS weaving a broad diamond silk net, TWO walking legs. Four hands at corners of web, THREE curved fingers plus ONE thumb on each hand; three forward claw toes on each foot. Web strands connect to fingertips and do not replace fingers. Rear view shows ornate backs of moth wings, four arms extending around them to web ahead; keep all four arms traceably attached and no extra arms or legs."
+    },
+    {
+      "id": "kestrelveil",
+      "name": "Kestregel",
+      "forms": [
+        3
+      ],
+      "action": "revised",
+      "adjustment": "Use the sole RIGHT proposal. Tawny kestrel head and curved beak, four-legged griffin-like ooze with TWO amber gel feather-fan wings, translucent muscular body with warm internal striations, cohesive gel tail curl. EXACTLY FOUR flowing leg pseudopods rather than rigid clawed feet, clean three-lobed gel foot ends; wings clearly attach as pair behind shoulders. Rear view shows backs of gel wings, four legs and same fluid tail. Preserve source exact majestic gel design, not the feathered CURRENT creature.",
+      "atlas": "./assets/roster/kestrelveil-v8.webp",
+      "previousAtlas": "./assets/roster/kestrelveil-v6.webp",
+      "atlasSha256": "36de4e851b9c060830949ef2552488a895c134ab2992e763be8100a29db27d28",
+      "rearAtlas": "./assets/battle-back-v8/kestrelveil.webp",
+      "previousRearAtlas": "./assets/battle-back/kestrelveil.webp",
+      "rearSha256": "929c04d06223653745344302c1bd7a4eeccc4896eed97e96f239b8baacad2e85",
+      "sourceFile": "exec-bdc62cb5-2874-45f7-ac6e-9c6c10390eed.png",
+      "sourceSha256": "99943614eb8672c79867cd1906d3178f8db6a39c274b36c1a3f961534cd412e7",
+      "referenceLibraryFileId": "libfile_fde3_f-6e2f847f08f08191bbbdfb235ae4cd42_ba05e2b7c9bc81919a0570fec2d1c778",
+      "referenceVersion": 0,
+      "referenceSha256": "c880e28c2843088b0bb8a5dbc8ae327c2e20ca210d1e07f448169a8239c649f5",
+      "sourceBoxes": [
+        [
+          24,
+          74,
+          840,
+          793
+        ],
+        [
+          925,
+          81,
+          1747,
+          786
+        ]
+      ],
+      "views": [
+        {
+          "view": "front",
+          "width": 232,
+          "height": 204
+        },
+        {
+          "view": "rear",
+          "width": 232,
+          "height": 199
+        }
+      ],
+      "unchangedFormsVerified": [
+        1,
+        2
+      ],
+      "unchangedPixels": [
+        {
+          "form": 1,
+          "frontPixelsSha256": "e194c383b07ae59255bb7504e2c94145f41ca8325dde43891e9c187c6c6a37ac",
+          "rearPixelsSha256": "0dff5d7aea8a247459db950f8992e76a439e554aeb2ffd183629423cda01cc46"
+        },
+        {
+          "form": 2,
+          "frontPixelsSha256": "2d903d87581512c3db7478fc4eef0f01b461e5ad07116cdb0d38aca1d063e975",
+          "rearPixelsSha256": "4a5846edd772d3ab67d2d1d64b082e3ff2fb6b7178b98ad1ab838c47983a27e3"
+        }
+      ],
+      "prompt": "Produce FINAL RUNTIME GAME SPRITE ART from the attached approved Spirimon comparison board. Exactly TWO images of the SAME Form 3 creature, side by side on a truly TRANSPARENT canvas with alpha (not a checkerboard drawing). Use a wide LANDSCAPE canvas, two equal cells with a clean transparent vertical gap through the exact middle. LEFT CELL: faithfully isolate the APPROVED RIGHT-COLUMN PROPOSED creature, full-body three-quarter FRONT view, head facing LEFT as on the board, same proportions, pose, palette and design. RIGHT CELL: a matching full-body three-quarter REAR view of that very same creature, viewed from behind, head directed toward the UPPER RIGHT, appropriate for an allied creature at the lower-left of an RPG battle facing a foe at upper-right. This is a real authored rear view, not a horizontally flipped front: show back of skull/torso, backs of wings or limbs and tail roots; only a small side glimpse of face when anatomically appropriate. Keep both views comparable size, all appendages fully inside their own cell with 5% clear padding on every side. Preserve the intricate fine hand-painted fantasy sprite style and the source approved character exactly, with crisp readable silhouettes and detailed shaded volumes. NO comparison headings, names, letters, border, parchment, scenery, ground plane, cast shadow or detached UI. Do not copy the left/current design from the source. Do not draw other creatures or evolution stages. All hands, feet and digits must be deliberately attached, anatomically coherent and consistent between views. Natural occlusion is allowed, but no extra/missing limbs, duplicated paws, floating claws or fused fingers.\nSUBJECT: Kestregel.\nUse the sole RIGHT proposal. Tawny kestrel head and curved beak, four-legged griffin-like ooze with TWO amber gel feather-fan wings, translucent muscular body with warm internal striations, cohesive gel tail curl. EXACTLY FOUR flowing leg pseudopods rather than rigid clawed feet, clean three-lobed gel foot ends; wings clearly attach as pair behind shoulders. Rear view shows backs of gel wings, four legs and same fluid tail. Preserve source exact majestic gel design, not the feathered CURRENT creature."
+    },
+    {
+      "id": "astraveil",
+      "name": "Astralume",
+      "forms": [
+        3
+      ],
+      "action": "revised",
+      "adjustment": "Use sole RIGHT proposal. Elegant pearl-bone spectral horse, exposed rib cage with deep cool blue shadows, blue soul-light mane and tail, delicate gold halo and sweeping bony spurs as source. EXACTLY FOUR equine legs each with one single hoof, horse knees/hocks not human knees, no hands or toes. Rear view shows equine pelvis, spine and backs of ribs, flowing mane/tail and four hooves, not a frontal face/rib opening pasted on back. Preserve refined skull and source spiritual grace.",
+      "atlas": "./assets/roster/astraveil-v8.webp",
+      "previousAtlas": "./assets/roster/astraveil-v4.webp",
+      "atlasSha256": "fec466521db2d44ee243e5146802475415a4254b41011fb9174ad3d24f2f8a0e",
+      "rearAtlas": "./assets/battle-back-v8/astraveil.webp",
+      "previousRearAtlas": "./assets/battle-back/astraveil.webp",
+      "rearSha256": "a4e7bd2e40543313c8f81bf67fb04bae90028bb363cdf3f5f70b1ed53ff445a6",
+      "sourceFile": "exec-9a8b5d2a-0126-47ec-b2b6-285ef6af6d68.png",
+      "sourceSha256": "b9293f4e8cc4ec2e87cd4d6a358f7a7fcfa36b0f98f8514c071dd53d628372ca",
+      "referenceLibraryFileId": "libfile_fde3_f-be172301b2e08191a0a663e5530fe9fd_ba05e2b7c9bc81919a0570fec2d1c778",
+      "referenceVersion": 0,
+      "referenceSha256": "6fb531791656a42eeb3fa687cf135b993d98f1b3ebaa8f24a3e19bee0e3a9fee",
+      "sourceBoxes": [
+        [
+          66,
+          29,
+          857,
+          825
+        ],
+        [
+          913,
+          29,
+          1701,
+          837
+        ]
+      ],
+      "views": [
+        {
+          "view": "front",
+          "width": 231,
+          "height": 232
+        },
+        {
+          "view": "rear",
+          "width": 226,
+          "height": 232
+        }
+      ],
+      "unchangedFormsVerified": [
+        1,
+        2
+      ],
+      "unchangedPixels": [
+        {
+          "form": 1,
+          "frontPixelsSha256": "1e595607d34009eb3e0812620b3504940f92199cdd39fa128f863d4e37c314af",
+          "rearPixelsSha256": "3a953396115b30c834625d034a74667f28ba85b42f13369f97a09408f63e6b1e"
+        },
+        {
+          "form": 2,
+          "frontPixelsSha256": "7141a048b215d3752566b330ab625f2b6595434003804978161936200f325600",
+          "rearPixelsSha256": "532b0071eb72146d70ce2a73d13c176a2fbf3e6eea9e95fd038305606391c4d9"
+        }
+      ],
+      "prompt": "Produce FINAL RUNTIME GAME SPRITE ART from the attached approved Spirimon comparison board. Exactly TWO images of the SAME Form 3 creature, side by side on a truly TRANSPARENT canvas with alpha (not a checkerboard drawing). Use a wide LANDSCAPE canvas, two equal cells with a clean transparent vertical gap through the exact middle. LEFT CELL: faithfully isolate the APPROVED RIGHT-COLUMN PROPOSED creature, full-body three-quarter FRONT view, head facing LEFT as on the board, same proportions, pose, palette and design. RIGHT CELL: a matching full-body three-quarter REAR view of that very same creature, viewed from behind, head directed toward the UPPER RIGHT, appropriate for an allied creature at the lower-left of an RPG battle facing a foe at upper-right. This is a real authored rear view, not a horizontally flipped front: show back of skull/torso, backs of wings or limbs and tail roots; only a small side glimpse of face when anatomically appropriate. Keep both views comparable size, all appendages fully inside their own cell with 5% clear padding on every side. Preserve the intricate fine hand-painted fantasy sprite style and the source approved character exactly, with crisp readable silhouettes and detailed shaded volumes. NO comparison headings, names, letters, border, parchment, scenery, ground plane, cast shadow or detached UI. Do not copy the left/current design from the source. Do not draw other creatures or evolution stages. All hands, feet and digits must be deliberately attached, anatomically coherent and consistent between views. Natural occlusion is allowed, but no extra/missing limbs, duplicated paws, floating claws or fused fingers.\nSUBJECT: Astralume.\nUse sole RIGHT proposal. Elegant pearl-bone spectral horse, exposed rib cage with deep cool blue shadows, blue soul-light mane and tail, delicate gold halo and sweeping bony spurs as source. EXACTLY FOUR equine legs each with one single hoof, horse knees/hocks not human knees, no hands or toes. Rear view shows equine pelvis, spine and backs of ribs, flowing mane/tail and four hooves, not a frontal face/rib opening pasted on back. Preserve refined skull and source spiritual grace."
+    },
+    {
+      "id": "runemoth",
+      "name": "Runemorph",
+      "forms": [
+        3
+      ],
+      "action": "revised",
+      "adjustment": "Use sole RIGHT proposal. Violet translucent amorphous spirit, central single horizontal almond eye, FOUR balanced large fluid moth lobes with luminous abstract rune veins, silver-tipped droplets and few smaller liquid tendrils. NO arms, hands, legs or feet; lobes remain fluid not rigid insect wings. Rear view: eye is not visible on back, show rounded dark-violet reverse of eye-core, same four fluid lobes and silver drops with softly transmitted runes. Preserve dynamic asymmetric four-lobe arrangement from proposal.",
+      "atlas": "./assets/roster/runemoth-v8.webp",
+      "previousAtlas": "./assets/roster/runemoth-v7.webp",
+      "atlasSha256": "e0a1be475ebd1648a1145c0631c4add2af221f32863a15cc20b136560c5258a6",
+      "rearAtlas": "./assets/battle-back-v8/runemoth.webp",
+      "previousRearAtlas": "./assets/battle-back/runemoth.webp",
+      "rearSha256": "5048f15e6d6b89106881b311ff39cbda99584316be6baa9da198ca7bb32fb4d8",
+      "sourceFile": "exec-3e0001ec-8119-4138-a552-aba6a1b21098.png",
+      "sourceSha256": "e49449b89db3253068d756c51ab8ac0f1dcccf962171ad5c194818377c3f2a46",
+      "referenceLibraryFileId": "libfile_fde3_f-0e8a808934f481918a5ba0f2405e5e83_ba05e2b7c9bc81919a0570fec2d1c778",
+      "referenceVersion": 0,
+      "referenceSha256": "259635785117c03425e5803de0eb944d59abdcdc53db60337d8d56d4c1fd71a8",
+      "sourceBoxes": [
+        [
+          52,
+          73,
+          829,
+          830
+        ],
+        [
+          943,
+          72,
+          1717,
+          825
+        ]
+      ],
+      "views": [
+        {
+          "view": "front",
+          "width": 232,
+          "height": 226
+        },
+        {
+          "view": "rear",
+          "width": 232,
+          "height": 226
+        }
+      ],
+      "unchangedFormsVerified": [
+        1,
+        2
+      ],
+      "unchangedPixels": [
+        {
+          "form": 1,
+          "frontPixelsSha256": "66bf6ad085317352ca7314070975728996ad0a4f845796b751cfc65b65e63194",
+          "rearPixelsSha256": "a693baa7cc0b6409b86496d34b60410ece5c460688fb10ed11e80c6d44a7a7be"
+        },
+        {
+          "form": 2,
+          "frontPixelsSha256": "2fed55eab5a02e3e2dd8b1a79326d24b592d8670064c5320e9feb64d3897b50a",
+          "rearPixelsSha256": "1763d497732d4b3f36a8e966e1e0ba6fc5b12c3bc4899b98807c81880bb71000"
+        }
+      ],
+      "prompt": "Produce FINAL RUNTIME GAME SPRITE ART from the attached approved Spirimon comparison board. Exactly TWO images of the SAME Form 3 creature, side by side on a truly TRANSPARENT canvas with alpha (not a checkerboard drawing). Use a wide LANDSCAPE canvas, two equal cells with a clean transparent vertical gap through the exact middle. LEFT CELL: faithfully isolate the APPROVED RIGHT-COLUMN PROPOSED creature, full-body three-quarter FRONT view, head facing LEFT as on the board, same proportions, pose, palette and design. RIGHT CELL: a matching full-body three-quarter REAR view of that very same creature, viewed from behind, head directed toward the UPPER RIGHT, appropriate for an allied creature at the lower-left of an RPG battle facing a foe at upper-right. This is a real authored rear view, not a horizontally flipped front: show back of skull/torso, backs of wings or limbs and tail roots; only a small side glimpse of face when anatomically appropriate. Keep both views comparable size, all appendages fully inside their own cell with 5% clear padding on every side. Preserve the intricate fine hand-painted fantasy sprite style and the source approved character exactly, with crisp readable silhouettes and detailed shaded volumes. NO comparison headings, names, letters, border, parchment, scenery, ground plane, cast shadow or detached UI. Do not copy the left/current design from the source. Do not draw other creatures or evolution stages. All hands, feet and digits must be deliberately attached, anatomically coherent and consistent between views. Natural occlusion is allowed, but no extra/missing limbs, duplicated paws, floating claws or fused fingers.\nSUBJECT: Runemorph.\nUse sole RIGHT proposal. Violet translucent amorphous spirit, central single horizontal almond eye, FOUR balanced large fluid moth lobes with luminous abstract rune veins, silver-tipped droplets and few smaller liquid tendrils. NO arms, hands, legs or feet; lobes remain fluid not rigid insect wings. Rear view: eye is not visible on back, show rounded dark-violet reverse of eye-core, same four fluid lobes and silver drops with softly transmitted runes. Preserve dynamic asymmetric four-lobe arrangement from proposal."
+    },
+    {
+      "id": "reinroot",
+      "name": "Strangallop",
+      "forms": [
+        3
+      ],
+      "action": "revised",
+      "adjustment": "Use sole RIGHT proposal. Moss-green kelpie horse, readable horse head with small amber eye, sculpted separated aquatic vine mane and reed fins, four legs separated by negative space, dark jade body and hooked trailing tendrils. EXACTLY FOUR anatomically correct horse legs, each with ONE solid hoof, not toes or claws; correct knees, hocks and fetlocks. Vines must not masquerade as extra legs. Rear view shows horse croup and back, four correct legs and tail/mane vines flowing behind.",
+      "atlas": "./assets/roster/reinroot-v8.webp",
+      "previousAtlas": "./assets/roster/reinroot-v4.webp",
+      "atlasSha256": "b0779127535a2b7c4049a4db4566af51e424784dff9a765639505d79cbd6fdb7",
+      "rearAtlas": "./assets/battle-back-v8/reinroot.webp",
+      "previousRearAtlas": "./assets/battle-back/reinroot.webp",
+      "rearSha256": "75693b14db0544917985f72b3e07954e7315a866b54aeab81b81fc90962f34e7",
+      "sourceFile": "exec-5b1e27a0-cb94-408f-9156-3d7a4f19da2e.png",
+      "sourceSha256": "df4f792b4825857a4a710f44c2fb3d51a6a3343227c2b7d024afa19ca7058575",
+      "referenceLibraryFileId": "libfile_fde3_f-c72ad59e8c848191b9cf3d29bb84dc54_ba05e2b7c9bc81919a0570fec2d1c778",
+      "referenceVersion": 0,
+      "referenceSha256": "ea37c99d7a5d32d98fa7d67e377f3ab4d96706c2c5338773730342c3f992dc8b",
+      "sourceBoxes": [
+        [
+          40,
+          54,
+          878,
+          812
+        ],
+        [
+          946,
+          49,
+          1734,
+          822
+        ]
+      ],
+      "views": [
+        {
+          "view": "front",
+          "width": 232,
+          "height": 210
+        },
+        {
+          "view": "rear",
+          "width": 232,
+          "height": 228
+        }
+      ],
+      "unchangedFormsVerified": [
+        1,
+        2
+      ],
+      "unchangedPixels": [
+        {
+          "form": 1,
+          "frontPixelsSha256": "da639bffc89f0ee4694a39f70269f036a60d52c8265710f36f01f026f8ef8ff9",
+          "rearPixelsSha256": "93a065a51e5441ecbb07868016b7b75fc81a51466741943399e0b12cf0766e15"
+        },
+        {
+          "form": 2,
+          "frontPixelsSha256": "f4f875ee11119e17871ca0f1010026a0a578568ec1c42a8f42c71b207d6a8f46",
+          "rearPixelsSha256": "75ec882b96efb26b0a67def69299fdd8e899742aaf613c807798fe3b2ebeff83"
+        }
+      ],
+      "prompt": "Produce FINAL RUNTIME GAME SPRITE ART from the attached approved Spirimon comparison board. Exactly TWO images of the SAME Form 3 creature, side by side on a truly TRANSPARENT canvas with alpha (not a checkerboard drawing). Use a wide LANDSCAPE canvas, two equal cells with a clean transparent vertical gap through the exact middle. LEFT CELL: faithfully isolate the APPROVED RIGHT-COLUMN PROPOSED creature, full-body three-quarter FRONT view, head facing LEFT as on the board, same proportions, pose, palette and design. RIGHT CELL: a matching full-body three-quarter REAR view of that very same creature, viewed from behind, head directed toward the UPPER RIGHT, appropriate for an allied creature at the lower-left of an RPG battle facing a foe at upper-right. This is a real authored rear view, not a horizontally flipped front: show back of skull/torso, backs of wings or limbs and tail roots; only a small side glimpse of face when anatomically appropriate. Keep both views comparable size, all appendages fully inside their own cell with 5% clear padding on every side. Preserve the intricate fine hand-painted fantasy sprite style and the source approved character exactly, with crisp readable silhouettes and detailed shaded volumes. NO comparison headings, names, letters, border, parchment, scenery, ground plane, cast shadow or detached UI. Do not copy the left/current design from the source. Do not draw other creatures or evolution stages. All hands, feet and digits must be deliberately attached, anatomically coherent and consistent between views. Natural occlusion is allowed, but no extra/missing limbs, duplicated paws, floating claws or fused fingers.\nSUBJECT: Strangallop.\nUse sole RIGHT proposal. Moss-green kelpie horse, readable horse head with small amber eye, sculpted separated aquatic vine mane and reed fins, four legs separated by negative space, dark jade body and hooked trailing tendrils. EXACTLY FOUR anatomically correct horse legs, each with ONE solid hoof, not toes or claws; correct knees, hocks and fetlocks. Vines must not masquerade as extra legs. Rear view shows horse croup and back, four correct legs and tail/mane vines flowing behind."
+    },
+    {
+      "id": "hollowbloom",
+      "name": "Hollowgraven",
+      "forms": [
+        3
+      ],
+      "action": "revised",
+      "adjustment": "Use TOP ROW RIGHT proposal. Broad organic undead stone/bone giant, pale skull, dusty mauve funeral fungi on broad shoulders, open rib hollow with ONE mauve flower, ragged burial wraps. EXACTLY TWO ARMS and TWO LEGS. Source asymmetric leaning stance, one hand reaching and one supporting. Each hand FOUR fingers plus ONE thumb (five digits); each foot FOUR rounded stony toes. Clear wrists/elbows and no thumb growing from wrist. Rear view shows rounded stone/bone back, back of fungi shelves and wraps, no frontal skull/flower cavity on back. Do not copy angular Sepulgron below.",
+      "atlas": "./assets/roster/hollowbloom-v8.webp",
+      "previousAtlas": "./assets/roster/hollowbloom-v5.webp",
+      "atlasSha256": "a436e73e70f8ab4f15e1bab5bcefec9ba409850e7b3044684f8fc3c0ddc08c9c",
+      "rearAtlas": "./assets/battle-back-v8/hollowbloom.webp",
+      "previousRearAtlas": "./assets/battle-back/hollowbloom.webp",
+      "rearSha256": "203dafbecbcbe6660e19d967aa2dbc9a72d5aeecd3efaa8ee905bba995e177c2",
+      "sourceFile": "exec-7cf41d53-3eb1-438f-927e-ecf960eb5968.png",
+      "sourceSha256": "a72b222a937416d36fc54237b41d747adb413896501a4a508a74ac3fabe1eac9",
+      "referenceLibraryFileId": "libfile_fde3_f-16ac64e5b93881919395db2a535c4556_ba05e2b7c9bc81919a0570fec2d1c778",
+      "referenceVersion": 0,
+      "referenceSha256": "cd23e67d22d8ac6b2815ccbe9ca1fed5a20509a7c5e9a196acfad5cbf51ffa31",
+      "sourceBoxes": [
+        [
+          27,
+          39,
+          876,
+          859
+        ],
+        [
+          920,
+          27,
+          1753,
+          854
+        ]
+      ],
+      "views": [
+        {
+          "view": "front",
+          "width": 232,
+          "height": 224
+        },
+        {
+          "view": "rear",
+          "width": 232,
+          "height": 230
+        }
+      ],
+      "unchangedFormsVerified": [
+        1,
+        2
+      ],
+      "unchangedPixels": [
+        {
+          "form": 1,
+          "frontPixelsSha256": "6a6e57c1699012867d575b2e861ed017de57409a6e593ec55ff6dff65849080f",
+          "rearPixelsSha256": "0ec60b1cecba22ab822bbd2d079eb6478359a05c93be6d866556ffbab70a1c7e"
+        },
+        {
+          "form": 2,
+          "frontPixelsSha256": "f03250c674cbad1beab3ba00d1513846d80cf93ffd8253cd7f3d6e7c36fd90b2",
+          "rearPixelsSha256": "b36425919bcf16657b72b3c71341b405e5cb51551f2e3ba34e8690bdb1cb02b5"
+        }
+      ],
+      "prompt": "Produce FINAL RUNTIME GAME SPRITE ART from the attached approved Spirimon comparison board. Exactly TWO images of the SAME Form 3 creature, side by side on a truly TRANSPARENT canvas with alpha (not a checkerboard drawing). Use a wide LANDSCAPE canvas, two equal cells with a clean transparent vertical gap through the exact middle. LEFT CELL: faithfully isolate the APPROVED RIGHT-COLUMN PROPOSED creature, full-body three-quarter FRONT view, head facing LEFT as on the board, same proportions, pose, palette and design. RIGHT CELL: a matching full-body three-quarter REAR view of that very same creature, viewed from behind, head directed toward the UPPER RIGHT, appropriate for an allied creature at the lower-left of an RPG battle facing a foe at upper-right. This is a real authored rear view, not a horizontally flipped front: show back of skull/torso, backs of wings or limbs and tail roots; only a small side glimpse of face when anatomically appropriate. Keep both views comparable size, all appendages fully inside their own cell with 5% clear padding on every side. Preserve the intricate fine hand-painted fantasy sprite style and the source approved character exactly, with crisp readable silhouettes and detailed shaded volumes. NO comparison headings, names, letters, border, parchment, scenery, ground plane, cast shadow or detached UI. Do not copy the left/current design from the source. Do not draw other creatures or evolution stages. All hands, feet and digits must be deliberately attached, anatomically coherent and consistent between views. Natural occlusion is allowed, but no extra/missing limbs, duplicated paws, floating claws or fused fingers.\nSUBJECT: Hollowgraven.\nUse TOP ROW RIGHT proposal. Broad organic undead stone/bone giant, pale skull, dusty mauve funeral fungi on broad shoulders, open rib hollow with ONE mauve flower, ragged burial wraps. EXACTLY TWO ARMS and TWO LEGS. Source asymmetric leaning stance, one hand reaching and one supporting. Each hand FOUR fingers plus ONE thumb (five digits); each foot FOUR rounded stony toes. Clear wrists/elbows and no thumb growing from wrist. Rear view shows rounded stone/bone back, back of fungi shelves and wraps, no frontal skull/flower cavity on back. Do not copy angular Sepulgron below."
+    },
+    {
+      "id": "barrowgron",
+      "name": "Sepulgron",
+      "forms": [
+        3
+      ],
+      "action": "revised",
+      "adjustment": "Use BOTTOM ROW RIGHT proposal. Tall angular slate undead giant, Japanese stone-memorial mantle (simple curved stone cap and wheel emblem), long stone mask with dark eye slits, cyan spectral exposed ribs, two long wrapped arms ending enormous ground-reaching knuckles, clear two legs. EXACTLY TWO arms with five-digit hands (four fingers and one thumb) and TWO legs with four rounded toes on each foot. Rear view shows stone memorial slab back, torn burial fabric and cyan leaks at seams, no frontal mask/rib cage on back. No fungi or western cathedral spires.",
+      "atlas": "./assets/roster/barrowgron-v8.webp",
+      "previousAtlas": "./assets/roster/barrowgron-v4.webp",
+      "atlasSha256": "5cc5b2007dbc132b9218ab34ffbde416f2582a9424e56b992cf7dfe167f6dec8",
+      "rearAtlas": "./assets/battle-back-v8/barrowgron.webp",
+      "previousRearAtlas": "./assets/battle-back/barrowgron.webp",
+      "rearSha256": "1ae029cb23744aa3cfc6bc226c89e0f9e4fd49eca283caec9d16fcea8ec8274d",
+      "sourceFile": "exec-9364c73b-ce41-4a9f-81b1-ffc1d6f78d02.png",
+      "sourceSha256": "757b58f3c2c325ab4aa978aa702a9f4ea4cd64b5e20fcee4e59dc7486544375b",
+      "referenceLibraryFileId": "libfile_fde3_f-16ac64e5b93881919395db2a535c4556_ba05e2b7c9bc81919a0570fec2d1c778",
+      "referenceVersion": 0,
+      "referenceSha256": "cd23e67d22d8ac6b2815ccbe9ca1fed5a20509a7c5e9a196acfad5cbf51ffa31",
+      "sourceBoxes": [
+        [
+          27,
+          20,
+          866,
+          863
+        ],
+        [
+          911,
+          14,
+          1750,
+          859
+        ]
+      ],
+      "views": [
+        {
+          "view": "front",
+          "width": 231,
+          "height": 232
+        },
+        {
+          "view": "rear",
+          "width": 230,
+          "height": 232
+        }
+      ],
+      "unchangedFormsVerified": [
+        1,
+        2
+      ],
+      "unchangedPixels": [
+        {
+          "form": 1,
+          "frontPixelsSha256": "3da69319ed1261234845c99a0355596f9664e081c4a39aba00f83cd76b866199",
+          "rearPixelsSha256": "79e83ee1844cd7f8480388e6b0cfb77e3b61bd9958d17cfef7817305b5e71f77"
+        },
+        {
+          "form": 2,
+          "frontPixelsSha256": "1ffd8f951d6f88dc9faed3c0c7ac76a1e5d6091d1b15dc3d901ecec862ee355e",
+          "rearPixelsSha256": "4fcbd07ea66611ff69c32ecab4c8ad0ac7a63087329a76488cf3de70bd593ddd"
+        }
+      ],
+      "prompt": "Produce FINAL RUNTIME GAME SPRITE ART from the attached approved Spirimon comparison board. Exactly TWO images of the SAME Form 3 creature, side by side on a truly TRANSPARENT canvas with alpha (not a checkerboard drawing). Use a wide LANDSCAPE canvas, two equal cells with a clean transparent vertical gap through the exact middle. LEFT CELL: faithfully isolate the APPROVED RIGHT-COLUMN PROPOSED creature, full-body three-quarter FRONT view, head facing LEFT as on the board, same proportions, pose, palette and design. RIGHT CELL: a matching full-body three-quarter REAR view of that very same creature, viewed from behind, head directed toward the UPPER RIGHT, appropriate for an allied creature at the lower-left of an RPG battle facing a foe at upper-right. This is a real authored rear view, not a horizontally flipped front: show back of skull/torso, backs of wings or limbs and tail roots; only a small side glimpse of face when anatomically appropriate. Keep both views comparable size, all appendages fully inside their own cell with 5% clear padding on every side. Preserve the intricate fine hand-painted fantasy sprite style and the source approved character exactly, with crisp readable silhouettes and detailed shaded volumes. NO comparison headings, names, letters, border, parchment, scenery, ground plane, cast shadow or detached UI. Do not copy the left/current design from the source. Do not draw other creatures or evolution stages. All hands, feet and digits must be deliberately attached, anatomically coherent and consistent between views. Natural occlusion is allowed, but no extra/missing limbs, duplicated paws, floating claws or fused fingers.\nSUBJECT: Sepulgron.\nUse BOTTOM ROW RIGHT proposal. Tall angular slate undead giant, Japanese stone-memorial mantle (simple curved stone cap and wheel emblem), long stone mask with dark eye slits, cyan spectral exposed ribs, two long wrapped arms ending enormous ground-reaching knuckles, clear two legs. EXACTLY TWO arms with five-digit hands (four fingers and one thumb) and TWO legs with four rounded toes on each foot. Rear view shows stone memorial slab back, torn burial fabric and cyan leaks at seams, no frontal mask/rib cage on back. No fungi or western cathedral spires."
+    },
+    {
+      "id": "basilgore",
+      "name": "Basilith",
+      "forms": [
+        3
+      ],
+      "action": "revised",
+      "adjustment": "Use TOP ROW RIGHT proposal. Low long stalking monitor-lizard basilisk, olive-green serrated dorsal ridge, tan/slate scales, long wedge-shaped head, saber fangs, elongated neck and low open whip tail. EXACTLY FOUR reptile legs naturally attached, EACH foot FIVE clawed toes in a clear fan, correct reptile joint bends. No extra claw beneath belly. Rear view shows green dorsal ridge, long tail extending away, four proper legs and small three-quarter head glimpse at upper right. Not a lion or Onyxodon below.",
+      "atlas": "./assets/roster/basilgore-v8.webp",
+      "previousAtlas": "./assets/roster/basilgore-v7.webp",
+      "atlasSha256": "011a7721415481ead4511cb27b150d4e8bc3bfd46515af3b9a479184b0095f56",
+      "rearAtlas": "./assets/battle-back-v8/basilgore.webp",
+      "previousRearAtlas": "./assets/battle-back/basilgore.webp",
+      "rearSha256": "95c97cc3f260c56de35a8f9a54feba10c47448083cdd56b1b2c9e2ac2ed7824a",
+      "sourceFile": "exec-4d7a008b-96a5-44d1-8e80-ab154e590eb3.png",
+      "sourceSha256": "f8dd0a90f8b2ac5951dd9f6bf3c7f3ba74cdc0851675fdc45266095d8f3587a1",
+      "referenceLibraryFileId": "libfile_fde3_f-8808246916c0819187f83d4f93597231_ba05e2b7c9bc81919a0570fec2d1c778",
+      "referenceVersion": 0,
+      "referenceSha256": "bb5237bb67eb905ebed6098dde4674147ca120040f133c53d2e2a348cfcc1292",
+      "sourceBoxes": [
+        [
+          26,
+          168,
+          1066,
+          591
+        ],
+        [
+          1121,
+          117,
+          2147,
+          631
+        ]
+      ],
+      "views": [
+        {
+          "view": "front",
+          "width": 232,
+          "height": 94
+        },
+        {
+          "view": "rear",
+          "width": 232,
+          "height": 116
+        }
+      ],
+      "unchangedFormsVerified": [
+        1,
+        2
+      ],
+      "unchangedPixels": [
+        {
+          "form": 1,
+          "frontPixelsSha256": "3eeadb420e7332a150e236e53c5c3dce356c1b5347898018e51d70e11dcc3611",
+          "rearPixelsSha256": "fcc99d39103ab503b0e5a7f23a3c40b13582d974093794b82b7c903738c9dd11"
+        },
+        {
+          "form": 2,
+          "frontPixelsSha256": "fd41dd95450ed796ffb77c432505280235cd3602d581331ec0a7e677e9409b72",
+          "rearPixelsSha256": "4360e435124608a0c10e435ed6e8fb5e4ebab3c9f75fa787353ddd298c8809ea"
+        }
+      ],
+      "prompt": "Produce FINAL RUNTIME GAME SPRITE ART from the attached approved Spirimon comparison board. Exactly TWO images of the SAME Form 3 creature, side by side on a truly TRANSPARENT canvas with alpha (not a checkerboard drawing). Use a wide LANDSCAPE canvas, two equal cells with a clean transparent vertical gap through the exact middle. LEFT CELL: faithfully isolate the APPROVED RIGHT-COLUMN PROPOSED creature, full-body three-quarter FRONT view, head facing LEFT as on the board, same proportions, pose, palette and design. RIGHT CELL: a matching full-body three-quarter REAR view of that very same creature, viewed from behind, head directed toward the UPPER RIGHT, appropriate for an allied creature at the lower-left of an RPG battle facing a foe at upper-right. This is a real authored rear view, not a horizontally flipped front: show back of skull/torso, backs of wings or limbs and tail roots; only a small side glimpse of face when anatomically appropriate. Keep both views comparable size, all appendages fully inside their own cell with 5% clear padding on every side. Preserve the intricate fine hand-painted fantasy sprite style and the source approved character exactly, with crisp readable silhouettes and detailed shaded volumes. NO comparison headings, names, letters, border, parchment, scenery, ground plane, cast shadow or detached UI. Do not copy the left/current design from the source. Do not draw other creatures or evolution stages. All hands, feet and digits must be deliberately attached, anatomically coherent and consistent between views. Natural occlusion is allowed, but no extra/missing limbs, duplicated paws, floating claws or fused fingers.\nSUBJECT: Basilith.\nUse TOP ROW RIGHT proposal. Low long stalking monitor-lizard basilisk, olive-green serrated dorsal ridge, tan/slate scales, long wedge-shaped head, saber fangs, elongated neck and low open whip tail. EXACTLY FOUR reptile legs naturally attached, EACH foot FIVE clawed toes in a clear fan, correct reptile joint bends. No extra claw beneath belly. Rear view shows green dorsal ridge, long tail extending away, four proper legs and small three-quarter head glimpse at upper right. Not a lion or Onyxodon below."
+    },
+    {
+      "id": "onyxflare",
+      "name": "Onyxodon",
+      "forms": [
+        3
+      ],
+      "action": "revised",
+      "adjustment": "Use MIDDLE ROW RIGHT proposal. Onyx black lion-crocodile monstrosity, taller powerful front shoulders and plated chest, broad blunt saber-fanged crocodile-lion muzzle, pale gold dorsal accents and heavy low lateral armored tail. EXACTLY FOUR stout legs; EACH paw FOUR clear clawed toes. One tail, no extra loose claws, no claw growing from forearm. Rear view shows heavy shoulder plates and crocodile armored tail root, same four paws. Preserve heavier high-front silhouette distinct from lean Basilith.",
+      "atlas": "./assets/roster/onyxflare-v8.webp",
+      "previousAtlas": "./assets/roster/onyxflare-v7.webp",
+      "atlasSha256": "7960093f1384bf6e87c22f66b785b134dbede65dd889974b2059421b8976d990",
+      "rearAtlas": "./assets/battle-back-v8/onyxflare.webp",
+      "previousRearAtlas": "./assets/battle-back/onyxflare.webp",
+      "rearSha256": "83c87902acd1aa3bb9e9ce455b40cdee0f2e7717290e44a3da3b1131fb81667b",
+      "sourceFile": "exec-b34254ce-e847-4d6f-9bd4-62d11158ee2f.png",
+      "sourceSha256": "d7bec322641b2ca076d59066c6f501b3bd35584f46db0ccd69c0151c28b3f4f0",
+      "referenceLibraryFileId": "libfile_fde3_f-8808246916c0819187f83d4f93597231_ba05e2b7c9bc81919a0570fec2d1c778",
+      "referenceVersion": 0,
+      "referenceSha256": "bb5237bb67eb905ebed6098dde4674147ca120040f133c53d2e2a348cfcc1292",
+      "sourceBoxes": [
+        [
+          31,
+          204,
+          895,
+          715
+        ],
+        [
+          936,
+          178,
+          1752,
+          746
+        ]
+      ],
+      "views": [
+        {
+          "view": "front",
+          "width": 232,
+          "height": 137
+        },
+        {
+          "view": "rear",
+          "width": 232,
+          "height": 161
+        }
+      ],
+      "unchangedFormsVerified": [
+        1,
+        2
+      ],
+      "unchangedPixels": [
+        {
+          "form": 1,
+          "frontPixelsSha256": "d96077be3b7d52a30fa19a7591c100197e70e21c3810fc75cc4492265403c9fc",
+          "rearPixelsSha256": "2983cf03b9336a6e66dd6ea33ef904b0298d0f14cb2009487fbcda3bbe17e75a"
+        },
+        {
+          "form": 2,
+          "frontPixelsSha256": "51ea6314cb3044b5be0e5db86ed0a0dc9aba9dc0d0ef81c4b6f23d8b6874cd1a",
+          "rearPixelsSha256": "8e9e7e5db6c10d4442b4a0343c95d9354145b0272aa1072e10b85c05ab726f2c"
+        }
+      ],
+      "prompt": "Produce FINAL RUNTIME GAME SPRITE ART from the attached approved Spirimon comparison board. Exactly TWO images of the SAME Form 3 creature, side by side on a truly TRANSPARENT canvas with alpha (not a checkerboard drawing). Use a wide LANDSCAPE canvas, two equal cells with a clean transparent vertical gap through the exact middle. LEFT CELL: faithfully isolate the APPROVED RIGHT-COLUMN PROPOSED creature, full-body three-quarter FRONT view, head facing LEFT as on the board, same proportions, pose, palette and design. RIGHT CELL: a matching full-body three-quarter REAR view of that very same creature, viewed from behind, head directed toward the UPPER RIGHT, appropriate for an allied creature at the lower-left of an RPG battle facing a foe at upper-right. This is a real authored rear view, not a horizontally flipped front: show back of skull/torso, backs of wings or limbs and tail roots; only a small side glimpse of face when anatomically appropriate. Keep both views comparable size, all appendages fully inside their own cell with 5% clear padding on every side. Preserve the intricate fine hand-painted fantasy sprite style and the source approved character exactly, with crisp readable silhouettes and detailed shaded volumes. NO comparison headings, names, letters, border, parchment, scenery, ground plane, cast shadow or detached UI. Do not copy the left/current design from the source. Do not draw other creatures or evolution stages. All hands, feet and digits must be deliberately attached, anatomically coherent and consistent between views. Natural occlusion is allowed, but no extra/missing limbs, duplicated paws, floating claws or fused fingers.\nSUBJECT: Onyxodon.\nUse MIDDLE ROW RIGHT proposal. Onyx black lion-crocodile monstrosity, taller powerful front shoulders and plated chest, broad blunt saber-fanged crocodile-lion muzzle, pale gold dorsal accents and heavy low lateral armored tail. EXACTLY FOUR stout legs; EACH paw FOUR clear clawed toes. One tail, no extra loose claws, no claw growing from forearm. Rear view shows heavy shoulder plates and crocodile armored tail root, same four paws. Preserve heavier high-front silhouette distinct from lean Basilith."
+    },
+    {
+      "id": "tundraglen",
+      "name": "Tundravor",
+      "forms": [
+        3
+      ],
+      "action": "revised",
+      "adjustment": "Use BOTTOM ROW RIGHT proposal only, NOT squat left CURRENT. Towering upright hunched shaggy tundra fiend, charcoal fur with icy grey mane, ram horns, ivory tusks, source weathered talisman/straps. EXACTLY TWO long ARMS, TWO standing LEGS, hands hanging off ground. Each hand FIVE digits: FOUR curled clawed fingers plus ONE opposed thumb. Each foot FOUR separated forward clawed toes. Keep forearms properly attached, feet directly beneath legs, no duplicate heels or loose claws. Rear view shows shaggy muscular back, back of horns/mane, same talisman straps around back, two arms/two legs. No frontal face pasted on back.",
+      "atlas": "./assets/roster/tundraglen-v8.webp",
+      "previousAtlas": "./assets/roster/tundraglen-v4.webp",
+      "atlasSha256": "06aac15992d8b7f3852d501211783586cddda6dcc4411bf0a57425dd51c24f29",
+      "rearAtlas": "./assets/battle-back-v8/tundraglen.webp",
+      "previousRearAtlas": "./assets/battle-back/tundraglen.webp",
+      "rearSha256": "14af731ecc3dbb0b2cc74a26f6ffef9643420e239260fb195f14229e70ade12c",
+      "sourceFile": "exec-9ed43bb5-0727-4fa8-b162-0119583427b5.png",
+      "sourceSha256": "aecc35dcf19e4dc61b9fa717b55be0a076c53768499f5b667f86bf18add4d06e",
+      "referenceLibraryFileId": "libfile_fde3_f-8808246916c0819187f83d4f93597231_ba05e2b7c9bc81919a0570fec2d1c778",
+      "referenceVersion": 0,
+      "referenceSha256": "bb5237bb67eb905ebed6098dde4674147ca120040f133c53d2e2a348cfcc1292",
+      "sourceBoxes": [
+        [
+          29,
+          0,
+          874,
+          865
+        ],
+        [
+          929,
+          1,
+          1741,
+          857
+        ]
+      ],
+      "views": [
+        {
+          "view": "front",
+          "width": 227,
+          "height": 232
+        },
+        {
+          "view": "rear",
+          "width": 220,
+          "height": 232
+        }
+      ],
+      "unchangedFormsVerified": [
+        1,
+        2
+      ],
+      "unchangedPixels": [
+        {
+          "form": 1,
+          "frontPixelsSha256": "72016d11193fbbf23cc55f2655d11cf3f6ebd57de7add130287747f74ea1f301",
+          "rearPixelsSha256": "4343d3af4d4722a079f17e087e65766cfa0db7ba412ddcbd70babedee2bbe9cb"
+        },
+        {
+          "form": 2,
+          "frontPixelsSha256": "a66559a8344b7636820fdbf614b317c7529f7d62c49d1b217388618eaee5c398",
+          "rearPixelsSha256": "6a0d876874fa995da40a33e6ef1b874235227edd1578ea79371858ea9a9ae5aa"
+        }
+      ],
+      "prompt": "Produce FINAL RUNTIME GAME SPRITE ART from the attached approved Spirimon comparison board. Exactly TWO images of the SAME Form 3 creature, side by side on a truly TRANSPARENT canvas with alpha (not a checkerboard drawing). Use a wide LANDSCAPE canvas, two equal cells with a clean transparent vertical gap through the exact middle. LEFT CELL: faithfully isolate the APPROVED RIGHT-COLUMN PROPOSED creature, full-body three-quarter FRONT view, head facing LEFT as on the board, same proportions, pose, palette and design. RIGHT CELL: a matching full-body three-quarter REAR view of that very same creature, viewed from behind, head directed toward the UPPER RIGHT, appropriate for an allied creature at the lower-left of an RPG battle facing a foe at upper-right. This is a real authored rear view, not a horizontally flipped front: show back of skull/torso, backs of wings or limbs and tail roots; only a small side glimpse of face when anatomically appropriate. Keep both views comparable size, all appendages fully inside their own cell with 5% clear padding on every side. Preserve the intricate fine hand-painted fantasy sprite style and the source approved character exactly, with crisp readable silhouettes and detailed shaded volumes. NO comparison headings, names, letters, border, parchment, scenery, ground plane, cast shadow or detached UI. Do not copy the left/current design from the source. Do not draw other creatures or evolution stages. All hands, feet and digits must be deliberately attached, anatomically coherent and consistent between views. Natural occlusion is allowed, but no extra/missing limbs, duplicated paws, floating claws or fused fingers.\nSUBJECT: Tundravor.\nUse BOTTOM ROW RIGHT proposal only, NOT squat left CURRENT. Towering upright hunched shaggy tundra fiend, charcoal fur with icy grey mane, ram horns, ivory tusks, source weathered talisman/straps. EXACTLY TWO long ARMS, TWO standing LEGS, hands hanging off ground. Each hand FIVE digits: FOUR curled clawed fingers plus ONE opposed thumb. Each foot FOUR separated forward clawed toes. Keep forearms properly attached, feet directly beneath legs, no duplicate heels or loose claws. Rear view shows shaggy muscular back, back of horns/mane, same talisman straps around back, two arms/two legs. No frontal face pasted on back."
+    }
+  ]
+}

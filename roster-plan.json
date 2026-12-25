@@ -670,15 +670,77 @@
       "Astralume"
     ],
     "description": "An otherworldly halo-bearing celestial whose pearl armor reveals elegant ancestral bone and trails of pale blue soul light.",
-    "atlas": "./assets/roster/astraveil-v4.webp",
-    "artRevision": 4,
+    "atlas": "./assets/roster/astraveil-v8.webp",
+    "artRevision": 8,
     "evolutionRevision": 1,
     "formDescriptions": [
       "Pearl-armored celestial foal with one small halo and subtle glowing bone seams",
       "Lean spectral guardian with opened rib armor and a long flowing soul mantle",
-      "Solemn ancestral radiance with fully articulated floating pearl-bone armor, a deep luminous ribcage and sweeping auroral mane; keep four legs"
+      "Use sole RIGHT proposal. Elegant pearl-bone spectral horse, exposed rib cage with deep cool blue shadows, blue soul-light mane and tail, delicate gold halo and sweeping bony spurs as source. EXACTLY FOUR equine legs each with one single hoof, horse knees/hocks not human knees, no hands or toes. Rear view shows equine pelvis, spine and backs of ribs, flowing mane/tail and four hooves, not a frontal face/rib opening pasted on back. Preserve refined skull and source spiritual grace."
     ],
-    "proceduralArt": false
+    "proceduralArt": false,
+    "formAnatomy": [
+      {
+        "version": 1,
+        "bodyPlan": "quadruped",
+        "traits": [
+          "bone"
+        ],
+        "limbs": {
+          "legs": 4,
+          "arms": 0,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 0,
+        "strength": 1,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      },
+      {
+        "version": 1,
+        "bodyPlan": "quadruped",
+        "traits": [
+          "bone"
+        ],
+        "limbs": {
+          "legs": 4,
+          "arms": 0,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 0,
+        "strength": 1,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      },
+      {
+        "version": 1,
+        "bodyPlan": "quadruped",
+        "traits": [
+          "bone"
+        ],
+        "limbs": {
+          "legs": 4,
+          "arms": 0,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 0,
+        "strength": 1,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      }
+    ]
   },
   {
     "index": 12,
@@ -1817,14 +1879,81 @@
       "Sepulgron"
     ],
     "description": "An undead slate giant with greatly elongated arms and ground-reaching knuckles, weathered burial wraps, a shadowed stone mask, cyan-glowing exposed ribs and a tombstone mantle.",
-    "atlas": "./assets/roster/barrowgron-v4.webp",
-    "artRevision": 4,
+    "atlas": "./assets/roster/barrowgron-v8.webp",
+    "artRevision": 8,
     "proceduralArt": false,
     "evolutionRevision": 1,
     "formDescriptions": [
       "Compact shrouded grave giant with long knuckle-reaching arms, small mask and simple glowing rib seams",
       "Forward-stooping revenant with elongated massive forearms, exposed cyan ribs and a narrow grave-slab back mantle",
-      "Ancient sepulcher titan with a deeply arched burial mantle, low recessed stone-mask head and immense long knuckle-bearing arms; two arms, two legs"
+      "Use BOTTOM ROW RIGHT proposal. Tall angular slate undead giant, Japanese stone-memorial mantle (simple curved stone cap and wheel emblem), long stone mask with dark eye slits, cyan spectral exposed ribs, two long wrapped arms ending enormous ground-reaching knuckles, clear two legs. EXACTLY TWO arms with five-digit hands (four fingers and one thumb) and TWO legs with four rounded toes on each foot. Rear view shows stone memorial slab back, torn burial fabric and cyan leaks at seams, no frontal mask/rib cage on back. No fungi or western cathedral spires."
+    ],
+    "formAnatomy": [
+      {
+        "version": 1,
+        "bodyPlan": "biped",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "traits": [
+          "hands",
+          "strong",
+          "large",
+          "bone"
+        ],
+        "limbs": {
+          "legs": 2,
+          "arms": 2,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 2,
+        "strength": 3,
+        "scale": "colossal"
+      },
+      {
+        "version": 1,
+        "bodyPlan": "biped",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "traits": [
+          "hands",
+          "strong",
+          "large",
+          "bone"
+        ],
+        "limbs": {
+          "legs": 2,
+          "arms": 2,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 2,
+        "strength": 3,
+        "scale": "colossal"
+      },
+      {
+        "version": 1,
+        "bodyPlan": "biped",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "traits": [
+          "hands",
+          "strong",
+          "large",
+          "bone"
+        ],
+        "limbs": {
+          "legs": 2,
+          "arms": 2,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 2,
+        "strength": 3,
+        "scale": "colossal",
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      }
     ]
   },
   {
@@ -1838,13 +1967,13 @@
       "Lepidact"
     ],
     "description": "A visibly nonhuman biped with a moth head, four delicate grasping forearms, soft fur cuffs, and broad patterned antennae; never a human.",
-    "atlas": "./assets/roster/silkclasp-v6.webp",
-    "artRevision": 6,
+    "atlas": "./assets/roster/silkclasp-v8.webp",
+    "artRevision": 8,
     "evolutionRevision": 1,
     "formDescriptions": [
       "Small fuzzy moth-headed biped with tiny four forearms and short antennae",
       "Slender four-armed moth adept with distinct upper and lower arm proportions and long patterned antennae",
-      "Hunched broad-mantled moth adept with four elongated dexterous forearms, thick fur collar and a fanlike antenna crown; no additional arms or wings"
+      "Use MIDDLE ROW RIGHT proposal only. Russet and cream nonhuman moth, black compound eye, plumed antennae, patterned wing-cape spread, FOUR grasping ARMS weaving a broad diamond silk net, TWO walking legs. Four hands at corners of web, THREE curved fingers plus ONE thumb on each hand; three forward claw toes on each foot. Web strands connect to fingertips and do not replace fingers. Rear view shows ornate backs of moth wings, four arms extending around them to web ahead; keep all four arms traceably attached and no extra arms or legs."
     ],
     "proceduralArt": false,
     "artNotes": "Four separate arms on every form.",
@@ -1889,19 +2018,22 @@
         "version": 1,
         "bodyPlan": "biped",
         "traits": [
-          "hands"
+          "hands",
+          "wings"
         ],
         "limbs": {
           "legs": 2,
           "arms": 4,
-          "wings": 0,
+          "wings": 2,
           "tentacles": 0
         },
         "manipulators": 4,
         "strength": 1,
         "scale": "ordinary",
         "source": "image-analysis",
-        "confidence": 0.92
+        "confidence": 0.95,
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
       }
     ],
     "anatomy": {
@@ -2097,15 +2229,92 @@
       "Strangallop"
     ],
     "description": "A kelpie from Celtic myth: an eerie long-maned water horse modified by carnivorous aquatic vines, reed fins, and hooked green tendrils.",
-    "atlas": "./assets/roster/reinroot-v4.webp",
-    "artRevision": 4,
+    "atlas": "./assets/roster/reinroot-v8.webp",
+    "artRevision": 8,
     "evolutionRevision": 1,
     "formDescriptions": [
       "Small reed-maned water foal with short vine tail and low aquatic crest",
       "Lean long-necked kelpie with hanging aquatic-vine mane and reed fin ridges",
-      "Deep-chested eerie water horse with a high flowing vine mantle, hooked tendonlike vines and a long trailing reed tail; keep four hooved legs"
+      "Use sole RIGHT proposal. Moss-green kelpie horse, readable horse head with small amber eye, sculpted separated aquatic vine mane and reed fins, four legs separated by negative space, dark jade body and hooked trailing tendrils. EXACTLY FOUR anatomically correct horse legs, each with ONE solid hoof, not toes or claws; correct knees, hocks and fetlocks. Vines must not masquerade as extra legs. Rear view shows horse croup and back, four correct legs and tail/mane vines flowing behind."
     ],
-    "proceduralArt": false
+    "proceduralArt": false,
+    "formAnatomy": [
+      {
+        "version": 1,
+        "bodyPlan": "quadruped",
+        "traits": [
+          "claws",
+          "fangs",
+          "strong",
+          "vines",
+          "swim"
+        ],
+        "limbs": {
+          "legs": 4,
+          "arms": 0,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 0,
+        "strength": 2,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "reference": "kelpie",
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      },
+      {
+        "version": 1,
+        "bodyPlan": "quadruped",
+        "traits": [
+          "claws",
+          "fangs",
+          "strong",
+          "vines",
+          "swim"
+        ],
+        "limbs": {
+          "legs": 4,
+          "arms": 0,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 0,
+        "strength": 2,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "reference": "kelpie",
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      },
+      {
+        "version": 1,
+        "bodyPlan": "quadruped",
+        "traits": [
+          "claws",
+          "fangs",
+          "strong",
+          "vines",
+          "swim"
+        ],
+        "limbs": {
+          "legs": 4,
+          "arms": 0,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 0,
+        "strength": 2,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "reference": "kelpie",
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      }
+    ]
   },
   {
     "index": 39,
@@ -2670,13 +2879,81 @@
     ],
     "description": "A hollow-bodied undead giant with weathered bone ribs, gray stone flesh, fungal funeral blossoms and torn burial wrappings. Bipedal, immensely broad shoulders and massive hands.",
     "proceduralArt": false,
-    "atlas": "./assets/roster/hollowbloom-v5.webp",
-    "artRevision": 5,
+    "atlas": "./assets/roster/hollowbloom-v8.webp",
+    "artRevision": 8,
     "evolutionRevision": 1,
     "formDescriptions": [
       "Small hunched undead giant with a shallow hollow ribcage and sparse funeral fungi",
       "Tall bowed revenant with visibly opened ribs, long hanging arms and a fungal shoulder shelf",
-      "Low broad ancient hollow titan with a large empty rib chamber, collapsed shrouded mantle and heavy ground-reaching hands"
+      "Use TOP ROW RIGHT proposal. Broad organic undead stone/bone giant, pale skull, dusty mauve funeral fungi on broad shoulders, open rib hollow with ONE mauve flower, ragged burial wraps. EXACTLY TWO ARMS and TWO LEGS. Source asymmetric leaning stance, one hand reaching and one supporting. Each hand FOUR fingers plus ONE thumb (five digits); each foot FOUR rounded stony toes. Clear wrists/elbows and no thumb growing from wrist. Rear view shows rounded stone/bone back, back of fungi shelves and wraps, no frontal skull/flower cavity on back. Do not copy angular Sepulgron below."
+    ],
+    "formAnatomy": [
+      {
+        "version": 1,
+        "bodyPlan": "biped",
+        "traits": [
+          "hands",
+          "bone",
+          "strong"
+        ],
+        "limbs": {
+          "legs": 2,
+          "arms": 2,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 2,
+        "strength": 2,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      },
+      {
+        "version": 1,
+        "bodyPlan": "biped",
+        "traits": [
+          "hands",
+          "bone",
+          "strong"
+        ],
+        "limbs": {
+          "legs": 2,
+          "arms": 2,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 2,
+        "strength": 2,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      },
+      {
+        "version": 1,
+        "bodyPlan": "biped",
+        "traits": [
+          "hands",
+          "bone",
+          "strong"
+        ],
+        "limbs": {
+          "legs": 2,
+          "arms": 2,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 2,
+        "strength": 2,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      }
     ]
   },
   {
@@ -2984,13 +3261,13 @@
     ],
     "description": "An amorphous violet magic-and-ooze creature with fluid mothlike wing lobes, unreadable luminous rune-shaped marks beneath its gel skin, silver droplets and a soft core.",
     "proceduralArt": false,
-    "atlas": "./assets/roster/runemoth-v7.webp",
-    "artRevision": 7,
+    "atlas": "./assets/roster/runemoth-v8.webp",
+    "artRevision": 8,
     "evolutionRevision": 1,
     "formDescriptions": [
       "Runelet: All three Forms now have horizontal octopus-like slit pupils within the original violet eyes. The final Form retains its new hollow architecture; the rest of the lineage design is preserved.",
       "Runemoth: All three Forms now have horizontal octopus-like slit pupils within the original violet eyes. The final Form retains its new hollow architecture; the rest of the lineage design is preserved.",
-      "Runemorph: All three Forms now have horizontal octopus-like slit pupils within the original violet eyes. The final Form retains its new hollow architecture; the rest of the lineage design is preserved."
+      "Use sole RIGHT proposal. Violet translucent amorphous spirit, central single horizontal almond eye, FOUR balanced large fluid moth lobes with luminous abstract rune veins, silver-tipped droplets and few smaller liquid tendrils. NO arms, hands, legs or feet; lobes remain fluid not rigid insect wings. Rear view: eye is not visible on back, show rounded dark-violet reverse of eye-core, same four fluid lobes and silver drops with softly transmitted runes. Preserve dynamic asymmetric four-lobe arrangement from proposal."
     ],
     "artNotes": "All three Forms now have horizontal octopus-like slit pupils within the original violet eyes. The final Form retains its new hollow architecture; the rest of the lineage design is preserved.",
     "previousAtlas": "./assets/roster/runemoth-v6.webp",
@@ -3053,9 +3330,10 @@
         "manipulators": 0,
         "strength": 1,
         "scale": "ordinary",
-        "source": "reviewed-pdf",
+        "source": "image-analysis",
         "confidence": 0.95,
-        "evidence": "updated-forms-page-15"
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
       }
     ],
     "anatomy": {
@@ -3316,13 +3594,13 @@
     ],
     "description": "A wind-worn wolf skull animates dry reeds and skeletal roots, progressing from a curled seedpod to a stilt-root spirit and a broad wind-swept fan filled with pale green spectral sap.",
     "proceduralArt": false,
-    "atlas": "./assets/roster/zephyrfang-v7.webp",
-    "artRevision": 7,
+    "atlas": "./assets/roster/zephyrfang-v8.webp",
+    "artRevision": 8,
     "evolutionRevision": 1,
     "formDescriptions": [
       "Zephyrlet: Differentiate Zephyrfang through curled seedpod, narrow stilt-root reed spirit and broad wind-swept reed fan, with open negative space and pale green sap.",
       "Zephyrfang: Differentiate Zephyrfang through curled seedpod, narrow stilt-root reed spirit and broad wind-swept reed fan, with open negative space and pale green sap.",
-      "Zephyrwarg: Differentiate Zephyrfang through curled seedpod, narrow stilt-root reed spirit and broad wind-swept reed fan, with open negative space and pale green sap."
+      "Use TOP ROW RIGHT proposal only. Preserve narrow wolf skull with pale green eye, ivory/taupe fan of wind-swept dry reeds, green sap streaks and darker central root torso. EXACTLY FOUR root legs, two front/two rear, each root foot with three separated short root tips. Reeds sweep backward/up and must never become extra ground-contact legs. Rear view shows source of reeds at back of skull and spine, four correctly attached root legs, no face on back of skull."
     ],
     "previousAtlas": "./assets/roster/zephyrfang-v4.webp",
     "updatedForms": [
@@ -3382,7 +3660,7 @@
           "spectral"
         ],
         "limbs": {
-          "legs": 0,
+          "legs": 4,
           "arms": 0,
           "wings": 0,
           "tentacles": 0
@@ -3390,9 +3668,10 @@
         "manipulators": 0,
         "strength": 1,
         "scale": "ordinary",
-        "source": "reviewed-pdf",
+        "source": "image-analysis",
         "confidence": 0.95,
-        "evidence": "updated-forms-page-16"
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
       }
     ],
     "anatomy": {
@@ -3737,13 +4016,13 @@
     ],
     "description": "An amorphous tawny-and-slate ooze with recognizable kestrel beak and feather-patterned gel fans, muscular beastlike core and flowing winglike pseudopods; no rigid skeleton.",
     "proceduralArt": false,
-    "atlas": "./assets/roster/kestrelveil-v6.webp",
-    "artRevision": 6,
+    "atlas": "./assets/roster/kestrelveil-v8.webp",
+    "artRevision": 8,
     "evolutionRevision": 1,
     "formDescriptions": [
       "Small rounded kestrel-faced jelly with tiny gel feather fans",
       "Long streamlined kestrel ooze with broad tapering wing pseudopods and a flowing tail",
-      "Wide soaring gel raptor with layered feather-patterned liquid fans and a deep muscular translucent core; no rigid bird skeleton"
+      "Use the sole RIGHT proposal. Tawny kestrel head and curved beak, four-legged griffin-like ooze with TWO amber gel feather-fan wings, translucent muscular body with warm internal striations, cohesive gel tail curl. EXACTLY FOUR flowing leg pseudopods rather than rigid clawed feet, clean three-lobed gel foot ends; wings clearly attach as pair behind shoulders. Rear view shows backs of gel wings, four legs and same fluid tail. Preserve source exact majestic gel design, not the feathered CURRENT creature."
     ],
     "artNotes": "make form 3 a four-legged griffin with ooze features.",
     "formAnatomy": [
@@ -3795,10 +4074,8 @@
         "version": 1,
         "bodyPlan": "quadruped",
         "traits": [
-          "bone",
           "fly",
           "gel",
-          "talons",
           "wings"
         ],
         "limbs": {
@@ -3811,7 +4088,9 @@
         "strength": 1,
         "scale": "ordinary",
         "source": "image-analysis",
-        "confidence": 0.92
+        "confidence": 0.95,
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
       }
     ],
     "anatomy": {
@@ -4370,13 +4649,78 @@
     ],
     "description": "A gigantic bipedal horned fiend of black tundra fur and slate hide, with ice-gray tusks, huge clawed hands and weathered iron-like horn ridges.",
     "proceduralArt": false,
-    "atlas": "./assets/roster/tundraglen-v4.webp",
-    "artRevision": 4,
+    "atlas": "./assets/roster/tundraglen-v8.webp",
+    "artRevision": 8,
     "evolutionRevision": 1,
     "formDescriptions": [
       "Small shaggy tundra fiend with short tusks and a compact hunched body",
       "Tall long-armed fiend giant with heavy slate shoulders, thick black fur and swept iron-like horns",
-      "Low massive tundra titan with a broad fur hump, deep tusked muzzle and huge thick clawed forearms; two arms and two legs"
+      "Use BOTTOM ROW RIGHT proposal only, NOT squat left CURRENT. Towering upright hunched shaggy tundra fiend, charcoal fur with icy grey mane, ram horns, ivory tusks, source weathered talisman/straps. EXACTLY TWO long ARMS, TWO standing LEGS, hands hanging off ground. Each hand FIVE digits: FOUR curled clawed fingers plus ONE opposed thumb. Each foot FOUR separated forward clawed toes. Keep forearms properly attached, feet directly beneath legs, no duplicate heels or loose claws. Rear view shows shaggy muscular back, back of horns/mane, same talisman straps around back, two arms/two legs. No frontal face pasted on back."
+    ],
+    "formAnatomy": [
+      {
+        "version": 1,
+        "bodyPlan": "biped",
+        "traits": [
+          "claws",
+          "hands"
+        ],
+        "limbs": {
+          "legs": 2,
+          "arms": 2,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 2,
+        "strength": 1,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      },
+      {
+        "version": 1,
+        "bodyPlan": "biped",
+        "traits": [
+          "claws",
+          "hands"
+        ],
+        "limbs": {
+          "legs": 2,
+          "arms": 2,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 2,
+        "strength": 1,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      },
+      {
+        "version": 1,
+        "bodyPlan": "biped",
+        "traits": [
+          "claws",
+          "hands"
+        ],
+        "limbs": {
+          "legs": 2,
+          "arms": 2,
+          "wings": 0,
+          "tentacles": 0
+        },
+        "manipulators": 2,
+        "strength": 1,
+        "scale": "ordinary",
+        "source": "image-analysis",
+        "confidence": 0.95,
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
+      }
     ]
   },
   {
@@ -4671,13 +5015,13 @@
     ],
     "description": "A recognizable enormous muscular monitor lizard transformed into a basilisk-like monstrosity, with exaggerated saber fangs, oversized claws, basil-green ridges and thick heavy limbs.",
     "proceduralArt": false,
-    "atlas": "./assets/roster/basilgore-v7.webp",
-    "artRevision": 7,
+    "atlas": "./assets/roster/basilgore-v8.webp",
+    "artRevision": 8,
     "evolutionRevision": 1,
     "formDescriptions": [
       "Small stocky monitor-lizard juvenile with broad feet and short saber fangs",
       "Long low muscular basilisk lizard with thick forelimbs, developed fangs and a raised basil-green spine ridge",
-      "Basilith: Final Form gains a long muscular monitor-lizard torso, strong shoulders, hips and four complete weight-bearing legs while preserving the large head and long tail."
+      "Use TOP ROW RIGHT proposal. Low long stalking monitor-lizard basilisk, olive-green serrated dorsal ridge, tan/slate scales, long wedge-shaped head, saber fangs, elongated neck and low open whip tail. EXACTLY FOUR reptile legs naturally attached, EACH foot FIVE clawed toes in a clear fan, correct reptile joint bends. No extra claw beneath belly. Rear view shows green dorsal ridge, long tail extending away, four proper legs and small three-quarter head glimpse at upper right. Not a lion or Onyxodon below."
     ],
     "artNotes": "Final Form gains a long muscular monitor-lizard torso, strong shoulders, hips and four complete weight-bearing legs while preserving the large head and long tail.",
     "previousAtlas": "./assets/roster/basilgore-v6.webp",
@@ -4746,10 +5090,11 @@
         "manipulators": 0,
         "strength": 1,
         "scale": "ordinary",
-        "source": "reviewed-pdf",
+        "source": "image-analysis",
         "confidence": 0.95,
         "reference": "monitor-lizard",
-        "evidence": "updated-forms-page-21"
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
       }
     ],
     "anatomy": {
@@ -5305,13 +5650,13 @@
     ],
     "description": "A massively muscular black lion-crocodile monstrosity with oversized saber teeth, heavy reptilian shoulder plates, huge claws and pale gold spine ridges. Four sturdy legs.",
     "proceduralArt": false,
-    "atlas": "./assets/roster/onyxflare-v7.webp",
-    "artRevision": 7,
+    "atlas": "./assets/roster/onyxflare-v8.webp",
+    "artRevision": 8,
     "evolutionRevision": 1,
     "formDescriptions": [
       "Small stocky lion-crocodile cub with short saber teeth and a low plated back",
       "Long stalking lion-crocodile predator with heavy shoulder plates, extended fangs and strong foreclaws",
-      "Onyxodon: Final Form gains an elongated broad-chested lion-crocodile body with powerful hips and four sturdy legs; retain the large saber-toothed head and long tail."
+      "Use MIDDLE ROW RIGHT proposal. Onyx black lion-crocodile monstrosity, taller powerful front shoulders and plated chest, broad blunt saber-fanged crocodile-lion muzzle, pale gold dorsal accents and heavy low lateral armored tail. EXACTLY FOUR stout legs; EACH paw FOUR clear clawed toes. One tail, no extra loose claws, no claw growing from forearm. Rear view shows heavy shoulder plates and crocodile armored tail root, same four paws. Preserve heavier high-front silhouette distinct from lean Basilith."
     ],
     "artNotes": "Final Form gains an elongated broad-chested lion-crocodile body with powerful hips and four sturdy legs; retain the large saber-toothed head and long tail.",
     "previousAtlas": "./assets/roster/onyxflare-v6.webp",
@@ -5380,10 +5725,11 @@
         "manipulators": 0,
         "strength": 2,
         "scale": "ordinary",
-        "source": "reviewed-pdf",
+        "source": "image-analysis",
         "confidence": 0.95,
         "reference": "lion",
-        "evidence": "updated-forms-page-22"
+        "evidence": "approved-form3-v8",
+        "rigFromAnatomy": true
       }
     ],
     "anatomy": {

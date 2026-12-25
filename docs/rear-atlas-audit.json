@@ -80,7 +80,8 @@
           "visible_pixels": 20440,
           "captured_pixels": 20440
         }
-      ]
+      ],
+      "path": "./assets/battle-back/aetherling.webp"
     },
     {
       "id": "amberwork",
@@ -156,7 +157,8 @@
           "visible_pixels": 24176,
           "captured_pixels": 24176
         }
-      ]
+      ],
+      "path": "./assets/battle-back/amberwork.webp"
     },
     {
       "id": "arborkin",
@@ -232,7 +234,8 @@
           "visible_pixels": 27179,
           "captured_pixels": 27179
         }
-      ]
+      ],
+      "path": "./assets/battle-back/arborkin.webp"
     },
     {
       "id": "ashenling",
@@ -308,11 +311,12 @@
           "visible_pixels": 26604,
           "captured_pixels": 26604
         }
-      ]
+      ],
+      "path": "./assets/battle-back/ashenling.webp"
     },
     {
       "id": "astraveil",
-      "sha256": "b09ed5f79e2cc595d129f186c683510facee211502a2075b958ee2dd60596d4d",
+      "sha256": "a4e7bd2e40543313c8f81bf67fb04bae90028bb363cdf3f5f70b1ed53ff445a6",
       "size": [
         768,
         256
@@ -328,7 +332,7 @@
         ],
         [
           512,
-          738
+          737
         ]
       ],
       "crossed_equal_thirds": false,
@@ -371,20 +375,21 @@
           "form": 2,
           "bounds": [
             512,
-            24,
-            738,
-            229
+            14,
+            737,
+            246
           ],
           "frame": [
             508,
-            20,
-            234,
-            213
+            10,
+            233,
+            240
           ],
-          "visible_pixels": 34888,
-          "captured_pixels": 34888
+          "visible_pixels": 27461,
+          "captured_pixels": 27461
         }
-      ]
+      ],
+      "path": "./assets/battle-back-v8/astraveil.webp"
     },
     {
       "id": "aurelattice",
@@ -460,7 +465,8 @@
           "visible_pixels": 27160,
           "captured_pixels": 27160
         }
-      ]
+      ],
+      "path": "./assets/battle-back/aurelattice.webp"
     },
     {
       "id": "auroriel",
@@ -536,7 +542,8 @@
           "visible_pixels": 24592,
           "captured_pixels": 24592
         }
-      ]
+      ],
+      "path": "./assets/battle-back/auroriel.webp"
     },
     {
       "id": "aurumshard",
@@ -612,11 +619,12 @@
           "visible_pixels": 30504,
           "captured_pixels": 30504
         }
-      ]
+      ],
+      "path": "./assets/battle-back/aurumshard.webp"
     },
     {
       "id": "barrowgron",
-      "sha256": "a02398f01e624c9be61d84064b978a6b3bc47a4d80b9e09cde46a75cb26fd381",
+      "sha256": "1ae029cb23744aa3cfc6bc226c89e0f9e4fd49eca283caec9d16fcea8ec8274d",
       "size": [
         768,
         256
@@ -631,8 +639,8 @@
           474
         ],
         [
-          520,
-          756
+          517,
+          747
         ]
       ],
       "crossed_equal_thirds": false,
@@ -674,25 +682,26 @@
         {
           "form": 2,
           "bounds": [
-            520,
-            47,
-            756,
-            243
+            517,
+            14,
+            747,
+            246
           ],
           "frame": [
-            516,
-            43,
-            244,
-            204
+            513,
+            10,
+            238,
+            240
           ],
-          "visible_pixels": 28772,
-          "captured_pixels": 28772
+          "visible_pixels": 31005,
+          "captured_pixels": 31005
         }
-      ]
+      ],
+      "path": "./assets/battle-back-v8/barrowgron.webp"
     },
     {
       "id": "basilgore",
-      "sha256": "80881a50b2394c3f5de9e055108d3b49cf35cfbb2bec0b35cb46a6159be399d8",
+      "sha256": "95c97cc3f260c56de35a8f9a54feba10c47448083cdd56b1b2c9e2ac2ed7824a",
       "size": [
         768,
         256
@@ -707,8 +716,8 @@
           458
         ],
         [
-          487,
-          760
+          504,
+          736
         ]
       ],
       "crossed_equal_thirds": true,
@@ -750,21 +759,22 @@
         {
           "form": 2,
           "bounds": [
-            487,
-            111,
-            760,
+            504,
+            130,
+            736,
             246
           ],
           "frame": [
-            483,
-            107,
-            281,
-            143
+            500,
+            126,
+            240,
+            124
           ],
-          "visible_pixels": 19126,
-          "captured_pixels": 19126
+          "visible_pixels": 11672,
+          "captured_pixels": 11672
         }
-      ]
+      ],
+      "path": "./assets/battle-back-v8/basilgore.webp"
     },
     {
       "id": "berylhorn",
@@ -844,7 +854,8 @@
           "visible_pixels": 23517,
           "captured_pixels": 23517
         }
-      ]
+      ],
+      "path": "./assets/battle-back/berylhorn.webp"
     },
     {
       "id": "bonsaitor",
@@ -920,7 +931,8 @@
           "visible_pixels": 15351,
           "captured_pixels": 15351
         }
-      ]
+      ],
+      "path": "./assets/battle-back/bonsaitor.webp"
     },
     {
       "id": "brackengaze",
@@ -996,7 +1008,8 @@
           "visible_pixels": 29929,
           "captured_pixels": 29929
         }
-      ]
+      ],
+      "path": "./assets/battle-back/brackengaze.webp"
     },
     {
       "id": "bramblefiend",
@@ -1072,7 +1085,8 @@
           "visible_pixels": 21823,
           "captured_pixels": 21823
         }
-      ]
+      ],
+      "path": "./assets/battle-back/bramblefiend.webp"
     },
     {
       "id": "bramblehorn",
@@ -1148,7 +1162,8 @@
           "visible_pixels": 25799,
           "captured_pixels": 25799
         }
-      ]
+      ],
+      "path": "./assets/battle-back/bramblehorn.webp"
     },
     {
       "id": "bronzewade",
@@ -1224,7 +1239,8 @@
           "visible_pixels": 24543,
           "captured_pixels": 24543
         }
-      ]
+      ],
+      "path": "./assets/battle-back/bronzewade.webp"
     },
     {
       "id": "chainhorn",
@@ -1300,7 +1316,8 @@
           "visible_pixels": 25125,
           "captured_pixels": 25125
         }
-      ]
+      ],
+      "path": "./assets/battle-back/chainhorn.webp"
     },
     {
       "id": "cindershade",
@@ -1376,7 +1393,8 @@
           "visible_pixels": 31925,
           "captured_pixels": 31925
         }
-      ]
+      ],
+      "path": "./assets/battle-back/cindershade.webp"
     },
     {
       "id": "cinerwraith",
@@ -1452,7 +1470,8 @@
           "visible_pixels": 29217,
           "captured_pixels": 29217
         }
-      ]
+      ],
+      "path": "./assets/battle-back/cinerwraith.webp"
     },
     {
       "id": "cloudgron",
@@ -1528,7 +1547,8 @@
           "visible_pixels": 34925,
           "captured_pixels": 34925
         }
-      ]
+      ],
+      "path": "./assets/battle-back/cloudgron.webp"
     },
     {
       "id": "cobaltwisp",
@@ -1604,7 +1624,8 @@
           "visible_pixels": 26418,
           "captured_pixels": 26418
         }
-      ]
+      ],
+      "path": "./assets/battle-back/cobaltwisp.webp"
     },
     {
       "id": "coppershade",
@@ -1680,7 +1701,8 @@
           "visible_pixels": 28311,
           "captured_pixels": 28311
         }
-      ]
+      ],
+      "path": "./assets/battle-back/coppershade.webp"
     },
     {
       "id": "coralfang",
@@ -1756,7 +1778,8 @@
           "visible_pixels": 29611,
           "captured_pixels": 29611
         }
-      ]
+      ],
+      "path": "./assets/battle-back/coralfang.webp"
     },
     {
       "id": "crownscar",
@@ -1832,7 +1855,8 @@
           "visible_pixels": 28942,
           "captured_pixels": 28942
         }
-      ]
+      ],
+      "path": "./assets/battle-back/crownscar.webp"
     },
     {
       "id": "daggerplume",
@@ -1908,7 +1932,8 @@
           "visible_pixels": 33737,
           "captured_pixels": 33737
         }
-      ]
+      ],
+      "path": "./assets/battle-back/daggerplume.webp"
     },
     {
       "id": "dapplejaw",
@@ -1984,7 +2009,8 @@
           "visible_pixels": 24518,
           "captured_pixels": 24518
         }
-      ]
+      ],
+      "path": "./assets/battle-back/dapplejaw.webp"
     },
     {
       "id": "dewveil",
@@ -2060,7 +2086,8 @@
           "visible_pixels": 27550,
           "captured_pixels": 27550
         }
-      ]
+      ],
+      "path": "./assets/battle-back/dewveil.webp"
     },
     {
       "id": "draugale",
@@ -2136,7 +2163,8 @@
           "visible_pixels": 27966,
           "captured_pixels": 27966
         }
-      ]
+      ],
+      "path": "./assets/battle-back/draugale.webp"
     },
     {
       "id": "driftclaw",
@@ -2212,7 +2240,8 @@
           "visible_pixels": 26684,
           "captured_pixels": 26684
         }
-      ]
+      ],
+      "path": "./assets/battle-back/driftclaw.webp"
     },
     {
       "id": "duskclaw",
@@ -2288,7 +2317,8 @@
           "visible_pixels": 23277,
           "captured_pixels": 23277
         }
-      ]
+      ],
+      "path": "./assets/battle-back/duskclaw.webp"
     },
     {
       "id": "ebonflare",
@@ -2364,7 +2394,8 @@
           "visible_pixels": 26254,
           "captured_pixels": 26254
         }
-      ]
+      ],
+      "path": "./assets/battle-back/ebonflare.webp"
     },
     {
       "id": "eclipsekin",
@@ -2440,7 +2471,8 @@
           "visible_pixels": 26025,
           "captured_pixels": 26025
         }
-      ]
+      ],
+      "path": "./assets/battle-back/eclipsekin.webp"
     },
     {
       "id": "eldermoth",
@@ -2516,7 +2548,8 @@
           "visible_pixels": 29574,
           "captured_pixels": 29574
         }
-      ]
+      ],
+      "path": "./assets/battle-back/eldermoth.webp"
     },
     {
       "id": "embermoth",
@@ -2592,7 +2625,8 @@
           "visible_pixels": 30684,
           "captured_pixels": 30684
         }
-      ]
+      ],
+      "path": "./assets/battle-back/embermoth.webp"
     },
     {
       "id": "fableroot",
@@ -2668,7 +2702,8 @@
           "visible_pixels": 32219,
           "captured_pixels": 32219
         }
-      ]
+      ],
+      "path": "./assets/battle-back/fableroot.webp"
     },
     {
       "id": "fengweave",
@@ -2744,7 +2779,8 @@
           "visible_pixels": 22961,
           "captured_pixels": 22961
         }
-      ]
+      ],
+      "path": "./assets/battle-back/fengweave.webp"
     },
     {
       "id": "fennelgore",
@@ -2820,7 +2856,8 @@
           "visible_pixels": 30787,
           "captured_pixels": 30787
         }
-      ]
+      ],
+      "path": "./assets/battle-back/fennelgore.webp"
     },
     {
       "id": "flintwyrm",
@@ -2896,7 +2933,8 @@
           "visible_pixels": 20193,
           "captured_pixels": 20193
         }
-      ]
+      ],
+      "path": "./assets/battle-back/flintwyrm.webp"
     },
     {
       "id": "frostwyrm",
@@ -2972,7 +3010,8 @@
           "visible_pixels": 24343,
           "captured_pixels": 24343
         }
-      ]
+      ],
+      "path": "./assets/battle-back/frostwyrm.webp"
     },
     {
       "id": "fumepitcher",
@@ -3048,7 +3087,8 @@
           "visible_pixels": 30303,
           "captured_pixels": 30303
         }
-      ]
+      ],
+      "path": "./assets/battle-back/fumepitcher.webp"
     },
     {
       "id": "garnetglen",
@@ -3124,7 +3164,8 @@
           "visible_pixels": 31792,
           "captured_pixels": 31792
         }
-      ]
+      ],
+      "path": "./assets/battle-back/garnetglen.webp"
     },
     {
       "id": "gelmirth",
@@ -3200,7 +3241,8 @@
           "visible_pixels": 27453,
           "captured_pixels": 27453
         }
-      ]
+      ],
+      "path": "./assets/battle-back/gelmirth.webp"
     },
     {
       "id": "glaciershard",
@@ -3276,7 +3318,8 @@
           "visible_pixels": 28301,
           "captured_pixels": 28301
         }
-      ]
+      ],
+      "path": "./assets/battle-back/glaciershard.webp"
     },
     {
       "id": "glasswhorl",
@@ -3352,7 +3395,8 @@
           "visible_pixels": 22494,
           "captured_pixels": 22494
         }
-      ]
+      ],
+      "path": "./assets/battle-back/glasswhorl.webp"
     },
     {
       "id": "gloomglen",
@@ -3428,7 +3472,8 @@
           "visible_pixels": 29845,
           "captured_pixels": 29845
         }
-      ]
+      ],
+      "path": "./assets/battle-back/gloomglen.webp"
     },
     {
       "id": "gossamerwisp",
@@ -3504,7 +3549,8 @@
           "visible_pixels": 27599,
           "captured_pixels": 27599
         }
-      ]
+      ],
+      "path": "./assets/battle-back/gossamerwisp.webp"
     },
     {
       "id": "halojell",
@@ -3580,7 +3626,8 @@
           "visible_pixels": 27073,
           "captured_pixels": 27073
         }
-      ]
+      ],
+      "path": "./assets/battle-back/halojell.webp"
     },
     {
       "id": "harborgaze",
@@ -3656,7 +3703,8 @@
           "visible_pixels": 27243,
           "captured_pixels": 27243
         }
-      ]
+      ],
+      "path": "./assets/battle-back/harborgaze.webp"
     },
     {
       "id": "hazelbloom",
@@ -3732,7 +3780,8 @@
           "visible_pixels": 30718,
           "captured_pixels": 30718
         }
-      ]
+      ],
+      "path": "./assets/battle-back/hazelbloom.webp"
     },
     {
       "id": "hearthjaw",
@@ -3808,11 +3857,12 @@
           "visible_pixels": 28050,
           "captured_pixels": 28050
         }
-      ]
+      ],
+      "path": "./assets/battle-back/hearthjaw.webp"
     },
     {
       "id": "hollowbloom",
-      "sha256": "9305a188aea96d9ccd8a3d4e29ff57186faee7698d418aed1026dae4750e4a39",
+      "sha256": "203dafbecbcbe6660e19d967aa2dbc9a72d5aeecd3efaa8ee905bba995e177c2",
       "size": [
         768,
         256
@@ -3827,8 +3877,8 @@
           465
         ],
         [
-          496,
-          758
+          508,
+          740
         ]
       ],
       "crossed_equal_thirds": true,
@@ -3870,21 +3920,22 @@
         {
           "form": 2,
           "bounds": [
-            496,
-            34,
-            758,
-            249
+            508,
+            16,
+            740,
+            246
           ],
           "frame": [
-            492,
-            30,
-            270,
-            223
+            504,
+            12,
+            240,
+            238
           ],
-          "visible_pixels": 32097,
-          "captured_pixels": 32097
+          "visible_pixels": 31892,
+          "captured_pixels": 31892
         }
-      ]
+      ],
+      "path": "./assets/battle-back-v8/hollowbloom.webp"
     },
     {
       "id": "ichorfang",
@@ -3960,7 +4011,8 @@
           "visible_pixels": 22935,
           "captured_pixels": 22935
         }
-      ]
+      ],
+      "path": "./assets/battle-back/ichorfang.webp"
     },
     {
       "id": "indigospire",
@@ -4040,7 +4092,8 @@
           "visible_pixels": 32159,
           "captured_pixels": 32159
         }
-      ]
+      ],
+      "path": "./assets/battle-back/indigospire.webp"
     },
     {
       "id": "isletflare",
@@ -4116,7 +4169,8 @@
           "visible_pixels": 16989,
           "captured_pixels": 16989
         }
-      ]
+      ],
+      "path": "./assets/battle-back/isletflare.webp"
     },
     {
       "id": "ivoryspire",
@@ -4192,7 +4246,8 @@
           "visible_pixels": 32138,
           "captured_pixels": 32138
         }
-      ]
+      ],
+      "path": "./assets/battle-back/ivoryspire.webp"
     },
     {
       "id": "jademaw",
@@ -4268,7 +4323,8 @@
           "visible_pixels": 27055,
           "captured_pixels": 27055
         }
-      ]
+      ],
+      "path": "./assets/battle-back/jademaw.webp"
     },
     {
       "id": "jarjell",
@@ -4344,7 +4400,8 @@
           "visible_pixels": 26086,
           "captured_pixels": 26086
         }
-      ]
+      ],
+      "path": "./assets/battle-back/jarjell.webp"
     },
     {
       "id": "jasperplume",
@@ -4420,7 +4477,8 @@
           "visible_pixels": 33260,
           "captured_pixels": 33260
         }
-      ]
+      ],
+      "path": "./assets/battle-back/jasperplume.webp"
     },
     {
       "id": "jesthorn",
@@ -4496,7 +4554,8 @@
           "visible_pixels": 22264,
           "captured_pixels": 22264
         }
-      ]
+      ],
+      "path": "./assets/battle-back/jesthorn.webp"
     },
     {
       "id": "jianglume",
@@ -4572,7 +4631,8 @@
           "visible_pixels": 33455,
           "captured_pixels": 33455
         }
-      ]
+      ],
+      "path": "./assets/battle-back/jianglume.webp"
     },
     {
       "id": "jubilroot",
@@ -4648,7 +4708,8 @@
           "visible_pixels": 29278,
           "captured_pixels": 29278
         }
-      ]
+      ],
+      "path": "./assets/battle-back/jubilroot.webp"
     },
     {
       "id": "junipermaw",
@@ -4724,7 +4785,8 @@
           "visible_pixels": 26072,
           "captured_pixels": 26072
         }
-      ]
+      ],
+      "path": "./assets/battle-back/junipermaw.webp"
     },
     {
       "id": "kelpveil",
@@ -4800,11 +4862,12 @@
           "visible_pixels": 28885,
           "captured_pixels": 28885
         }
-      ]
+      ],
+      "path": "./assets/battle-back/kelpveil.webp"
     },
     {
       "id": "kestrelveil",
-      "sha256": "a201c7632802bde44fc33795a36964886a06a6273c77aaf0cb04a6e368cbbadb",
+      "sha256": "929c04d06223653745344302c1bd7a4eeccc4896eed97e96f239b8baacad2e85",
       "size": [
         768,
         256
@@ -4820,7 +4883,7 @@
         ],
         [
           512,
-          760
+          743
         ]
       ],
       "crossed_equal_thirds": false,
@@ -4863,20 +4926,21 @@
           "form": 2,
           "bounds": [
             512,
-            20,
-            760,
-            218
+            47,
+            743,
+            246
           ],
           "frame": [
             508,
-            16,
-            256,
-            206
+            43,
+            239,
+            207
           ],
-          "visible_pixels": 29091,
-          "captured_pixels": 29091
+          "visible_pixels": 25554,
+          "captured_pixels": 25554
         }
-      ]
+      ],
+      "path": "./assets/battle-back-v8/kestrelveil.webp"
     },
     {
       "id": "kilnscale",
@@ -4952,7 +5016,8 @@
           "visible_pixels": 28279,
           "captured_pixels": 28279
         }
-      ]
+      ],
+      "path": "./assets/battle-back/kilnscale.webp"
     },
     {
       "id": "kilnwarden",
@@ -5028,7 +5093,8 @@
           "visible_pixels": 26072,
           "captured_pixels": 26072
         }
-      ]
+      ],
+      "path": "./assets/battle-back/kilnwarden.webp"
     },
     {
       "id": "kindlekin",
@@ -5104,7 +5170,8 @@
           "visible_pixels": 35496,
           "captured_pixels": 35496
         }
-      ]
+      ],
+      "path": "./assets/battle-back/kindlekin.webp"
     },
     {
       "id": "kryptonshard",
@@ -5180,7 +5247,8 @@
           "visible_pixels": 27896,
           "captured_pixels": 27896
         }
-      ]
+      ],
+      "path": "./assets/battle-back/kryptonshard.webp"
     },
     {
       "id": "lacquertor",
@@ -5256,7 +5324,8 @@
           "visible_pixels": 27312,
           "captured_pixels": 27312
         }
-      ]
+      ],
+      "path": "./assets/battle-back/lacquertor.webp"
     },
     {
       "id": "lanterglide",
@@ -5332,7 +5401,8 @@
           "visible_pixels": 28686,
           "captured_pixels": 28686
         }
-      ]
+      ],
+      "path": "./assets/battle-back/lanterglide.webp"
     },
     {
       "id": "larchgaze",
@@ -5408,7 +5478,8 @@
           "visible_pixels": 35130,
           "captured_pixels": 35130
         }
-      ]
+      ],
+      "path": "./assets/battle-back/larchgaze.webp"
     },
     {
       "id": "lichenwing",
@@ -5484,7 +5555,8 @@
           "visible_pixels": 31442,
           "captured_pixels": 31442
         }
-      ]
+      ],
+      "path": "./assets/battle-back/lichenwing.webp"
     },
     {
       "id": "lotusgore",
@@ -5560,7 +5632,8 @@
           "visible_pixels": 25434,
           "captured_pixels": 25434
         }
-      ]
+      ],
+      "path": "./assets/battle-back/lotusgore.webp"
     },
     {
       "id": "lumenwing",
@@ -5636,7 +5709,8 @@
           "visible_pixels": 25614,
           "captured_pixels": 25614
         }
-      ]
+      ],
+      "path": "./assets/battle-back/lumenwing.webp"
     },
     {
       "id": "marrowfang",
@@ -5712,7 +5786,8 @@
           "visible_pixels": 20530,
           "captured_pixels": 20530
         }
-      ]
+      ],
+      "path": "./assets/battle-back/marrowfang.webp"
     },
     {
       "id": "megalorn",
@@ -5788,7 +5863,8 @@
           "visible_pixels": 30887,
           "captured_pixels": 30887
         }
-      ]
+      ],
+      "path": "./assets/battle-back/megalorn.webp"
     },
     {
       "id": "miragefang",
@@ -5864,7 +5940,8 @@
           "visible_pixels": 19957,
           "captured_pixels": 19957
         }
-      ]
+      ],
+      "path": "./assets/battle-back/miragefang.webp"
     },
     {
       "id": "mirrorkin",
@@ -5940,7 +6017,8 @@
           "visible_pixels": 27642,
           "captured_pixels": 27642
         }
-      ]
+      ],
+      "path": "./assets/battle-back/mirrorkin.webp"
     },
     {
       "id": "mistralwisp",
@@ -6016,7 +6094,8 @@
           "visible_pixels": 27269,
           "captured_pixels": 27269
         }
-      ]
+      ],
+      "path": "./assets/battle-back/mistralwisp.webp"
     },
     {
       "id": "morrowfang",
@@ -6092,7 +6171,8 @@
           "visible_pixels": 27362,
           "captured_pixels": 27362
         }
-      ]
+      ],
+      "path": "./assets/battle-back/morrowfang.webp"
     },
     {
       "id": "mycogaze",
@@ -6168,7 +6248,8 @@
           "visible_pixels": 26524,
           "captured_pixels": 26524
         }
-      ]
+      ],
+      "path": "./assets/battle-back/mycogaze.webp"
     },
     {
       "id": "nacreling",
@@ -6244,7 +6325,8 @@
           "visible_pixels": 26268,
           "captured_pixels": 26268
         }
-      ]
+      ],
+      "path": "./assets/battle-back/nacreling.webp"
     },
     {
       "id": "nectarplume",
@@ -6320,7 +6402,8 @@
           "visible_pixels": 24406,
           "captured_pixels": 24406
         }
-      ]
+      ],
+      "path": "./assets/battle-back/nectarplume.webp"
     },
     {
       "id": "needlebristle",
@@ -6396,7 +6479,8 @@
           "visible_pixels": 28321,
           "captured_pixels": 28321
         }
-      ]
+      ],
+      "path": "./assets/battle-back/needlebristle.webp"
     },
     {
       "id": "nepentide",
@@ -6472,7 +6556,8 @@
           "visible_pixels": 26669,
           "captured_pixels": 26669
         }
-      ]
+      ],
+      "path": "./assets/battle-back/nepentide.webp"
     },
     {
       "id": "nettlejaw",
@@ -6548,7 +6633,8 @@
           "visible_pixels": 21556,
           "captured_pixels": 21556
         }
-      ]
+      ],
+      "path": "./assets/battle-back/nettlejaw.webp"
     },
     {
       "id": "nimbusling",
@@ -6624,7 +6710,8 @@
           "visible_pixels": 21932,
           "captured_pixels": 21932
         }
-      ]
+      ],
+      "path": "./assets/battle-back/nimbusling.webp"
     },
     {
       "id": "obsidhorn",
@@ -6700,7 +6787,8 @@
           "visible_pixels": 27807,
           "captured_pixels": 27807
         }
-      ]
+      ],
+      "path": "./assets/battle-back/obsidhorn.webp"
     },
     {
       "id": "oculume",
@@ -6776,11 +6864,12 @@
           "visible_pixels": 27017,
           "captured_pixels": 27017
         }
-      ]
+      ],
+      "path": "./assets/battle-back/oculume.webp"
     },
     {
       "id": "onyxflare",
-      "sha256": "e69d2e5773b2c9ce7b2e6137721b9aeecd3cddf45fb7711a7b850edcacd9d067",
+      "sha256": "83c87902acd1aa3bb9e9ce455b40cdee0f2e7717290e44a3da3b1131fb81667b",
       "size": [
         768,
         256
@@ -6795,8 +6884,8 @@
           455
         ],
         [
-          481,
-          760
+          502,
+          734
         ]
       ],
       "crossed_equal_thirds": true,
@@ -6838,21 +6927,22 @@
         {
           "form": 2,
           "bounds": [
-            481,
-            78,
-            760,
-            246
+            502,
+            86,
+            734,
+            245
           ],
           "frame": [
-            477,
-            74,
-            287,
-            176
+            498,
+            82,
+            240,
+            167
           ],
-          "visible_pixels": 24803,
-          "captured_pixels": 24803
+          "visible_pixels": 18997,
+          "captured_pixels": 18997
         }
-      ]
+      ],
+      "path": "./assets/battle-back-v8/onyxflare.webp"
     },
     {
       "id": "opalhorn",
@@ -6928,7 +7018,8 @@
           "visible_pixels": 33655,
           "captured_pixels": 33655
         }
-      ]
+      ],
+      "path": "./assets/battle-back/opalhorn.webp"
     },
     {
       "id": "oraclekin",
@@ -7004,7 +7095,8 @@
           "visible_pixels": 36161,
           "captured_pixels": 36161
         }
-      ]
+      ],
+      "path": "./assets/battle-back/oraclekin.webp"
     },
     {
       "id": "ossigel",
@@ -7080,7 +7172,8 @@
           "visible_pixels": 21328,
           "captured_pixels": 21328
         }
-      ]
+      ],
+      "path": "./assets/battle-back/ossigel.webp"
     },
     {
       "id": "petalroot",
@@ -7156,7 +7249,8 @@
           "visible_pixels": 28452,
           "captured_pixels": 28452
         }
-      ]
+      ],
+      "path": "./assets/battle-back/petalroot.webp"
     },
     {
       "id": "pewtergore",
@@ -7232,7 +7326,8 @@
           "visible_pixels": 27276,
           "captured_pixels": 27276
         }
-      ]
+      ],
+      "path": "./assets/battle-back/pewtergore.webp"
     },
     {
       "id": "pitchmaw",
@@ -7308,7 +7403,8 @@
           "visible_pixels": 30445,
           "captured_pixels": 30445
         }
-      ]
+      ],
+      "path": "./assets/battle-back/pitchmaw.webp"
     },
     {
       "id": "pollenshade",
@@ -7384,7 +7480,8 @@
           "visible_pixels": 25933,
           "captured_pixels": 25933
         }
-      ]
+      ],
+      "path": "./assets/battle-back/pollenshade.webp"
     },
     {
       "id": "prismonk",
@@ -7460,7 +7557,8 @@
           "visible_pixels": 22174,
           "captured_pixels": 22174
         }
-      ]
+      ],
+      "path": "./assets/battle-back/prismonk.webp"
     },
     {
       "id": "puppetide",
@@ -7536,7 +7634,8 @@
           "visible_pixels": 27196,
           "captured_pixels": 27196
         }
-      ]
+      ],
+      "path": "./assets/battle-back/puppetide.webp"
     },
     {
       "id": "pyreshade",
@@ -7612,7 +7711,8 @@
           "visible_pixels": 28410,
           "captured_pixels": 28410
         }
-      ]
+      ],
+      "path": "./assets/battle-back/pyreshade.webp"
     },
     {
       "id": "quartzclaw",
@@ -7688,7 +7788,8 @@
           "visible_pixels": 25188,
           "captured_pixels": 25188
         }
-      ]
+      ],
+      "path": "./assets/battle-back/quartzclaw.webp"
     },
     {
       "id": "quasarshard",
@@ -7764,7 +7865,8 @@
           "visible_pixels": 35363,
           "captured_pixels": 35363
         }
-      ]
+      ],
+      "path": "./assets/battle-back/quasarshard.webp"
     },
     {
       "id": "quillclaw",
@@ -7840,7 +7942,8 @@
           "visible_pixels": 30749,
           "captured_pixels": 30749
         }
-      ]
+      ],
+      "path": "./assets/battle-back/quillclaw.webp"
     },
     {
       "id": "quiverwisp",
@@ -7916,7 +8019,8 @@
           "visible_pixels": 19056,
           "captured_pixels": 19056
         }
-      ]
+      ],
+      "path": "./assets/battle-back/quiverwisp.webp"
     },
     {
       "id": "ravengaze",
@@ -7992,11 +8096,12 @@
           "visible_pixels": 23307,
           "captured_pixels": 23307
         }
-      ]
+      ],
+      "path": "./assets/battle-back/ravengaze.webp"
     },
     {
       "id": "reinroot",
-      "sha256": "9ff8d2fdf1dba0b1aef7648283614276f93df4c24bb058b396c028528753ad6d",
+      "sha256": "75693b14db0544917985f72b3e07954e7315a866b54aeab81b81fc90962f34e7",
       "size": [
         768,
         256
@@ -8011,11 +8116,11 @@
           455
         ],
         [
-          516,
-          731
+          511,
+          742
         ]
       ],
-      "crossed_equal_thirds": false,
+      "crossed_equal_thirds": true,
       "forms": [
         {
           "form": 0,
@@ -8054,21 +8159,22 @@
         {
           "form": 2,
           "bounds": [
-            516,
-            22,
-            731,
-            233
+            511,
+            18,
+            742,
+            246
           ],
           "frame": [
-            512,
-            18,
-            223,
-            219
+            507,
+            14,
+            239,
+            236
           ],
-          "visible_pixels": 24891,
-          "captured_pixels": 24891
+          "visible_pixels": 26959,
+          "captured_pixels": 26959
         }
-      ]
+      ],
+      "path": "./assets/battle-back-v8/reinroot.webp"
     },
     {
       "id": "resonara",
@@ -8144,7 +8250,8 @@
           "visible_pixels": 28565,
           "captured_pixels": 28565
         }
-      ]
+      ],
+      "path": "./assets/battle-back/resonara.webp"
     },
     {
       "id": "rimemoth",
@@ -8220,7 +8327,8 @@
           "visible_pixels": 31324,
           "captured_pixels": 31324
         }
-      ]
+      ],
+      "path": "./assets/battle-back/rimemoth.webp"
     },
     {
       "id": "ripplejaw",
@@ -8296,11 +8404,12 @@
           "visible_pixels": 25836,
           "captured_pixels": 25836
         }
-      ]
+      ],
+      "path": "./assets/battle-back/ripplejaw.webp"
     },
     {
       "id": "runemoth",
-      "sha256": "b7b6b5e8750536cdbaf0d9d4305e943c94eb449881ec9c02a687810771959d46",
+      "sha256": "5048f15e6d6b89106881b311ff39cbda99584316be6baa9da198ca7bb32fb4d8",
       "size": [
         768,
         256
@@ -8315,8 +8424,8 @@
           463
         ],
         [
-          533,
-          728
+          517,
+          749
         ]
       ],
       "crossed_equal_thirds": false,
@@ -8358,21 +8467,22 @@
         {
           "form": 2,
           "bounds": [
-            533,
-            95,
-            728,
-            246
+            517,
+            21,
+            749,
+            245
           ],
           "frame": [
-            529,
-            91,
-            203,
-            159
+            513,
+            17,
+            240,
+            232
           ],
-          "visible_pixels": 13551,
-          "captured_pixels": 13551
+          "visible_pixels": 24488,
+          "captured_pixels": 24488
         }
-      ]
+      ],
+      "path": "./assets/battle-back-v8/runemoth.webp"
     },
     {
       "id": "sablewyrm",
@@ -8448,7 +8558,8 @@
           "visible_pixels": 19403,
           "captured_pixels": 19403
         }
-      ]
+      ],
+      "path": "./assets/battle-back/sablewyrm.webp"
     },
     {
       "id": "saffronwyrm",
@@ -8524,7 +8635,8 @@
           "visible_pixels": 23264,
           "captured_pixels": 23264
         }
-      ]
+      ],
+      "path": "./assets/battle-back/saffronwyrm.webp"
     },
     {
       "id": "seralotus",
@@ -8600,11 +8712,12 @@
           "visible_pixels": 26514,
           "captured_pixels": 26514
         }
-      ]
+      ],
+      "path": "./assets/battle-back/seralotus.webp"
     },
     {
       "id": "silkclasp",
-      "sha256": "cd3be1c918830da43b45b02011ddad3364a8347391d7aa858d1ce8d7c1aa1f9d",
+      "sha256": "fed74f5e6e0a55e2ac371b245697af673b7e7d8100a99cd3d730316eb4abe206",
       "size": [
         768,
         256
@@ -8619,11 +8732,11 @@
           473
         ],
         [
-          503,
-          738
+          512,
+          744
         ]
       ],
-      "crossed_equal_thirds": true,
+      "crossed_equal_thirds": false,
       "forms": [
         {
           "form": 0,
@@ -8662,21 +8775,22 @@
         {
           "form": 2,
           "bounds": [
-            503,
-            15,
-            738,
-            240
+            512,
+            41,
+            744,
+            245
           ],
           "frame": [
-            499,
-            11,
-            243,
-            233
+            508,
+            37,
+            240,
+            212
           ],
-          "visible_pixels": 30415,
-          "captured_pixels": 30415
+          "visible_pixels": 26255,
+          "captured_pixels": 26255
         }
-      ]
+      ],
+      "path": "./assets/battle-back-v8/silkclasp.webp"
     },
     {
       "id": "silkvisage",
@@ -8752,7 +8866,8 @@
           "visible_pixels": 20101,
           "captured_pixels": 20101
         }
-      ]
+      ],
+      "path": "./assets/battle-back/silkvisage.webp"
     },
     {
       "id": "solacefang",
@@ -8828,7 +8943,8 @@
           "visible_pixels": 29909,
           "captured_pixels": 29909
         }
-      ]
+      ],
+      "path": "./assets/battle-back/solacefang.webp"
     },
     {
       "id": "starlingflare",
@@ -8904,7 +9020,8 @@
           "visible_pixels": 26880,
           "captured_pixels": 26880
         }
-      ]
+      ],
+      "path": "./assets/battle-back/starlingflare.webp"
     },
     {
       "id": "strangleweld",
@@ -8980,7 +9097,8 @@
           "visible_pixels": 33433,
           "captured_pixels": 33433
         }
-      ]
+      ],
+      "path": "./assets/battle-back/strangleweld.webp"
     },
     {
       "id": "talonplume",
@@ -9056,7 +9174,8 @@
           "visible_pixels": 32231,
           "captured_pixels": 32231
         }
-      ]
+      ],
+      "path": "./assets/battle-back/talonplume.webp"
     },
     {
       "id": "tempestrill",
@@ -9132,7 +9251,8 @@
           "visible_pixels": 34985,
           "captured_pixels": 34985
         }
-      ]
+      ],
+      "path": "./assets/battle-back/tempestrill.webp"
     },
     {
       "id": "thornglen",
@@ -9208,7 +9328,8 @@
           "visible_pixels": 30375,
           "captured_pixels": 30375
         }
-      ]
+      ],
+      "path": "./assets/battle-back/thornglen.webp"
     },
     {
       "id": "torrentreed",
@@ -9284,7 +9405,8 @@
           "visible_pixels": 28007,
           "captured_pixels": 28007
         }
-      ]
+      ],
+      "path": "./assets/battle-back/torrentreed.webp"
     },
     {
       "id": "truffleroot",
@@ -9360,11 +9482,12 @@
           "visible_pixels": 31169,
           "captured_pixels": 31169
         }
-      ]
+      ],
+      "path": "./assets/battle-back/truffleroot.webp"
     },
     {
       "id": "tundraglen",
-      "sha256": "a495707aab8c8e35e851b890dc89499da17159d0a2221c4a26a0a61bad1f1bd9",
+      "sha256": "14af731ecc3dbb0b2cc74a26f6ffef9643420e239260fb195f14229e70ade12c",
       "size": [
         768,
         256
@@ -9379,8 +9502,8 @@
           462
         ],
         [
-          523,
-          747
+          521,
+          740
         ]
       ],
       "crossed_equal_thirds": false,
@@ -9422,21 +9545,22 @@
         {
           "form": 2,
           "bounds": [
-            523,
-            35,
-            747,
-            233
+            521,
+            14,
+            740,
+            246
           ],
           "frame": [
-            519,
-            31,
-            232,
-            206
+            517,
+            10,
+            227,
+            240
           ],
-          "visible_pixels": 31008,
-          "captured_pixels": 31008
+          "visible_pixels": 30799,
+          "captured_pixels": 30799
         }
-      ]
+      ],
+      "path": "./assets/battle-back-v8/tundraglen.webp"
     },
     {
       "id": "ulmarkin",
@@ -9512,7 +9636,8 @@
           "visible_pixels": 23760,
           "captured_pixels": 23760
         }
-      ]
+      ],
+      "path": "./assets/battle-back/ulmarkin.webp"
     },
     {
       "id": "umberbloom",
@@ -9588,7 +9713,8 @@
           "visible_pixels": 29352,
           "captured_pixels": 29352
         }
-      ]
+      ],
+      "path": "./assets/battle-back/umberbloom.webp"
     },
     {
       "id": "uplandshard",
@@ -9664,7 +9790,8 @@
           "visible_pixels": 29775,
           "captured_pixels": 29775
         }
-      ]
+      ],
+      "path": "./assets/battle-back/uplandshard.webp"
     },
     {
       "id": "veilstripe",
@@ -9740,7 +9867,8 @@
           "visible_pixels": 23626,
           "captured_pixels": 23626
         }
-      ]
+      ],
+      "path": "./assets/battle-back/veilstripe.webp"
     },
     {
       "id": "vellifold",
@@ -9816,7 +9944,8 @@
           "visible_pixels": 20563,
           "captured_pixels": 20563
         }
-      ]
+      ],
+      "path": "./assets/battle-back/vellifold.webp"
     },
     {
       "id": "velvetgore",
@@ -9892,7 +10021,8 @@
           "visible_pixels": 24800,
           "captured_pixels": 24800
         }
-      ]
+      ],
+      "path": "./assets/battle-back/velvetgore.webp"
     },
     {
       "id": "verdantbloom",
@@ -9968,7 +10098,8 @@
           "visible_pixels": 32224,
           "captured_pixels": 32224
         }
-      ]
+      ],
+      "path": "./assets/battle-back/verdantbloom.webp"
     },
     {
       "id": "vesperspire",
@@ -10044,7 +10175,8 @@
           "visible_pixels": 26732,
           "captured_pixels": 26732
         }
-      ]
+      ],
+      "path": "./assets/battle-back/vesperspire.webp"
     },
     {
       "id": "violetgaze",
@@ -10120,7 +10252,8 @@
           "visible_pixels": 25279,
           "captured_pixels": 25279
         }
-      ]
+      ],
+      "path": "./assets/battle-back/violetgaze.webp"
     },
     {
       "id": "vitrilisk",
@@ -10196,7 +10329,8 @@
           "visible_pixels": 28731,
           "captured_pixels": 28731
         }
-      ]
+      ],
+      "path": "./assets/battle-back/vitrilisk.webp"
     },
     {
       "id": "wardenfang",
@@ -10272,7 +10406,8 @@
           "visible_pixels": 31994,
           "captured_pixels": 31994
         }
-      ]
+      ],
+      "path": "./assets/battle-back/wardenfang.webp"
     },
     {
       "id": "whiskerfey",
@@ -10348,7 +10483,8 @@
           "visible_pixels": 37405,
           "captured_pixels": 37405
         }
-      ]
+      ],
+      "path": "./assets/battle-back/whiskerfey.webp"
     },
     {
       "id": "whisperwisp",
@@ -10424,7 +10560,8 @@
           "visible_pixels": 27876,
           "captured_pixels": 27876
         }
-      ]
+      ],
+      "path": "./assets/battle-back/whisperwisp.webp"
     },
     {
       "id": "wickerstride",
@@ -10500,7 +10637,8 @@
           "visible_pixels": 27125,
           "captured_pixels": 27125
         }
-      ]
+      ],
+      "path": "./assets/battle-back/wickerstride.webp"
     },
     {
       "id": "willowmaw",
@@ -10576,7 +10714,8 @@
           "visible_pixels": 29186,
           "captured_pixels": 29186
         }
-      ]
+      ],
+      "path": "./assets/battle-back/willowmaw.webp"
     },
     {
       "id": "wraithspire",
@@ -10652,7 +10791,8 @@
           "visible_pixels": 26656,
           "captured_pixels": 26656
         }
-      ]
+      ],
+      "path": "./assets/battle-back/wraithspire.webp"
     },
     {
       "id": "xanthjaw",
@@ -10728,7 +10868,8 @@
           "visible_pixels": 27829,
           "captured_pixels": 27829
         }
-      ]
+      ],
+      "path": "./assets/battle-back/xanthjaw.webp"
     },
     {
       "id": "xyloveil",
@@ -10804,7 +10945,8 @@
           "visible_pixels": 35302,
           "captured_pixels": 35302
         }
-      ]
+      ],
+      "path": "./assets/battle-back/xyloveil.webp"
     },
     {
       "id": "yarrowwing",
@@ -10880,7 +11022,8 @@
           "visible_pixels": 31623,
           "captured_pixels": 31623
         }
-      ]
+      ],
+      "path": "./assets/battle-back/yarrowwing.webp"
     },
     {
       "id": "yewmaw",
@@ -10956,7 +11099,8 @@
           "visible_pixels": 28036,
           "captured_pixels": 28036
         }
-      ]
+      ],
+      "path": "./assets/battle-back/yewmaw.webp"
     },
     {
       "id": "yonderflare",
@@ -11032,11 +11176,12 @@
           "visible_pixels": 30352,
           "captured_pixels": 30352
         }
-      ]
+      ],
+      "path": "./assets/battle-back/yonderflare.webp"
     },
     {
       "id": "zephyrfang",
-      "sha256": "f28340ccaff2cb6ac671a8ba0f0e456ecdee1b03951b3717090339382347d047",
+      "sha256": "0e93a18392849ac7d334e1ca1d623b6f9567ba1c6910a995cd72bebdb88a12a7",
       "size": [
         768,
         256
@@ -11051,8 +11196,8 @@
           475
         ],
         [
-          493,
-          760
+          510,
+          742
         ]
       ],
       "crossed_equal_thirds": true,
@@ -11094,21 +11239,22 @@
         {
           "form": 2,
           "bounds": [
-            493,
-            41,
-            760,
-            246
+            510,
+            55,
+            742,
+            245
           ],
           "frame": [
-            489,
-            37,
-            275,
-            213
+            506,
+            51,
+            240,
+            198
           ],
-          "visible_pixels": 28764,
-          "captured_pixels": 28764
+          "visible_pixels": 22003,
+          "captured_pixels": 22003
         }
-      ]
+      ],
+      "path": "./assets/battle-back-v8/zephyrfang.webp"
     },
     {
       "id": "zephyrtap",
@@ -11184,7 +11330,8 @@
           "visible_pixels": 27572,
           "captured_pixels": 27572
         }
-      ]
+      ],
+      "path": "./assets/battle-back/zephyrtap.webp"
     },
     {
       "id": "zinniaroot",
@@ -11260,7 +11407,8 @@
           "visible_pixels": 23357,
           "captured_pixels": 23357
         }
-      ]
+      ],
+      "path": "./assets/battle-back/zinniaroot.webp"
     },
     {
       "id": "zirconveil",
@@ -11336,7 +11484,8 @@
           "visible_pixels": 24588,
           "captured_pixels": 24588
         }
-      ]
+      ],
+      "path": "./assets/battle-back/zirconveil.webp"
     },
     {
       "id": "zodiacplume",
@@ -11412,7 +11561,8 @@
           "visible_pixels": 38062,
           "captured_pixels": 38062
         }
-      ]
+      ],
+      "path": "./assets/battle-back/zodiacplume.webp"
     }
   ]
 }

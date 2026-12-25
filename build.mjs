@@ -26,15 +26,16 @@ export async function buildPage(directory=root,{standalone=true}={}){
  for(const id of ordered){
   const namespace=id==='app.mjs'?{}:await import(pathToFileURL(path.join(directory,id)).href),names=Object.keys(namespace);
   let moduleSource=sources.get(id);
-  if(id==='roster.mjs'){
+  if(id==='roster.mjs'||id==='generation-references.mjs'){
    // Share repeated anatomy records in the download while giving every form
    // its own mutable copy, as in the unbundled roster.
-   moduleSource=moduleSource.replace(/const SOURCE_ROSTER=(\[.*?\]);/s,(_,json)=>{
+   const variable=id==='roster.mjs'?'SOURCE_ROSTER':'GENERATION_REFERENCES';
+   moduleSource=moduleSource.replace(new RegExp('(export )?const '+variable+'=(\\[.*?\\]);','s'),(_,exported,json)=>{
     const rows=JSON.parse(json),records=[],ids=new Map();
     for(const row of rows)if(row.formAnatomy)row.formAnatomy=row.formAnatomy.map(record=>{
      const key=JSON.stringify(record);if(!ids.has(key)){ids.set(key,records.length);records.push(record);}return ids.get(key);
     });
-    return 'const __atlasAnatomy='+JSON.stringify(records)+';const SOURCE_ROSTER='+JSON.stringify(rows)+'.map(row=>row.formAnatomy?{...row,formAnatomy:row.formAnatomy.map(id=>structuredClone(__atlasAnatomy[id]))}:row);';
+    return 'const __atlasAnatomy='+JSON.stringify(records)+';'+(exported||'')+'const '+variable+'='+JSON.stringify(rows)+'.map(row=>row.formAnatomy?{...row,formAnatomy:row.formAnatomy.map(id=>structuredClone(__atlasAnatomy[id]))}:row);';
    });
   }
   let source=moduleSource.replace(importPattern,(_,clause,specifier)=>{
